@@ -55,13 +55,14 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - [x] Tarea 8, CV en inglés (`/cv-en.pdf`) e imagen al compartir en inglés (`/og-en.png`) — PR #17
 - [x] Cierre de la tarea 8 — PR #18
 - [x] Pendientes: nota en `como-trabajamos.md`, test del PDF en los dos sentidos, `npm run cv -- es|en` y `apple-touch-icon` + `favicon.ico` — PR #19
+- [x] Cierre de la limpieza de pendientes — PR #20
 
 ## Para retomar
 - Fecha y hora: sáb 28 nov 2026 (web bilingüe con CV en inglés publicada)
-- `main` = `af59329` (merge de la PR #18). Hechas las tareas 1-8. Abierta: la PR #19 (`chore/pendientes`).
-- Última verificación: rama `chore/pendientes` con 126 tests en verde en local. Antes (2026-11-28, tras el despliegue de la PR #17): CI y despliegue en verde; 123 tests; en el enlace público `/en/`, `/cv-en.pdf` (`application/pdf`), `/cv.pdf`, `/og-en.png` y `/og.png` responden 200; `/en/` enlaza `/cv-en.pdf` y `og-en.png`; `npm run links`: 12 enlaces, 0 rotos; Lighthouse (mediana de 3) en `/en/`: 100/100/100/100, LCP 905 ms, CLS 0.
-- En curso: PR #19 (limpieza de pendientes).
+- `main` = merge de la PR #20 (su padre es `a3fb050`, merge de la PR #19). Hechas las tareas 1-8 y la limpieza de pendientes. Sin otras PR abiertas.
+- Última verificación (2026-11-28, tras el despliegue de la PR #19): CI y despliegue en verde; 126 tests; `/apple-touch-icon.png` (`image/png`), `/favicon.ico` y `/en/` responden 200 y la página declara el `apple-touch-icon`. Antes (tras el despliegue de la PR #17): CI y despliegue en verde; 123 tests; en el enlace público `/en/`, `/cv-en.pdf` (`application/pdf`), `/cv.pdf`, `/og-en.png` y `/og.png` responden 200; `/en/` enlaza `/cv-en.pdf` y `og-en.png`; `npm run links`: 12 enlaces, 0 rotos; Lighthouse (mediana de 3) en `/en/`: 100/100/100/100, LCP 905 ms, CLS 0.
+- En curso: nada.
 - No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini) y no afectan al producto.
 - Cambios temporales que hay que deshacer: ninguno.
 - Esperando a Luis: nada (confirmó el texto inglés de su CV el 2026-11-28). Opcional: una frase en el README de Duly diciendo que se hizo con agentes de IA (Low de la PR #4; mcp-bedrock-bridge no hace falta).
-- Primer paso (una línea): tras fusionar la PR #19, comprobar `/apple-touch-icon.png` y `/favicon.ico` en el enlace público; el proyecto está entregado y solo queda lo de "Pendientes" si Luis quiere seguir.
+- Primer paso (una línea): proyecto entregado; solo queda lo de "Pendientes" (frase en el README de Duly) si Luis quiere seguir.
