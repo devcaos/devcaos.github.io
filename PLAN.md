@@ -47,16 +47,17 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - [x] Tarea 4, CV rehecho en HTML y descargable, sin teléfono — PR #5
 - [x] Tarea 5, robots, sitemap, favicon, vista previa, proyecto móvil y scripts de medición — PR #6
 - [x] Tarea 5b, mejoras de la revisión de diseño (inglés C1, rejilla de 3 tarjetas, cabecera móvil, títulos de tecnologías) — PR #7
+- [x] Cierre de 5b y corrección de dos frases del CV — PR #8
 - [x] Tarea 6, textos finales y declaración de uso de IA en la web — PR #9
 - [x] Perfil de GitHub: campo web, descripción y topics del repo, enlace en el README del perfil (`devcaos/devcaos`, PR #1)
-- [x] Revisión final y cierre del desarrollo — esta PR
+- [x] Revisión final y cierre del desarrollo — PR #11
 
 ## Para retomar
 - Fecha y hora: sáb 28 nov 2026 (desarrollo terminado)
-- `main` en `15e402f` (merge de la PR #10) más la PR de esta revisión final. Las seis tareas están hechas. Sin otras PR abiertas.
+- `main` = merge de la PR #11 (su padre es `15e402f`, merge de la PR #10). Las seis tareas están hechas. Sin otras PR abiertas.
 - Última verificación (revisión final): `npm run check` local con 51 tests en verde; CI de `main` en verde; https://devcaos.github.io responde 200 y `/cv.pdf` 200 `application/pdf`. `npm run links`: 11 enlaces, 0 rotos (LinkedIn solo se lista). Lighthouse del cierre de la tarea 6: 99/100/100/100, LCP 1078 ms, CLS 0.
 - En curso: nada.
-- No hecho o roto: nada.
+- No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini) y no afectan al producto.
 - Cambios temporales que hay que deshacer: ninguno.
 - Esperando a Luis: nada. Opcional: decir en el README de Duly y de mcp-bedrock-bridge que se hicieron con agentes de IA (Low de la PR #4).
 - Primer paso (una línea): proyecto entregado; solo queda lo de "Pendientes" si Luis quiere seguir.
