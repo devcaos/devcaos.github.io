@@ -6,7 +6,7 @@ Parte de `main` en `11ebb5f`. Modelo: Claude Opus 5.5 (hilo principal). Revisió
 https://devcaos.github.io muestra la primera pantalla: nombre, "Estudiante de Desarrollo de Aplicaciones Multiplataforma (DAM)", que busca prácticas (FCT) y un enlace visible a GitHub. Cada push a `main` publica la web sola.
 
 ## Archivos
-- `index.html`: una sola página; `<header>` + `<main>` con la sección de inicio (`h1`, estudios, frase de prácticas, enlace a GitHub). Metas: `lang="es"`, viewport, `description`, `color-scheme`.
+- `index.html`: una sola página; `<main>` con la sección de inicio (el `<header>` con navegación llega en la tarea 3) (`h1`, estudios, frase de prácticas, enlace a GitHub). Metas: `lang="es"`, viewport, `description`, `color-scheme`.
 - `src/styles.css`: fuentes del sistema (sin descargar fuentes), tamaños en `rem` con `clamp()`, líneas ≤ 60ch, modo claro/oscuro con `prefers-color-scheme` y `color-scheme` (sin `light-dark()`, que aún no es Widely available).
 - `package.json` (+ lock): Vite, Prettier, ESLint, html-validate, Playwright. Scripts `dev`, `build`, `preview`, `lint`, `format`, `test`, `check`.
 - `eslint.config.js`, `.htmlvalidate.json`, `.prettierignore`, `playwright.config.js`, `.gitattributes` (`eol=lf`, para que Prettier no falle en Windows).

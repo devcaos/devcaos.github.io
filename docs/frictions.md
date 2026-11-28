@@ -71,3 +71,14 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** PR de la tarea 1
 - **¿Se repite?:** no
 - **Estado:** resuelto
+
+## 2026-11-28 — El hijo de Gemini no pudo crear su worktree
+
+- **Tipo:** herramienta (T3 Code)
+- **Qué intentaba:** revisión cruzada de la PR #2 con Gemini 4 Hydrogen vía `delegate_task` con `isolation: worktree`.
+- **Qué pasó:** "Workspace preparation failed during provision worktree": T3 Code usó la carpeta del proyecto del hilo (`C:\proyectos\portfolio`, sin git) en vez del repo.
+- **Coste:** 1 intento perdido
+- **Cómo lo rodeé:** relanzarlo con `isolation: shared`, solo lectura y la ruta absoluta del repo en el encargo. Solución de fondo: abrir el repo como proyecto en T3 Code.
+- **Prueba:** hilo del día 0, PR #2
+- **¿Se repite?:** no
+- **Estado:** abierto (hasta abrir el repo como proyecto)

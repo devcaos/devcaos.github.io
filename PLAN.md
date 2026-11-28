@@ -31,6 +31,8 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 
 ## Pendientes (Low, ideas, después de entregar)
 - Low (revisor PR #1): `docs/como-trabajamos.md` cita rutas de la plantilla (`3-repo/`, `6-opcional/`, `CHANGELOG.md`) que no existen en este repo.
+- Low (revisor PR #2): los tests de 390 px usan Chrome de escritorio con ventana estrecha; en la tarea 5, añadir un proyecto de Playwright con dispositivo móvil.
+- Low (revisor PR #2): `deploy` vuelve a construir en vez de reutilizar el `dist/` de `check` (mismo commit y lockfile; opcional).
 - Modern Web Guidance: probado el 2026-11-28 en una carpeta aparte. Es el paquete oficial de GoogleChrome y se usa con `npx -y modern-web-guidance@latest search|retrieve|legacy-scan`, sin instalar nada en el repo. Instalar su skill (`install`) solo si hace falta.
 
 ## Hecho
