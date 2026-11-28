@@ -59,16 +59,13 @@ for (const p of pages) {
       "content",
       p.lang === "es" ? "en_US" : "es_ES",
     );
-    await expect(meta("og:image")).toHaveAttribute(
-      "content",
-      "https://devcaos.github.io/og.png",
-    );
+    await expect(meta("og:image")).toHaveAttribute("content", p.ogImage);
     await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
       "href",
       p.canonical,
     );
 
-    const image = await request.get("/og.png");
+    const image = await request.get(new URL(p.ogImage).pathname);
     expect(image.status()).toBe(200);
     expect(image.headers()["content-type"]).toContain("image/png");
     const body = await image.body();

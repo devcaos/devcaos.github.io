@@ -1,4 +1,6 @@
 import { test, expect } from "@playwright/test";
+import { pathToFileURL } from "node:url";
+import path from "node:path";
 import { pages } from "./pages.js";
 
 const [es, en] = pages;
@@ -106,6 +108,17 @@ test("E8 the visible text of /en/ has no Spanish words", async ({ page }) => {
   for (const word of spanishWords) {
     expect(text, `Spanish word "${word}" found on /en/`).not.toMatch(
       new RegExp(`\\b${word}\\b`),
+    );
+  }
+});
+
+test("E8 the English CV source has no Spanish words", async ({ page }) => {
+  await page.goto(pathToFileURL(path.resolve(en.cv.source)).href);
+  const text = await page.locator("body").innerText();
+  // Words of the list that also appear in the Spanish CV (the CV has no "Descargar").
+  for (const word of [...spanishWords, "Experiencia", "Formación", "Idiomas"]) {
+    expect(text, `Spanish word "${word}" found in the English CV`).not.toMatch(
+      new RegExp(`\b${word}\b`),
     );
   }
 });

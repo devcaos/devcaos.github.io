@@ -181,3 +181,14 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** `tests/mejoras.spec.js` ("the mobile header fits in one row"), PR #15
 - **¿Se repite?:** no
 - **Estado:** resuelto
+
+## 2026-11-28 - Otra vez un bloque de shell largo con comillas
+
+- **Tipo:** IA
+- **Qué intentaba:** extraer el CSS del CV, crear el CV en inglés y adaptar dos scripts en un solo comando con un script de Python dentro.
+- **Qué pasó:** el shell no entendió las comillas (`unexpected EOF`) y no se ejecutó nada. Es la segunda vez (ya pasó en la tarea 2).
+- **Coste:** 1 intento
+- **Cómo lo rodeé:** escribir el script de Python con la herramienta de edición y ejecutarlo después.
+- **Prueba:** PR #17
+- **¿Se repite?:** sí (2 veces; norma práctica: scripts largos a un archivo, nunca dentro de un heredoc del shell)
+- **Estado:** resuelto

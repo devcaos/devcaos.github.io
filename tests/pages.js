@@ -6,6 +6,13 @@ export const pages = [
     path: "/",
     canonical: "https://devcaos.github.io/",
     otherPath: "/en/",
+    ogImage: "https://devcaos.github.io/og.png",
+    cv: {
+      href: "/cv.pdf",
+      pdf: "cv.pdf",
+      source: "cv/cv.html",
+      download: "CV-Luis-Miguel-Castel-Osuna.pdf",
+    },
     t: {
       studies: "Desarrollo de Aplicaciones Multiplataforma",
       goal: "prácticas",
@@ -33,6 +40,13 @@ export const pages = [
     path: "/en/",
     canonical: "https://devcaos.github.io/en/",
     otherPath: "/",
+    ogImage: "https://devcaos.github.io/og-en.png",
+    cv: {
+      href: "/cv-en.pdf",
+      pdf: "cv-en.pdf",
+      source: "cv/cv-en.html",
+      download: "CV-Luis-Miguel-Castel-Osuna-EN.pdf",
+    },
     t: {
       studies: "Multiplatform App Development (DAM) student",
       goal: "internship",
@@ -56,5 +70,3 @@ export const pages = [
     },
   },
 ];
-
-export const downloadName = "CV-Luis-Miguel-Castel-Osuna.pdf";

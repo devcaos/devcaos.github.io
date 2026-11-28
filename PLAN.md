@@ -16,7 +16,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - Plan del agente: Claude (suscripción de Luis), sin fecha de fin conocida (supuesto). Uso semanal: sin medir (página Usage de T3 Code). Cada subagente gasta aparte.
 
 ## En curso
-- Nada. Tarea 7 cerrada; la 8 (CV en inglés) espera el sí de Luis.
+- Tarea 8, CV en inglés (rama `feat/cv-ingles`, PR #17).
 
 ## Siguientes (en orden)
 1. [x] Núcleo (E1, E7): `npm run check`, CI, despliegue en GitHub Pages y primera pantalla con nombre, estudios y enlace a GitHub en https://devcaos.github.io — terminado: el enlace público responde 200; tests de E1 y E7 pasan a 390x844 y 1366x768; sin scroll horizontal a 390 px — tamaño estimado con tests: ~250 líneas
@@ -32,7 +32,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 — Descongelado el 2026-11-28 por decisión de Luis (web bilingüe, ver `docs/decisiones.md`) —
 
 7. [x] Página en inglés `/en/` (E8): criterios en `docs/planes/feat-version-ingles.md`; PR 0 de docs (#13), luego PR A partida en A1 (tests por idioma, #14) y A2 (página `/en/`) porque salió de ~950 líneas con tests
-8. [ ] CV en inglés: `cv-en.pdf`, imagen `og` en inglés — requiere su propio sí de Luis
+8. [ ] CV en inglés: `cv-en.pdf`, imagen `og` en inglés — sí de Luis el 2026-11-28; plan en `docs/planes/feat-cv-ingles.md`; PR #17, falta que Luis confirme el texto inglés del CV antes del merge
 
 ## Pendientes (Low, ideas, después de entregar)
 - Revisor PR #15: sin Low abiertos (los 6 se corrigieron en `d5077ad`); su informe está como comentario en la PR.
@@ -60,11 +60,11 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - [x] Cierre de la tarea 7 — PR #16
 
 ## Para retomar
-- Fecha y hora: sáb 28 nov 2026 (web bilingüe publicada)
-- `main` = merge de la PR #16 (su padre es `a2b6e54`, merge de la PR #15). Hechas las tareas 1-7. Sin otras PR abiertas.
-- Última verificación (2026-11-28, tras el despliegue de la PR #15): CI y despliegue en verde; `/en/` 200 con `lang="en"`; sitemap con 2 URL; `npm run links`: 12 enlaces, 0 rotos; 115 tests en verde; Lighthouse (mediana de 3) en el enlace público, `/` y `/en/`: 100/100/100/100, LCP 811 y 808 ms, CLS 0.
-- En curso: nada. La tarea 8 (CV en inglés: `cv/cv-en.html`, `public/cv-en.pdf`, imagen `og` en inglés, tests) pide el sí de Luis; hasta entonces `/en/` enlaza el CV en español y lo dice.
+- Fecha y hora: sáb 28 nov 2026 (web bilingüe publicada; CV en inglés en revisión)
+- `main` = `a98d99a` (merge de la PR #16). Hechas las tareas 1-7. Abierta: la PR #17 (tarea 8, rama `feat/cv-ingles`).
+- Última verificación: rama de la tarea 8 con 123 tests en verde en local. Antes (2026-11-28, tras el despliegue de la PR #15): CI y despliegue en verde; `/en/` 200 con `lang="en"`; sitemap con 2 URL; `npm run links`: 12 enlaces, 0 rotos; 115 tests en verde; Lighthouse (mediana de 3) en el enlace público, `/` y `/en/`: 100/100/100/100, LCP 811 y 808 ms, CLS 0.
+- En curso: tarea 8 (CV en inglés: `cv/cv-en.html`, `public/cv-en.pdf`, `og-en.png`, tests). Hasta que se fusione, `/en/` enlaza el CV en español y lo dice.
 - No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini) y no afectan al producto.
 - Cambios temporales que hay que deshacer: ninguno.
-- Esperando a Luis: nada (frases en inglés fijadas el 2026-11-28: "1st-year Multiplatform App Development (DAM) student" y "Looking for an internship"). Opcional: decir en el README de Duly y de mcp-bedrock-bridge que se hicieron con agentes de IA (Low de la PR #4).
-- Primer paso (una línea): proyecto bilingüe entregado; si Luis aprueba la tarea 8, planificarla con `$siguiente-tarea`.
+- Esperando a Luis: confirmar el texto inglés de su CV (`cv/cv-en.html`) antes del merge de la PR #17. Opcional: decir en el README de Duly y de mcp-bedrock-bridge que se hicieron con agentes de IA (Low de la PR #4).
+- Primer paso (una línea): con el visto bueno de Luis al texto, fusionar la PR #17, comprobar `/cv-en.pdf` y `/og-en.png` en el enlace público y cerrar la tarea 8.
