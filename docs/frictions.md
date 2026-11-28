@@ -170,3 +170,14 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** PR #14 y la rama `feat/version-ingles-wip`
 - **¿Se repite?:** no (candidata a lección: estimar aparte el reindentado cuando un cambio envuelve código existente)
 - **Estado:** resuelto
+
+## 2026-11-28 - Cabecera móvil a 320 px con el enlace de idioma
+
+- **Tipo:** IA
+- **Qué intentaba:** añadir el enlace de idioma (EN/ES) a la cabecera de una fila (tarea 7, A2).
+- **Qué pasó:** a 320 px con fuente ancha la cabecera pasó a dos filas (68 px) en las dos páginas; tras reducir huecos, en español seguía en 66 px (palabras más largas). Es el riesgo que el crítico del plan ya había señalado.
+- **Coste:** 3 intentos con el test de la 5b (el tercero dejó 320 y 390 px en verde en las dos páginas)
+- **Cómo lo rodeé:** a 320 px, letra de 13 px, márgenes de 12 px, huecos de 8 px y un enlace de idioma más compacto. No hizo falta el plan B (mover el enlace al bloque de inicio).
+- **Prueba:** `tests/mejoras.spec.js` ("the mobile header fits in one row"), PR #15
+- **¿Se repite?:** no
+- **Estado:** resuelto

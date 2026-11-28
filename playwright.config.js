@@ -16,7 +16,7 @@ export default defineConfig({
     {
       name: "mobile",
       use: { ...devices["Pixel 7"] },
-      testMatch: /(nucleo|contacto)\.spec\.js/,
+      testMatch: /(nucleo|contacto|idiomas)\.spec\.js/,
       // Desktop sizes would only repeat the desktop project.
       grepInvert: /1366|1920/,
     },

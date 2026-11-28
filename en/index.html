@@ -1,0 +1,291 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="color-scheme" content="light dark" />
+    <title>Luis Miguel Castel Osuna · DAM student</title>
+    <meta
+      name="description"
+      content="Portfolio of Luis Miguel Castel Osuna, a Multiplatform App Development (DAM) student looking for an internship (FCT)."
+    />
+    <link rel="canonical" href="https://devcaos.github.io/en/" />
+    <link rel="alternate" hreflang="es" href="https://devcaos.github.io/" />
+    <link rel="alternate" hreflang="en" href="https://devcaos.github.io/en/" />
+    <link
+      rel="alternate"
+      hreflang="x-default"
+      href="https://devcaos.github.io/"
+    />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:locale:alternate" content="es_ES" />
+    <meta property="og:url" content="https://devcaos.github.io/en/" />
+    <meta
+      property="og:title"
+      content="Luis Miguel Castel Osuna · DAM student"
+    />
+    <meta
+      property="og:description"
+      content="Multiplatform App Development student looking for an internship (FCT). Projects, technologies and contact."
+    />
+    <meta property="og:image" content="https://devcaos.github.io/og.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta
+      property="og:image:alt"
+      content="Luis Miguel Castel Osuna, DAM student looking for an internship (FCT) · English C1"
+    />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="stylesheet" href="/src/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Sections">
+        <a class="site-nav__home" href="#name">Luis Miguel</a>
+        <ul>
+          <li><a href="#proyectos">Projects</a></li>
+          <li><a href="#tecnologias">Technologies</a></li>
+          <li><a href="#contacto">Contact</a></li>
+        </ul>
+        <a
+          class="site-nav__lang"
+          href="/"
+          hreflang="es"
+          lang="es"
+          aria-label="Español"
+          >ES</a
+        >
+      </nav>
+    </header>
+    <main>
+      <section class="hero" aria-labelledby="name">
+        <p class="hero__kicker">Portfolio</p>
+        <h1 id="name">Luis Miguel Castel Osuna</h1>
+        <p class="hero__studies">
+          1st-year Multiplatform App Development (DAM) student at IES Antonio
+          Gala (Palma del Río, Spain).
+        </p>
+        <p class="hero__goal">
+          Looking for an <strong>internship (FCT)</strong> in software
+          development. I'm especially interested in cybersecurity.
+        </p>
+        <p class="hero__languages">
+          English <strong>C1</strong> certified (CEALM, University of Jaén)
+        </p>
+        <p class="hero__location">Fuente Palmera (Córdoba, Spain)</p>
+        <p class="hero__actions">
+          <a class="button" href="https://github.com/devcaos"
+            >View my code on GitHub</a
+          >
+          <a
+            class="button button--secondary"
+            href="/cv.pdf"
+            hreflang="es"
+            download="CV-Luis-Miguel-Castel-Osuna.pdf"
+            >Download CV (PDF, in Spanish)</a
+          >
+        </p>
+      </section>
+
+      <section class="projects" id="proyectos" aria-labelledby="projects-title">
+        <h2 id="projects-title">Projects</h2>
+        <p class="section-intro">
+          Real projects, with the code open on GitHub. I built Haunted Repo and
+          Duly by directing AI agents: I decide what gets done and approve every
+          change, and the code is checked by automated tests and, in Haunted
+          Repo, a reviewer agent.
+        </p>
+        <div class="projects__grid">
+          <article class="project">
+            <h3>Haunted Repo</h3>
+            <p class="project__context">
+              Kiroween 2026 · A tool for understanding code
+            </p>
+            <p>
+              Finds the key files of a repository you do not understand yet and
+              helps you master them with your own Kiro as a tutor.
+            </p>
+            <p>
+              <strong>Technical challenge:</strong> a website cannot grade
+              free-form answers, so the tutor is a Kiro Power with an MCP
+              server. Everything works without paid AI APIs and without asking
+              for any token.
+            </p>
+            <ul class="tags" aria-label="Haunted Repo technologies">
+              <li>TypeScript</li>
+              <li>MCP</li>
+              <li>Vite</li>
+              <li>Playwright</li>
+              <li>GitHub Pages</li>
+            </ul>
+            <p class="project__links">
+              <a href="https://github.com/devcaos/haunted-repo"
+                >Code <span class="external" aria-hidden="true">↗</span
+                ><span class="visually-hidden"> of Haunted Repo</span></a
+              >
+              <a href="https://devcaos.github.io/haunted-repo/"
+                >Demo <span class="external" aria-hidden="true">↗</span
+                ><span class="visually-hidden"> of Haunted Repo</span></a
+              >
+              <a href="https://youtu.be/frjs4b9tGpM"
+                >Video <span class="external" aria-hidden="true">↗</span
+                ><span class="visually-hidden"> of Haunted Repo</span></a
+              >
+            </p>
+          </article>
+
+          <article class="project">
+            <h3>Duly</h3>
+            <p class="project__context">
+              Amazon's <i>Build, Ship, Shape</i> hackathon · October 2026
+            </p>
+            <p>
+              An Alexa+ assistant for household paperwork: it manages deadlines,
+              invoices and warranties, and warns you when a bill is higher than
+              usual.
+            </p>
+            <p>
+              <strong>Technical challenge:</strong> the MCP server speaks two
+              versions of the protocol (2025-11-25 and 2026-07-28) and answers
+              each client in the version it uses.
+            </p>
+            <ul class="tags" aria-label="Duly technologies">
+              <li>TypeScript</li>
+              <li>Next.js</li>
+              <li>MCP</li>
+              <li>Amazon Bedrock</li>
+              <li>DynamoDB</li>
+              <li>Vercel</li>
+            </ul>
+            <p class="project__links">
+              <a href="https://github.com/devcaos/duly"
+                >Code <span class="external" aria-hidden="true">↗</span
+                ><span class="visually-hidden"> of Duly</span></a
+              >
+              <a href="https://duly-home.vercel.app"
+                >Demo <span class="external" aria-hidden="true">↗</span
+                ><span class="visually-hidden"> of Duly</span></a
+              >
+              <a href="https://youtu.be/9Xjkxit_8rY"
+                >Video <span class="external" aria-hidden="true">↗</span
+                ><span class="visually-hidden"> of Duly</span></a
+              >
+            </p>
+          </article>
+
+          <article class="project">
+            <h3>mcp-bedrock-bridge</h3>
+            <p class="project__context">Open-source library</p>
+            <p>
+              A dependency-free TypeScript library for using the tools of an MCP
+              server with the Amazon Bedrock Converse API.
+            </p>
+            <p>
+              <strong>Technical challenge:</strong> if a tool result mixes text
+              and JSON, Bedrock stops offering the tools to the model without
+              raising any error. The library generates schemas, names and
+              results that Bedrock accepts.
+            </p>
+            <ul class="tags" aria-label="mcp-bedrock-bridge technologies">
+              <li>TypeScript</li>
+              <li>MCP</li>
+              <li>Amazon Bedrock</li>
+            </ul>
+            <p class="project__links">
+              <a href="https://github.com/devcaos/mcp-bedrock-bridge"
+                >Code <span class="external" aria-hidden="true">↗</span
+                ><span class="visually-hidden"> of mcp-bedrock-bridge</span></a
+              >
+            </p>
+          </article>
+        </div>
+      </section>
+
+      <section class="skills" id="tecnologias" aria-labelledby="skills-title">
+        <h2 id="skills-title">Technologies</h2>
+        <p class="section-intro">
+          What I study and use every day, and the stack I have built my projects
+          with by directing AI agents.
+        </p>
+        <div class="skills__groups">
+          <div class="skills__group">
+            <h3>What I study and use daily</h3>
+            <ul class="tags">
+              <li>Java (learning)</li>
+              <li>Git and GitHub</li>
+              <li>Linux and Windows</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3>My projects' stack</h3>
+            <ul class="tags">
+              <li>TypeScript and JavaScript</li>
+              <li>HTML and CSS</li>
+              <li>MCP</li>
+              <li>AWS: Bedrock and DynamoDB</li>
+              <li>Vercel</li>
+              <li>Playwright</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3>AI tools</h3>
+            <ul class="tags">
+              <li>Claude Code</li>
+              <li>Codex</li>
+              <li>GitHub Copilot</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contacto" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contact</h2>
+        <p class="section-intro">
+          If you are looking for someone for an internship (FCT, the work
+          placement in Spanish vocational training), get in touch. I reply by
+          email or LinkedIn.
+        </p>
+        <ul class="contact__list">
+          <li>
+            <span class="contact__label">Email</span>
+            <a href="mailto:lmcastel.devcaos@gmail.com"
+              >lmcastel.devcaos@gmail.com</a
+            >
+          </li>
+          <li>
+            <span class="contact__label">GitHub</span>
+            <a href="https://github.com/devcaos">github.com/devcaos</a>
+          </li>
+          <li>
+            <span class="contact__label">LinkedIn</span>
+            <a
+              href="https://www.linkedin.com/in/luis-miguel-castel-osuna-259518452/"
+              >Luis Miguel Castel Osuna</a
+            >
+          </li>
+        </ul>
+        <p class="contact__cv">
+          <a
+            class="button"
+            href="/cv.pdf"
+            hreflang="es"
+            download="CV-Luis-Miguel-Castel-Osuna.pdf"
+            >Download CV (PDF, in Spanish)</a
+          >
+        </p>
+      </section>
+    </main>
+    <footer class="site-footer">
+      <p>
+        I built this website by directing AI agents (Claude Code, with reviews
+        from other agents): I decide and approve every change. The plans and
+        decisions are in
+        <a href="https://github.com/devcaos/devcaos.github.io"
+          >this website's repository</a
+        >.
+      </p>
+    </footer>
+  </body>
+</html>

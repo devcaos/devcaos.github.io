@@ -1,6 +1,9 @@
 import { test, expect } from "@playwright/test";
 import { pages } from "./pages.js";
 
+// The first-screen scenario is E1 in Spanish; its English equivalent is E8 (docs/idea.md).
+const firstScreen = { es: "E1", en: "E8" };
+
 const firstScreenSizes = [
   { width: 390, height: 844 },
   { width: 1366, height: 768 },
@@ -8,7 +11,7 @@ const firstScreenSizes = [
 
 for (const p of pages) {
   for (const size of firstScreenSizes) {
-    test(`E1 [${p.lang}] name, studies and internship goal are in the first screen at ${size.width}x${size.height}`, async ({
+    test(`${firstScreen[p.lang]} [${p.lang}] name, studies and internship goal are in the first screen at ${size.width}x${size.height}`, async ({
       page,
     }) => {
       await page.setViewportSize(size);

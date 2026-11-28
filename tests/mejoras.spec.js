@@ -69,12 +69,15 @@ for (const p of pages) {
         .locator(".site-header")
         .evaluate((header) => header.getBoundingClientRect().height);
       expect(height).toBeLessThanOrEqual(56);
-      // The section links stay reachable.
+      // The section links and the language switch stay reachable.
       await expect(
         page
           .getByRole("navigation", { name: p.t.nav })
           .getByRole("link", { name: p.t.contact }),
       ).toBeVisible();
+      await expect(
+        page.getByRole("link", { name: p.t.switchLabel }),
+      ).toBeInViewport({ ratio: 1 });
     });
   }
 
