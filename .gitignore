@@ -1,0 +1,15 @@
+# Secrets
+.env
+.env.local
+.env*.local
+
+# Dependencies and builds
+node_modules/
+dist/
+build/
+target/
+coverage/
+
+# Playwright
+test-results/
+playwright-report/
