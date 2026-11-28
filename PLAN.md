@@ -16,7 +16,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - Plan del agente: Claude (suscripción de Luis), sin fecha de fin conocida (supuesto). Uso semanal: sin medir (página Usage de T3 Code). Cada subagente gasta aparte.
 
 ## En curso
-- Tarea 7, A2 (página `/en/`), PR #15. A1 (tests por idioma) fusionada en la PR #14. Plan: `docs/planes/feat-version-ingles.md`.
+- Nada. Tarea 7 cerrada; la 8 (CV en inglés) espera el sí de Luis.
 
 ## Siguientes (en orden)
 1. [x] Núcleo (E1, E7): `npm run check`, CI, despliegue en GitHub Pages y primera pantalla con nombre, estudios y enlace a GitHub en https://devcaos.github.io — terminado: el enlace público responde 200; tests de E1 y E7 pasan a 390x844 y 1366x768; sin scroll horizontal a 390 px — tamaño estimado con tests: ~250 líneas
@@ -31,7 +31,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 
 — Descongelado el 2026-11-28 por decisión de Luis (web bilingüe, ver `docs/decisiones.md`) —
 
-7. [ ] Página en inglés `/en/` (E8): criterios en `docs/planes/feat-version-ingles.md`; PR 0 de docs (#13), luego PR A partida en A1 (tests por idioma, #14) y A2 (página `/en/`) porque salió de ~950 líneas con tests
+7. [x] Página en inglés `/en/` (E8): criterios en `docs/planes/feat-version-ingles.md`; PR 0 de docs (#13), luego PR A partida en A1 (tests por idioma, #14) y A2 (página `/en/`) porque salió de ~950 líneas con tests
 8. [ ] CV en inglés: `cv-en.pdf`, imagen `og` en inglés — requiere su propio sí de Luis
 
 ## Pendientes (Low, ideas, después de entregar)
@@ -55,13 +55,15 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - [x] Perfil de GitHub: campo web, descripción y topics del repo, enlace en el README del perfil (`devcaos/devcaos`, PR #1)
 - [x] Revisión final y cierre del desarrollo — PR #11
 - [x] Decisión del enlace al perfil de GitHub apuntada en `docs/decisiones.md` — PR #12
+- [x] Tarea 7, web bilingüe: decisión y plan (PR #13), tests por idioma (PR #14), página `/en/` (PR #15) y enlace del perfil a `/en/` (`devcaos/devcaos` PR #2)
+- [x] Cierre de la tarea 7 — PR #16
 
 ## Para retomar
-- Fecha y hora: sáb 28 nov 2026 (versión en inglés en la PR #15)
-- `main` = merge de la PR #14 (hash `d3424e9`). Las tareas 1-6 y A1 están hechas. Abierta: la PR #15 (A2).
-- Última verificación: rama de A2 con 115 tests en verde en local; Lighthouse local de `/` y `/en/` 100/100/100/100, LCP 763 y 755 ms. Web publicada antes de A2: 200, `/cv.pdf` 200, 11 enlaces con 0 rotos. Falta comprobar tras el despliegue: `/en/` 200, enlaces (`npm run links` ya incluye `/en/`) y Lighthouse en el enlace público.
-- En curso: tarea 7 (web bilingüe). Luis aprobó el plan completo y cambiar el enlace del README del perfil a `/en/` cuando esté publicada (2026-11-28). El CV en inglés (tarea 8) pide otro sí.
+- Fecha y hora: sáb 28 nov 2026 (web bilingüe publicada)
+- `main` = merge de la PR #16 (su padre es `a2b6e54`, merge de la PR #15). Hechas las tareas 1-7. Sin otras PR abiertas.
+- Última verificación (2026-11-28, tras el despliegue de la PR #15): CI y despliegue en verde; `/en/` 200 con `lang="en"`; sitemap con 2 URL; `npm run links`: 12 enlaces, 0 rotos; 115 tests en verde; Lighthouse en el enlace público, `/` y `/en/`: 100/100/100/100, LCP 811 y 808 ms, CLS 0.
+- En curso: nada. La tarea 8 (CV en inglés: `cv/cv-en.html`, `public/cv-en.pdf`, imagen `og` en inglés, tests) pide el sí de Luis; hasta entonces `/en/` enlaza el CV en español y lo dice.
 - No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini) y no afectan al producto.
 - Cambios temporales que hay que deshacer: ninguno.
 - Esperando a Luis: nada (frases en inglés fijadas el 2026-11-28: "1st-year Multiplatform App Development (DAM) student" y "Looking for an internship"). Opcional: decir en el README de Duly y de mcp-bedrock-bridge que se hicieron con agentes de IA (Low de la PR #4).
-- Primer paso (una línea): tras fusionar A2, comprobar `/en/` en el enlace público, borrar la rama `feat/version-ingles-wip` (local y remota) y cambiar el enlace del README del perfil a `https://devcaos.github.io/en/` (aprobado por Luis).
+- Primer paso (una línea): proyecto bilingüe entregado; si Luis aprueba la tarea 8, planificarla con `$siguiente-tarea`.
