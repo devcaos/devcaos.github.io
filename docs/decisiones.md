@@ -25,6 +25,13 @@ Una línea por decisión importante: qué se eligió y por qué.
 
 Fuentes de la investigación de escenarios (consultadas el 2026-11-28): encuesta de Profy.dev a 60 responsables de contratación (dev.to/profydev, 2021); guías de freeCodeCamp, Codecademy, Scrimba, Coderhouse y Jobrise (opinión, no estudios); auditoría de 50 portfolios (dev.to/robobobboy). La cifra de "30 segundos" no tiene estudio detrás.
 
+Revisión de diseño del 2026-11-28 (hilo "Crítico artístico del portfolio", Gemini 3.8 Flash). Luis: "aplica las que él haya recomendado y tú veas que tienen sentido y una base sólida".
+
+| Fecha | Decisión | Por qué | Alternativas descartadas |
+|---|---|---|---|
+| 2026-11-28 | Tarea 5b: inglés C1 en la primera pantalla; 3 tarjetas en una fila en escritorio; botones a ancho completo en móvil; cabecera de una fila desde ~360 px; flecha ↗ en enlaces externos; "Inglés C1" en la imagen al compartir | Propuestas del crítico con base comprobable (dato del CV, maquetación visible en capturas) | — |
+| 2026-11-28 | Tecnologías: títulos "Estudio y uso a diario" / "Stack de mis proyectos" / "Herramientas de IA" | Quita el tono de excusa sin afirmar un dominio que el README de haunted-repo contradice | Presentar TypeScript como "stack dominado" (ver Rechazado) |
+
 ## Rechazado (no volver a proponer sin evidencia nueva)
 
 | Fecha | Propuesta | Quién la hizo | Por qué no |
@@ -32,3 +39,6 @@ Fuentes de la investigación de escenarios (consultadas el 2026-11-28): encuesta
 | 2026-11-28 | Modo completo con imágenes generadas por Gemini o ChatGPT | Luis | Luis lo retiró: lo propuso para ver subagentes, y las guías priorizan lo tipográfico. Los subagentes se usan igualmente (nivel 2) |
 | 2026-11-28 | Formulario de contacto (Formspree u otro) | Agente (como opción) | Pieza externa que puede romperse; a un reclutador le basta `mailto:` |
 | 2026-11-28 | React como base de la web | Agente (como opción) | Demasiado pesado para una web casi sin interacción |
+| 2026-11-28 | Presentar TypeScript, Playwright y MCP como "stack dominado" | Crítico (Gemini) | El README de haunted-repo dice que Luis aún no revisa TypeScript; un reclutador lo preguntaría |
+| 2026-11-28 | Mostrar LinkedIn como `linkedin.com/in/luismiguelcastel` | Crítico (Gemini) | Esa URL no es el perfil de Luis (la inventó); se mantiene su nombre como texto del enlace |
+| 2026-11-28 | Tecnologías en la imagen al compartir | Crítico (Gemini) | Recarga la tarjeta; solo se añade "Inglés C1" |

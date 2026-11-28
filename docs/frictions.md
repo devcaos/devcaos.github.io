@@ -104,3 +104,25 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** PR #3
 - **¿Se repite?:** no
 - **Estado:** resuelto
+
+## 2026-11-28 — Despliegue de GitHub Pages fallido tras la PR #6
+
+- **Tipo:** herramienta (GitHub Actions / Pages)
+- **Qué intentaba:** publicar la tarea 5.
+- **Qué pasó:** `actions/deploy-pages@v5` dio "Fetching artifact metadata failed... re-run the deployment at a later time". Al relanzar el job, falló por "Multiple artifacts named github-pages" (el relanzamiento sube un segundo artefacto en la misma ejecución). Los 4 despliegues anteriores, con el mismo workflow, funcionaron.
+- **Coste:** 1 relanzamiento
+- **Cómo lo rodeé:** dejar que el siguiente merge despliegue; añadir `workflow_dispatch` para poder relanzar con una ejecución nueva.
+- **Prueba:** ejecución 46154439536 (intentos 1 y 2)
+- **¿Se repite?:** no
+- **Estado:** abierto hasta comprobar el despliegue de la tarea 5b
+
+## 2026-11-28 — El crítico de diseño inventó una URL
+
+- **Tipo:** IA
+- **Qué intentaba:** revisión estética con Gemini 3.8 Flash en un hilo aparte.
+- **Qué pasó:** propuso mostrar LinkedIn como `linkedin.com/in/luismiguelcastel`, que no es el perfil de Luis. El resto de propuestas eran comprobables.
+- **Coste:** ninguna ronda (se detectó al contrastar)
+- **Cómo lo rodeé:** contrastar cada propuesta con el repo y el CV antes de aplicarla; descartada en `docs/decisiones.md`.
+- **Prueba:** hilo "Crítico artístico del portfolio"
+- **¿Se repite?:** no
+- **Estado:** resuelto
