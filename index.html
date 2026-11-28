@@ -12,6 +12,16 @@
     <link rel="stylesheet" href="/src/styles.css" />
   </head>
   <body>
+    <header class="site-header">
+      <nav class="site-nav" aria-label="Secciones">
+        <a class="site-nav__home" href="#name">Luis Miguel</a>
+        <ul>
+          <li><a href="#proyectos">Proyectos</a></li>
+          <li><a href="#tecnologias">Tecnologías</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </header>
     <main>
       <section class="hero" aria-labelledby="name">
         <p class="hero__kicker">Portfolio</p>
@@ -140,6 +150,70 @@
             </p>
           </article>
         </div>
+      </section>
+
+      <section class="skills" id="tecnologias" aria-labelledby="skills-title">
+        <h2 id="skills-title">Tecnologías</h2>
+        <p class="section-intro">
+          Separo lo que manejo yo de lo que se ha usado en mis proyectos
+          dirigiendo agentes de IA.
+        </p>
+        <div class="skills__groups">
+          <div class="skills__group">
+            <h3>Lo que estudio y uso</h3>
+            <ul class="tags">
+              <li>Java (en formación)</li>
+              <li>Git y GitHub</li>
+              <li>Linux y Windows</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3>En mis proyectos, con agentes de IA</h3>
+            <ul class="tags">
+              <li>TypeScript y JavaScript</li>
+              <li>HTML y CSS</li>
+              <li>MCP</li>
+              <li>AWS: Bedrock y DynamoDB</li>
+              <li>Vercel</li>
+              <li>Playwright</li>
+            </ul>
+          </div>
+          <div class="skills__group">
+            <h3>Herramientas de IA</h3>
+            <ul class="tags">
+              <li>Claude Code</li>
+              <li>Codex</li>
+              <li>GitHub Copilot</li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="contact" id="contacto" aria-labelledby="contact-title">
+        <h2 id="contact-title">Contacto</h2>
+        <p class="section-intro">
+          Si buscas a alguien para prácticas (FCT), escríbeme. Respondo por
+          email o por LinkedIn.
+        </p>
+        <ul class="contact__list">
+          <li>
+            <span class="contact__label">Email</span>
+            <a href="mailto:lmcastel.devcaos@gmail.com"
+              >lmcastel.devcaos@gmail.com</a
+            >
+          </li>
+          <li>
+            <span class="contact__label">GitHub</span>
+            <a href="https://github.com/devcaos">github.com/devcaos</a>
+          </li>
+          <li>
+            <span class="contact__label">LinkedIn</span>
+            <a
+              href="https://www.linkedin.com/in/luis-miguel-castel-osuna-259518452/"
+              >Luis Miguel Castel Osuna</a
+            >
+          </li>
+        </ul>
       </section>
     </main>
   </body>

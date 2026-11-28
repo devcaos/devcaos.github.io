@@ -211,3 +211,95 @@ h2 {
   clip-path: inset(50%);
   white-space: nowrap;
 }
+
+/* Header and navigation */
+html {
+  scroll-padding-block-start: 6rem; /* taller than the two-row mobile header */
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  html {
+    scroll-behavior: smooth;
+  }
+}
+
+.site-header {
+  position: sticky;
+  inset-block-start: 0;
+  z-index: 1;
+  border-block-end: 1px solid var(--color-border);
+  background-color: var(--color-bg);
+}
+
+.site-nav {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.25rem 1rem;
+  max-inline-size: 60rem;
+  margin-inline: auto;
+  padding: 0.75rem var(--space);
+}
+
+.site-nav ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.25rem 1.25rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.site-nav a {
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.site-nav a:hover {
+  text-decoration: underline;
+}
+
+.site-nav__home {
+  color: var(--color-text);
+}
+
+/* Technologies */
+.skills,
+.contact {
+  padding-block: 0 clamp(2.5rem, 1rem + 6vw, 5rem);
+}
+
+.skills__groups {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: 1.5rem;
+}
+
+.skills__group h3 {
+  margin-block: 0 0.5rem;
+  font-size: 1.0625rem;
+}
+
+/* Contact */
+.contact__list {
+  display: grid;
+  gap: 1rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.contact__label {
+  display: block;
+  color: var(--color-muted);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+
+.contact__list a {
+  font-size: 1.125rem;
+  font-weight: 600;
+}
