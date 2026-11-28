@@ -123,5 +123,12 @@ for (const p of pages) {
       missing,
       `lines of ${cv.source} missing from public/${cv.pdf}: run \`npm run cv\``,
     ).toEqual([]);
+    // The other direction: a phrase deleted from the source but still in the PDF is not
+    // caught by the line check. Without spaces both texts are identical, so compare exactly.
+    const whole = squash(await page.locator("body").innerText()).toLowerCase();
+    expect(
+      pdf === whole,
+      `public/${cv.pdf} has different text from ${cv.source}: run \`npm run cv\``,
+    ).toBe(true);
   });
 }

@@ -1,5 +1,7 @@
 # Cómo trabajamos (reglas comunes)
 
+> Nota de este repo: las rutas `2-dia-0/`, `3-repo/`, `5-t3-code/`, `6-opcional/`, `textos/` y `CHANGELOG.md` que aparecen más abajo son de la plantilla de la que salió este archivo; no existen aquí. Para cambiar una regla, cámbiala aquí y en `CLAUDE.md` / `AGENTS.md`, y apunta el motivo en `docs/decisiones.md`.
+
 Este archivo es el núcleo de la plantilla. Vale para el camino por defecto (T3 Code con tu agente: `3-repo/`, `5-t3-code/`) y para el opcional de Kiro (`6-opcional/kiro/`). Se copia al repo como `docs/como-trabajamos.md` (las rutas `docs/...` son las del repo); `CLAUDE.md` y `AGENTS.md` resumen estas reglas. Si cambias una, cámbiala aquí primero.
 
 Cada regla dice de dónde sale: **[R]** retro de Haunted Repo (`textos/retro-kiroween-2026.md`, 27 nov 2026), **[M]** memoria del proyecto Kiroween, **[V1]** plantilla v1 (Duly), **[D]** comparación Duly / Haunted y traspasos de Duly (`textos/comparacion-dully-haunted-repo.md`, `textos/traspasos-dully-lecciones.md`, 27 nov 2026), **[L]** decisión de Luis en conversación (27 nov 2026).

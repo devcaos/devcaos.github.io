@@ -35,14 +35,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 8. [x] CV en inglés: `cv-en.pdf`, imagen `og` en inglés — sí de Luis el 2026-11-28; plan en `docs/planes/feat-cv-ingles.md`; PR #17; Luis confirmó el texto inglés del CV
 
 ## Pendientes (Low, ideas, después de entregar)
-- Revisor PR #15: sin Low abiertos (los 6 se corrigieron en `d5077ad`); su informe está como comentario en la PR.
-- Low (revisor PR #17): `npm run cv` regenera siempre los dos PDF y git ve cambiado el que no se tocó (se descarta con `git checkout public/<pdf>`); aceptar un argumento `es`/`en` si molesta.
-- Low (revisor PR #1): `docs/como-trabajamos.md` cita rutas de la plantilla (`3-repo/`, `6-opcional/`, `CHANGELOG.md`) que no existen en este repo.
-- Low (revisor PR #2): `deploy` vuelve a construir en vez de reutilizar el `dist/` de `check` (mismo commit y lockfile; opcional).
-- Low (revisor PR #4): los README de duly y mcp-bedrock-bridge no dicen que se hicieran con agentes de IA; añadirlo o tenerlo en cuenta en la tarea 6.
-- Low (revisor PR #5): el test "PDF al día" solo mira en un sentido; si se borra una frase de `cv/cv.html` sin regenerar, no lo detecta (el teléfono sí lo detecta el test de privacidad).
-- Low (revisor PR #6): solo hay favicon SVG; Safari antiguo puede pedir `/favicon.ico` y recibir 404. Añadir un `apple-touch-icon` PNG si se quiere.
-- Modern Web Guidance: probado el 2026-11-28 en una carpeta aparte. Es el paquete oficial de GoogleChrome y se usa con `npx -y modern-web-guidance@latest search|retrieve|legacy-scan`, sin instalar nada en el repo. Instalar su skill (`install`) solo si hace falta.
+- Low (revisor PR #4): los README de `duly` y `mcp-bedrock-bridge` no dicen que se hicieran con agentes de IA. La web solo lo afirma de Haunted Repo y Duly, así que falta solo en Duly (una frase en su README; es otro repo de Luis, necesita su sí).
 
 ## Hecho
 - [x] Arranque: plantilla copiada y rellenada — PR #1
@@ -61,13 +54,14 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - [x] Cierre de la tarea 7 — PR #16
 - [x] Tarea 8, CV en inglés (`/cv-en.pdf`) e imagen al compartir en inglés (`/og-en.png`) — PR #17
 - [x] Cierre de la tarea 8 — PR #18
+- [x] Pendientes: nota en `como-trabajamos.md`, test del PDF en los dos sentidos, `npm run cv -- es|en` y `apple-touch-icon` + `favicon.ico` — PR #19
 
 ## Para retomar
 - Fecha y hora: sáb 28 nov 2026 (web bilingüe con CV en inglés publicada)
-- `main` = merge de la PR #18 (su padre es `6f4f6e8`, merge de la PR #17). Hechas las tareas 1-8. Sin otras PR abiertas.
-- Última verificación (2026-11-28, tras el despliegue de la PR #17): CI y despliegue en verde; 123 tests; en el enlace público `/en/`, `/cv-en.pdf` (`application/pdf`), `/cv.pdf`, `/og-en.png` y `/og.png` responden 200; `/en/` enlaza `/cv-en.pdf` y `og-en.png`; `npm run links`: 12 enlaces, 0 rotos; Lighthouse (mediana de 3) en `/en/`: 100/100/100/100, LCP 905 ms, CLS 0.
-- En curso: nada.
+- `main` = `af59329` (merge de la PR #18). Hechas las tareas 1-8. Abierta: la PR #19 (`chore/pendientes`).
+- Última verificación: rama `chore/pendientes` con 126 tests en verde en local. Antes (2026-11-28, tras el despliegue de la PR #17): CI y despliegue en verde; 123 tests; en el enlace público `/en/`, `/cv-en.pdf` (`application/pdf`), `/cv.pdf`, `/og-en.png` y `/og.png` responden 200; `/en/` enlaza `/cv-en.pdf` y `og-en.png`; `npm run links`: 12 enlaces, 0 rotos; Lighthouse (mediana de 3) en `/en/`: 100/100/100/100, LCP 905 ms, CLS 0.
+- En curso: PR #19 (limpieza de pendientes).
 - No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini) y no afectan al producto.
 - Cambios temporales que hay que deshacer: ninguno.
-- Esperando a Luis: nada (confirmó el texto inglés de su CV el 2026-11-28). Opcional: decir en el README de Duly y de mcp-bedrock-bridge que se hicieron con agentes de IA (Low de la PR #4).
-- Primer paso (una línea): proyecto bilingüe entregado; solo queda lo de "Pendientes" si Luis quiere seguir.
+- Esperando a Luis: nada (confirmó el texto inglés de su CV el 2026-11-28). Opcional: una frase en el README de Duly diciendo que se hizo con agentes de IA (Low de la PR #4; mcp-bedrock-bridge no hace falta).
+- Primer paso (una línea): tras fusionar la PR #19, comprobar `/apple-touch-icon.png` y `/favicon.ico` en el enlace público; el proyecto está entregado y solo queda lo de "Pendientes" si Luis quiere seguir.

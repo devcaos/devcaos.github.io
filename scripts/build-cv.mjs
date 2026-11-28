@@ -1,14 +1,23 @@
 // Renders the CV sources (cv/cv.html, cv/cv-en.html) to public/cv.pdf and public/cv-en.pdf
-// with Playwright's Chromium. Run it after editing a CV: `npm run cv`. Vite serves the PDFs.
+// with Playwright's Chromium. Run it after editing a CV: `npm run cv` (both) or
+// `npm run cv -- en` / `npm run cv -- es` (only one, so the other PDF stays untouched).
+// Vite serves the PDFs.
 import { chromium } from "@playwright/test";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import path from "node:path";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const cvs = [
-  { source: "cv.html", output: "cv.pdf" },
-  { source: "cv-en.html", output: "cv-en.pdf" },
-];
+const all = {
+  es: { source: "cv.html", output: "cv.pdf" },
+  en: { source: "cv-en.html", output: "cv-en.pdf" },
+};
+const only = process.argv[2];
+if (only !== undefined && !Object.hasOwn(all, only)) {
+  throw new Error(
+    `Unknown language "${only}": use es or en, or no argument for both.`,
+  );
+}
+const cvs = only ? [all[only]] : Object.values(all);
 
 const browser = await chromium.launch();
 try {
