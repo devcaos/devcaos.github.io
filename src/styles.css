@@ -1,0 +1,123 @@
+/* Design tokens. Light and dark values switch with prefers-color-scheme,
+   which works in every browser. Modern Web Guidance still lists light-dark()
+   as "Newly available" (checked 2026-11-28), so it is not used. */
+:root {
+  --color-bg-light: #fbfbf9;
+  --color-text-light: #1a1d1c;
+  --color-muted-light: #4a524f;
+  --color-accent-light: #0f6b63;
+  --color-accent-text-light: #ffffff;
+
+  --color-bg-dark: #121514;
+  --color-text-dark: #e8ebea;
+  --color-muted-dark: #b4bcb9;
+  --color-accent-dark: #5fd6c4;
+  --color-accent-text-dark: #0b1f1c;
+
+  --color-bg: var(--color-bg-light);
+  --color-text: var(--color-text-light);
+  --color-muted: var(--color-muted-light);
+  --color-accent: var(--color-accent-light);
+  --color-accent-text: var(--color-accent-text-light);
+
+  --font-sans:
+    system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial,
+    sans-serif;
+  --space: clamp(1rem, 0.5rem + 2vw, 2rem);
+
+  color-scheme: light dark;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --color-bg: var(--color-bg-dark);
+    --color-text: var(--color-text-dark);
+    --color-muted: var(--color-muted-dark);
+    --color-accent: var(--color-accent-dark);
+    --color-accent-text: var(--color-accent-text-dark);
+  }
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background-color: var(--color-bg);
+  color: var(--color-text);
+  font-family: var(--font-sans);
+  font-size: 1.0625rem;
+  line-height: 1.6;
+  overflow-wrap: break-word;
+}
+
+main {
+  max-inline-size: 60rem;
+  margin-inline: auto;
+  padding-inline: var(--space);
+}
+
+a {
+  color: var(--color-accent);
+  text-underline-offset: 0.2em;
+}
+
+a:focus-visible {
+  outline: 3px solid var(--color-accent);
+  outline-offset: 3px;
+}
+
+.hero {
+  padding-block: clamp(2.5rem, 1rem + 8vw, 7rem);
+}
+
+.hero > p {
+  max-inline-size: 60ch;
+  margin-block: 0 0.75rem;
+}
+
+.hero__kicker {
+  color: var(--color-accent);
+  font-size: 0.875rem;
+  font-weight: 700;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+h1 {
+  margin-block: 0 1rem;
+  font-size: clamp(2.25rem, 1.25rem + 4.5vw, 4.5rem);
+  line-height: 1.05;
+  letter-spacing: -0.02em;
+  text-wrap: balance;
+}
+
+.hero__studies {
+  font-size: clamp(1.125rem, 1rem + 0.6vw, 1.375rem);
+}
+
+.hero__location {
+  color: var(--color-muted);
+}
+
+.hero__actions {
+  margin-block-start: 1.5rem;
+}
+
+.button {
+  display: inline-block;
+  padding: 0.75em 1.25em;
+  border: 2px solid transparent; /* visible in Windows high contrast (forced-colors) */
+  border-radius: 0.5rem;
+  background-color: var(--color-accent);
+  color: var(--color-accent-text);
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.button:hover {
+  text-decoration: underline;
+}

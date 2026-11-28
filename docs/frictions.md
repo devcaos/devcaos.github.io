@@ -49,3 +49,36 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** PR #1
 - **¿Se repite?:** no
 - **Estado:** resuelto
+
+## 2026-11-28 — `git add -A` metió un archivo que debía esperar
+
+- **Tipo:** IA
+- **Qué intentaba:** subir los arreglos de la revisión de la PR #1.
+- **Qué pasó:** `git add -A` incluyó `.github/workflows/ci.yml`, que debía entrar en la tarea 1; la CI habría fallado sin `package.json`.
+- **Coste:** ninguna ronda (se vio en el log del commit y se sacó en el siguiente)
+- **Cómo lo rodeé:** `git rm --cached` y commit aparte; desde entonces, `git add` con rutas explícitas.
+- **Prueba:** PR #1, commit abf841e
+- **¿Se repite?:** no
+- **Estado:** resuelto
+
+## 2026-11-28 — html-validate y Prettier no coinciden en el estilo del HTML
+
+- **Tipo:** herramienta
+- **Qué intentaba:** pasar `npm run check` por primera vez.
+- **Qué pasó:** Prettier escribe `<!doctype html>` y `<meta ... />`; la configuración recomendada de html-validate exige lo contrario (6 errores).
+- **Coste:** ninguna ronda
+- **Cómo lo rodeé:** configurar `doctype-style: lowercase` y `void-style: selfclose` en `.htmlvalidate.json`.
+- **Prueba:** PR de la tarea 1
+- **¿Se repite?:** no
+- **Estado:** resuelto
+
+## 2026-11-28 — El hijo de Gemini no pudo crear su worktree
+
+- **Tipo:** herramienta (T3 Code)
+- **Qué intentaba:** revisión cruzada de la PR #2 con Gemini 4 Hydrogen vía `delegate_task` con `isolation: worktree`.
+- **Qué pasó:** "Workspace preparation failed during provision worktree": T3 Code usó la carpeta del proyecto del hilo (`C:\proyectos\portfolio`, sin git) en vez del repo.
+- **Coste:** 1 intento perdido
+- **Cómo lo rodeé:** relanzarlo con `isolation: shared`, solo lectura y la ruta absoluta del repo en el encargo. Solución de fondo: abrir el repo como proyecto en T3 Code.
+- **Prueba:** hilo del día 0, PR #2
+- **¿Se repite?:** no
+- **Estado:** abierto (hasta abrir el repo como proyecto)
