@@ -1,0 +1,82 @@
+import { test, expect } from "@playwright/test";
+
+test("E5 robots.txt and sitemap.xml are served and valid", async ({
+  request,
+}) => {
+  const robots = await request.get("/robots.txt");
+  expect(robots.status()).toBe(200);
+  expect(robots.headers()["content-type"]).toContain("text/plain");
+  const robotsText = await robots.text();
+  expect(robotsText).toContain("User-agent: *");
+  expect(robotsText).toContain(
+    "Sitemap: https://devcaos.github.io/sitemap.xml",
+  );
+
+  const sitemap = await request.get("/sitemap.xml");
+  expect(sitemap.status()).toBe(200);
+  expect(await sitemap.text()).toContain(
+    "<loc>https://devcaos.github.io/</loc>",
+  );
+});
+
+test("E5 favicon is declared and served", async ({ page, request }) => {
+  await page.goto("/");
+  await expect(page.locator('link[rel="icon"]')).toHaveAttribute(
+    "href",
+    "/favicon.svg",
+  );
+  const icon = await request.get("/favicon.svg");
+  expect(icon.status()).toBe(200);
+  expect(icon.headers()["content-type"]).toContain("image/svg+xml");
+});
+
+test("E5 share preview (Open Graph) is complete and its image exists", async ({
+  page,
+  request,
+}) => {
+  await page.goto("/");
+  const meta = (property) => page.locator(`meta[property="${property}"]`);
+  await expect(meta("og:title")).toHaveAttribute(
+    "content",
+    /Luis Miguel Castel Osuna/,
+  );
+  await expect(meta("og:description")).toHaveAttribute("content", /prácticas/);
+  await expect(meta("og:url")).toHaveAttribute(
+    "content",
+    "https://devcaos.github.io/",
+  );
+  await expect(meta("og:image")).toHaveAttribute(
+    "content",
+    "https://devcaos.github.io/og.png",
+  );
+  await expect(page.locator('link[rel="canonical"]')).toHaveAttribute(
+    "href",
+    "https://devcaos.github.io/",
+  );
+
+  const image = await request.get("/og.png");
+  expect(image.status()).toBe(200);
+  expect(image.headers()["content-type"]).toContain("image/png");
+  const body = await image.body();
+  // PNG header: width and height are big-endian integers at bytes 16-23.
+  expect(body.readUInt32BE(16)).toBe(1200);
+  expect(body.readUInt32BE(20)).toBe(630);
+});
+
+test("E5 no console errors and no failed requests on load", async ({
+  page,
+}) => {
+  const problems = [];
+  page.on("console", (message) => {
+    if (message.type() === "error") problems.push(`console: ${message.text()}`);
+  });
+  page.on("response", (response) => {
+    if (response.status() >= 400)
+      problems.push(`${response.status()} ${response.url()}`);
+  });
+  page.on("requestfailed", (request) =>
+    problems.push(`failed ${request.url()}: ${request.failure()?.errorText}`),
+  );
+  await page.goto("/", { waitUntil: "networkidle" });
+  expect(problems).toEqual([]);
+});

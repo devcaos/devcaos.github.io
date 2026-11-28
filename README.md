@@ -21,6 +21,9 @@ npx playwright install chromium   # first time only
 npm run dev     # local server at http://localhost:5173
 npm run check   # format + lint + HTML validation + build + tests
 npm run cv      # regenerate public/cv.pdf from cv/cv.html (run after editing the CV)
+npm run og      # regenerate the share preview image public/og.png
+npm run links   # check external links against the real sites (not in CI)
+npm run lighthouse -- https://devcaos.github.io/   # 3 Lighthouse runs, median vs thresholds
 ```
 
 ## How it was built
