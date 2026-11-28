@@ -52,14 +52,24 @@ for (const width of [320, 390]) {
   });
 }
 
-test("5b the mobile header fits in one row at 390px", async ({ page }) => {
-  await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("/");
-  const height = await page
-    .locator(".site-header")
-    .evaluate((header) => header.getBoundingClientRect().height);
-  expect(height).toBeLessThanOrEqual(56);
-});
+for (const width of [320, 390]) {
+  test(`5b the mobile header fits in one row at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 844 });
+    await page.goto("/");
+    const height = await page
+      .locator(".site-header")
+      .evaluate((header) => header.getBoundingClientRect().height);
+    expect(height).toBeLessThanOrEqual(56);
+    // The section links stay reachable.
+    await expect(
+      page
+        .getByRole("navigation", { name: "Secciones" })
+        .getByRole("link", { name: "Contacto" }),
+    ).toBeVisible();
+  });
+}
 
 test("5b external project links show an arrow hidden from screen readers", async ({
   page,
@@ -83,17 +93,6 @@ test("5b external project links show an arrow hidden from screen readers", async
   for (const name of names) {
     await expect(page.getByRole("link", { name, exact: true })).toHaveCount(1);
   }
-});
-
-test("5b the two-row header at 320px is shorter than the jump offset (6rem)", async ({
-  page,
-}) => {
-  await page.setViewportSize({ width: 320, height: 700 });
-  await page.goto("/");
-  const height = await page
-    .locator(".site-header")
-    .evaluate((header) => header.getBoundingClientRect().height);
-  expect(height).toBeLessThan(96);
 });
 
 for (const width of [864, 900, 1000]) {
