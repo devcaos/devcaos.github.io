@@ -74,6 +74,9 @@ test("E5 no console errors and no failed requests on load", async ({
     if (response.status() >= 400)
       problems.push(`${response.status()} ${response.url()}`);
   });
+  page.on("requestfailed", (request) =>
+    problems.push(`failed ${request.url()}: ${request.failure()?.errorText}`),
+  );
   await page.goto("/", { waitUntil: "networkidle" });
   expect(problems).toEqual([]);
 });
