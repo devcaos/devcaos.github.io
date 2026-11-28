@@ -39,6 +39,40 @@ for (const p of pages) {
 }
 
 for (const p of pages) {
+  test(`E5 [${p.lang}] apple-touch-icon is declared and served as a 180x180 PNG`, async ({
+    page,
+    request,
+  }) => {
+    await page.goto(p.path);
+    await expect(page.locator('link[rel="apple-touch-icon"]')).toHaveAttribute(
+      "href",
+      "/apple-touch-icon.png",
+    );
+    const icon = await request.get("/apple-touch-icon.png");
+    expect(icon.status()).toBe(200);
+    expect(icon.headers()["content-type"]).toContain("image/png");
+    const body = await icon.body();
+    expect(body.readUInt32BE(16)).toBe(180);
+    expect(body.readUInt32BE(20)).toBe(180);
+  });
+}
+
+test("E5 /favicon.ico is served (old browsers ask for it without a link)", async ({
+  request,
+}) => {
+  const icon = await request.get("/favicon.ico");
+  expect(icon.status()).toBe(200);
+  expect(icon.headers()["content-type"]).toContain("image/");
+  // ICO header: reserved 0, type 1 (icon), one image.
+  const body = await icon.body();
+  expect([
+    body.readUInt16LE(0),
+    body.readUInt16LE(2),
+    body.readUInt16LE(4),
+  ]).toEqual([0, 1, 1]);
+});
+
+for (const p of pages) {
   test(`E5 [${p.lang}] share preview (Open Graph) is complete and its image exists`, async ({
     page,
     request,
