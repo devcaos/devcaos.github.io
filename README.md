@@ -20,6 +20,7 @@ npm install
 npx playwright install chromium   # first time only
 npm run dev     # local server at http://localhost:5173
 npm run check   # format + lint + HTML validation + build + tests
+npm run cv      # regenerate public/cv.pdf from cv/cv.html (run after editing the CV)
 ```
 
 ## How it was built
