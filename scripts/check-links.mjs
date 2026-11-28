@@ -3,8 +3,13 @@
 // LinkedIn blocks automated requests (status 999), so its links are only listed.
 import { readFileSync } from "node:fs";
 
-// Both pages and the CV source (the published PDF is generated from it).
-const html = ["../index.html", "../en/index.html", "../cv/cv.html"]
+// Both pages and both CV sources (the published PDF is generated from it).
+const html = [
+  "../index.html",
+  "../en/index.html",
+  "../cv/cv.html",
+  "../cv/cv-en.html",
+]
   .map((file) => readFileSync(new URL(file, import.meta.url), "utf8"))
   .join("\n");
 const urls = [

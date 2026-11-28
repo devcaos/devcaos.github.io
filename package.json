@@ -12,7 +12,7 @@
     "cv": "node scripts/build-cv.mjs",
     "og": "node scripts/build-og.mjs",
     "format": "prettier --write .",
-    "lint": "eslint . && html-validate index.html en/index.html",
+    "lint": "eslint . && html-validate index.html en/index.html cv/cv.html cv/cv-en.html",
     "test": "playwright test",
     "check": "prettier --check . && npm run lint && npm run build && npm run test",
     "links": "node scripts/check-links.mjs",

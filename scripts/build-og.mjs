@@ -1,4 +1,5 @@
-// Renders the share preview image (Open Graph, 1200x630) to public/og.png.
+// Renders the share preview images (Open Graph, 1200x630) to public/og.png (Spanish) and
+// public/og-en.png (English).
 // Run it after changing the name or the tagline: `npm run og`.
 import { chromium } from "@playwright/test";
 import { fileURLToPath, pathToFileURL } from "node:url";
@@ -7,14 +8,25 @@ import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const output = path.join(root, "public", "og.png");
+const images = [
+  {
+    file: "og.png",
+    lang: "es",
+    tagline: "Estudiante de DAM · Busco prácticas (FCT) · Inglés C1",
+  },
+  {
+    file: "og-en.png",
+    lang: "en",
+    tagline: "DAM student · Looking for an internship · English C1",
+  },
+];
 const font = (weight) =>
   pathToFileURL(
     path.join(root, "node_modules", "@fontsource", "inter", `${weight}.css`),
   ).href;
 
-const html = `<!doctype html>
-<html lang="es">
+const html = (image) => `<!doctype html>
+<html lang="${image.lang}">
   <head>
     <meta charset="utf-8" />
     <link rel="stylesheet" href="${font(500)}" />
@@ -36,34 +48,39 @@ const html = `<!doctype html>
   <body>
     <p class="kicker">PORTFOLIO · DEVCAOS.GITHUB.IO</p>
     <h1>Luis Miguel<br />Castel Osuna</h1>
-    <p class="tagline">Estudiante de DAM · Busco prácticas (FCT) · Inglés C1</p>
+    <p class="tagline">${image.tagline}</p>
   </body>
 </html>`;
 
 const tempDir = mkdtempSync(path.join(tmpdir(), "og-"));
 const browser = await chromium.launch();
 try {
-  const page = await browser.newPage({
-    viewport: { width: 1200, height: 630 },
-  });
-  // A file:// page can load the local font files; an in-memory page (about:blank) cannot.
-  const file = path.join(tempDir, "og.html");
-  writeFileSync(file, html);
-  await page.goto(pathToFileURL(file).href);
-  await page.evaluate(() => document.fonts.ready);
-  const interLoaded = await page.evaluate(() =>
-    [...document.fonts].some(
-      (face) =>
-        face.family.replaceAll('"', "") === "Inter" && face.status === "loaded",
-    ),
-  );
-  if (!interLoaded) {
-    throw new Error(
-      "Inter font not loaded: run `npm install` before `npm run og`.",
+  for (const image of images) {
+    const page = await browser.newPage({
+      viewport: { width: 1200, height: 630 },
+    });
+    // A file:// page can load the local font files; an in-memory page (about:blank) cannot.
+    const file = path.join(tempDir, `${image.lang}.html`);
+    writeFileSync(file, html(image));
+    await page.goto(pathToFileURL(file).href);
+    await page.evaluate(() => document.fonts.ready);
+    const interLoaded = await page.evaluate(() =>
+      [...document.fonts].some(
+        (face) =>
+          face.family.replaceAll('"', "") === "Inter" &&
+          face.status === "loaded",
+      ),
     );
+    if (!interLoaded) {
+      throw new Error(
+        "Inter font not loaded: run `npm install` before `npm run og`.",
+      );
+    }
+    const output = path.join(root, "public", image.file);
+    await page.screenshot({ path: output });
+    console.log(`Share image written to ${path.relative(root, output)}`);
+    await page.close();
   }
-  await page.screenshot({ path: output });
-  console.log(`Share image written to ${path.relative(root, output)}`);
 } finally {
   await browser.close();
   rmSync(tempDir, { recursive: true, force: true });
