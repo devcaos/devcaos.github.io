@@ -22,8 +22,8 @@ for (const size of firstScreenSizes) {
     await expect(studies).toBeVisible();
     await expect(studies).toBeInViewport({ ratio: 1 });
 
-    const goal = page.getByText("prácticas", { exact: false }).first();
-    await expect(goal).toBeVisible();
+    const goal = page.locator(".hero__goal");
+    await expect(goal).toContainText("prácticas");
     await expect(goal).toBeInViewport({ ratio: 1 });
   });
 
@@ -33,8 +33,8 @@ for (const size of firstScreenSizes) {
     await page.setViewportSize(size);
     await page.goto("/");
 
-    const github = page.locator('a[href="https://github.com/devcaos"]').first();
-    await expect(github).toBeVisible();
+    const github = page.locator(".hero").getByRole("link", { name: /github/i });
+    await expect(github).toHaveAttribute("href", "https://github.com/devcaos");
     await expect(github).toBeInViewport({ ratio: 1 });
   });
 }

@@ -110,6 +110,7 @@ h1 {
 .button {
   display: inline-block;
   padding: 0.75em 1.25em;
+  border: 2px solid transparent; /* visible in Windows high contrast (forced-colors) */
   border-radius: 0.5rem;
   background-color: var(--color-accent);
   color: var(--color-accent-text);
