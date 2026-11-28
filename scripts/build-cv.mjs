@@ -13,6 +13,16 @@ try {
   const page = await browser.newPage();
   await page.goto(pathToFileURL(source).href);
   await page.evaluate(() => document.fonts.ready);
+  const interLoaded = await page.evaluate(() =>
+    ["400", "600", "800"].every((weight) =>
+      document.fonts.check(`${weight} 12px Inter`),
+    ),
+  );
+  if (!interLoaded) {
+    throw new Error(
+      "Inter font not loaded: run `npm install` before `npm run cv`.",
+    );
+  }
   await page.pdf({
     path: output,
     format: "A4",
