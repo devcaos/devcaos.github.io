@@ -3,7 +3,7 @@ name: cerrar-tarea
 description: Tras el merge, deja PLAN.md, decisiones y fricciones al día y da un resumen de 3 líneas
 ---
 
-Ya he hecho el merge de la PR.
+La PR ya está fusionada (la fusiona Luis o, con su autorización de `docs/decisiones.md`, el agente).
 
 1. Comprueba en GitHub que la PR está fusionada. Si no, para.
 2. Si la PR ya traía `PLAN.md` al día (regla: los docs viajan con el código), solo comprueba que "Para retomar" sigue el formato de traspaso (hash, PR abiertas, última verificación, en curso, roto, temporales, esperando a Luis, primer paso) y borra lo desfasado. Si no, actualízalo en una rama `docs/plan-<fecha>` y abre la PR.

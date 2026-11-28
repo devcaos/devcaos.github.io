@@ -93,7 +93,7 @@ Duly salió rodado con un `CLAUDE.md` de 7 reglas; Haunted Repo acabó con un m�
 - **Las horas de un estudiante no se miden en reloj:** no se estima en horas ni días, ni se ponen límites de tiempo ("45 min", "1-2 h"). Los topes son de rondas (§3). [L]
 - **Congelado de código = un punto de la lista, no una fecha:** en "Siguientes" hay una línea "— Congelado: a partir de aquí, solo vídeo y textos —". Lo que queda por encima es código; lo de debajo, entrega. [L]
 - **Si no cabe:** Claude compara las tareas que quedan con el ritmo de tareas cerradas hasta ahora y, si no llegan con margen a la fecha oficial, avisa y propone qué recortar, en orden. [M, L]
-- Exámenes y entregas de clase en el Notion de Luis (base "Entregas y exámenes"). Una entrada de examen es el día del examen por la mañana. El horario de clase se comprueba cada curso (2026-27: lunes a viernes, 8:30-15:00). [M]
+- Exámenes y entregas de clase: se apuntan como aviso en "Fechas oficiales" de `PLAN.md` si caen antes de una fecha oficial. [M]
 
 ## 10. Cómo cambian estas reglas
 

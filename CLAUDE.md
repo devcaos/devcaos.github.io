@@ -2,7 +2,7 @@
 
 Al empezar un hilo: lee `PLAN.md` → "Para retomar" (comprueba el hash de `main` y la última verificación), `docs/idea.md`, `docs/decisiones.md` y las entradas abiertas de `docs/frictions.md`. No leas hilos anteriores. Si algo que te pido contradice `docs/idea.md`, dilo antes de programar.
 
-Modo: ligero. Reglas completas: `docs/como-trabajamos.md`. Este archivo es su resumen; si no coinciden, manda `docs/como-trabajamos.md`, salvo las excepciones apuntadas en `docs/decisiones.md` (merge autorizado al agente; sin parte escrita por mí). Formatos (traspaso, encargo, dirección de arte, retro): `docs/formatos/`.
+Modo: ligero. Reglas completas: `docs/como-trabajamos.md`. Este archivo es su resumen; si no coinciden, manda `docs/como-trabajamos.md`, salvo las excepciones apuntadas en `docs/decisiones.md` (merge autorizado al agente; plan de tareas aprobado en bloque; sin parte escrita por mí). Formatos (traspaso, encargo, dirección de arte, retro): `docs/formatos/`.
 
 ## Sobre mí
 - Soy Luis Miguel (Luismi; nunca "Luis" ni "Miguel" solos), estudiante de 1.º de DAM y principiante. Dirijo el proyecto; tú escribes el código y yo apruebo.

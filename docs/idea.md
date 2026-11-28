@@ -13,12 +13,12 @@ Frases que diría un reclutador real. Aprobadas por Luis el 2026-11-28.
 
 | # | El usuario dice o hace | El producto hace | Terminado cuando (medible) |
 |---|---|---|---|
-| E1 | "¿Quién es esta persona y qué estudia?" | La primera pantalla muestra nombre, "Estudiante de DAM" y que busca prácticas | Con 390x844 y 1366x768, el `h1` con el nombre y la línea de estudios están dentro de la primera pantalla sin hacer scroll (test de Playwright) |
+| E1 | "¿Quién es esta persona y qué estudia?" | La primera pantalla muestra nombre, "Estudiante de DAM" y que busca prácticas | Con 390x844 y 1366x768, el `h1` con el nombre, la línea de estudios y la palabra "prácticas" están dentro de la primera pantalla sin hacer scroll (test de Playwright) |
 | E2 | "¿Qué ha construido de verdad?" | Sección Proyectos: una tarjeta por proyecto con qué hace, reto técnico y enlaces a código y demo | 3 tarjetas (Duly, Haunted Repo, mcp-bedrock-bridge); cada una con enlace al código y, si existe, a la demo; todos los enlaces externos responden 2xx/3xx |
 | E3 | "¿Con qué tecnologías trabaja?" | Lista corta de tecnologías usadas de verdad | Como mucho 12 elementos, ninguna barra ni porcentaje de nivel, cada una aparece en el CV o en un repo público |
-| E4 | "¿Cómo le escribo?" | Contacto: email, GitHub y LinkedIn | Los 3 enlaces existen y son correctos (`mailto:` válido, URLs que responden); la sección está a 1 clic desde la primera pantalla |
+| E4 | "¿Cómo le escribo?" | Contacto: email, GitHub y LinkedIn | Los 3 `href` son exactamente `mailto:lmcastel.devcaos@gmail.com`, `https://github.com/devcaos` y `https://www.linkedin.com/in/luis-miguel-castel-osuna-259518452/` (test); GitHub responde 2xx; LinkedIn bloquea peticiones automáticas (código 999), así que se comprueba solo el `href` exacto; la sección está a 1 clic desde la primera pantalla |
 | E5 | "¿Puedo verlo en el móvil?" | Diseño adaptable, rápido y accesible | Sin scroll horizontal a 390, 1366 y 1920 px; Lighthouse móvil (mediana de 3): Rendimiento ≥ 90, Accesibilidad ≥ 95, Buenas prácticas ≥ 95, SEO ≥ 95; LCP ≤ 2,5 s, CLS ≤ 0,1 |
-| E6 | "¿Tiene un CV que pueda descargar?" | Botón que descarga el CV en PDF | El enlace responde 200 con `application/pdf`; el PDF no contiene el teléfono y su email es el de la web |
+| E6 | "¿Tiene un CV que pueda descargar?" | Botón que descarga el CV en PDF | El enlace responde 200 con `application/pdf`; el texto del PDF no tiene ningún número de teléfono (expresión regular `(\+34)?\s?[6-9](\s?\d){8}`, sin escribir el número real en el repo) y su único email es el de la web |
 | E7 | "¿Dónde está su código?" | Enlace a GitHub visible desde la primera pantalla | Con 390x844 el enlace a `github.com/devcaos` está en la primera pantalla sin scroll |
 
 E1 es el núcleo: la primera tarea de `PLAN.md` es que funcione en el enlace público.

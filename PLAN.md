@@ -39,7 +39,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - Fecha y hora: sáb 28 nov 2026 (día 0)
 - `main` en `4bddf8f` (commit inicial con README y LICENSE). PR abiertas: la de `chore/arranque`.
 - Última verificación: ninguna todavía (no hay código).
-- En curso: arranque, rama `chore/arranque`, agente principal (Claude Code), fase PR abierta. Terminado: no queda ningún `<...>` en los docs.
+- En curso: arranque, rama `chore/arranque`, agente principal (Claude Code), fase PR abierta. Terminado: no queda ningún `<...>` sin rellenar en `CLAUDE.md`, `AGENTS.md`, `PLAN.md`, `docs/idea.md` ni `docs/decisiones.md` (los parámetros como `<rama>` son a propósito; `docs/formatos/` son plantillas).
 - No hecho o roto: no hay `package.json` ni CI; entran en la tarea 1.
 - Cambios temporales que hay que deshacer: ninguno.
 - Esperando a Luis: nada (merge autorizado al agente, ver `docs/decisiones.md`).

@@ -38,3 +38,14 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** hilo del día 0, mensaje de las cuatro decisiones
 - **¿Se repite?:** no
 - **Estado:** abierto
+
+## 2026-11-28 — Reglas de merge y aprobación sin encajar con la autonomía
+
+- **Tipo:** IA
+- **Qué intentaba:** fusionar la PR #1 de arranque con la autorización de Luis.
+- **Qué pasó:** el agente escribió una condición de merge (`npm run check` en verde) que la propia PR de arranque no podía cumplir, y no apuntó en `docs/decisiones.md` la excepción de no esperar el sí de cada plan. Lo encontró el `revisor` (2 High).
+- **Coste:** 1 ronda de revisión
+- **Cómo lo rodeé:** dos filas nuevas en `docs/decisiones.md` y skills adaptadas.
+- **Prueba:** PR #1
+- **¿Se repite?:** no
+- **Estado:** resuelto

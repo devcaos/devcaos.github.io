@@ -1,0 +1,24 @@
+# Runs the same single check command as local development on every PR and push to main.
+# Node.js template. For Java (Maven), replace the Node steps with:
+#   - uses: actions/setup-java@v4
+#     with: { distribution: temurin, java-version: "21" }
+#   - run: mvn -B verify
+# Note: actions are pinned by version tag. Pinning by commit hash is safer (security review, Haunted Repo, 25 Nov 2026).
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm run check
