@@ -148,3 +148,14 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** PR #7, ejecuciones 46155085351 y 46155532525
 - **¿Se repite?:** no (candidata a lección: medir el diseño también con una fuente ancha)
 - **Estado:** resuelto (CI de `main` en verde tras la PR #7)
+
+## 2026-11-28 - El despliegue de main falla otra vez en deploy-pages
+
+- **Tipo:** herramienta (GitHub Actions / Pages)
+- **Qué intentaba:** publicar el cierre de la tarea 5b y el CV corregido (PR #8).
+- **Qué pasó:** igual que con la PR #6, ctions/deploy-pages@v5 dijo "Found 0 artifact(s)" y, al relanzar el job con gh run rerun --failed, "Multiple artifacts named github-pages". check salió en verde las dos veces. Es la segunda vez en el proyecto.
+- **Coste:** 1 relanzamiento fallido y 1 ejecución manual
+- **Cómo lo rodeé:** `gh workflow run CI --ref main` (`workflow_dispatch`) lanzó una ejecución nueva que salió en verde; `cv.pdf` público y local pesan lo mismo (39524 bytes).
+- **Prueba:** ejecuciones 46159095192 (intentos 1 y 2) y 46160107659 (verde)
+- **¿Se repite?:** sí (2 veces; si hay una tercera, proponer cambiar el workflow)
+- **Estado:** resuelto

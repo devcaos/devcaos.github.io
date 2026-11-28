@@ -377,3 +377,12 @@ html {
 .external {
   font-weight: 400;
 }
+
+/* AI-use declaration (task 6) */
+.site-footer {
+  max-inline-size: 60rem;
+  margin-inline: auto;
+  padding: 1.5rem var(--space) 2.5rem;
+  border-block-start: 1px solid var(--color-border);
+  font-size: 0.9rem;
+}
