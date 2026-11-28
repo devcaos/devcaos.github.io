@@ -13,6 +13,7 @@ for (const size of [
     await page.goto("/");
     const languages = page.locator(".hero__languages");
     await expect(languages).toContainText("Inglés C1 acreditado");
+    await expect(languages).toContainText("CEALM, Universidad de Jaén");
     await expect(languages).toBeInViewport({ ratio: 1 });
   });
 }
@@ -44,6 +45,10 @@ for (const width of [320, 390]) {
       );
     expect(widths).toHaveLength(2);
     expect(widths[0]).toBe(widths[1]);
+    const container = await page
+      .locator(".hero__actions")
+      .evaluate((el) => Math.round(el.getBoundingClientRect().width));
+    expect(widths[0]).toBe(container);
   });
 }
 
@@ -66,7 +71,42 @@ test("5b external project links show an arrow hidden from screen readers", async
     await expect(arrow).toHaveAttribute("aria-hidden", "true");
   }
   // The accessible name is unchanged by the arrow.
-  await expect(
-    page.getByRole("link", { name: "Código de Duly", exact: true }),
-  ).toHaveCount(1);
+  const names = [
+    "Código de Haunted Repo",
+    "Demo de Haunted Repo",
+    "Vídeo de Haunted Repo",
+    "Código de Duly",
+    "Demo de Duly",
+    "Vídeo de Duly",
+    "Código de mcp-bedrock-bridge",
+  ];
+  for (const name of names) {
+    await expect(page.getByRole("link", { name, exact: true })).toHaveCount(1);
+  }
 });
+
+test("5b the two-row header at 320px is shorter than the jump offset (6rem)", async ({
+  page,
+}) => {
+  await page.setViewportSize({ width: 320, height: 700 });
+  await page.goto("/");
+  const height = await page
+    .locator(".site-header")
+    .evaluate((header) => header.getBoundingClientRect().height);
+  expect(height).toBeLessThan(96);
+});
+
+for (const width of [864, 900, 1000]) {
+  test(`5b three-column project grid has no horizontal scroll at ${width}px`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width, height: 800 });
+    await page.goto("/");
+    const overflow = await page.evaluate(
+      () =>
+        document.documentElement.scrollWidth -
+        document.documentElement.clientWidth,
+    );
+    expect(overflow).toBeLessThanOrEqual(0);
+  });
+}
