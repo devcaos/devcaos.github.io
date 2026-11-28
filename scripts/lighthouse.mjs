@@ -2,12 +2,22 @@
 // the thresholds of scenario E5 in docs/idea.md. Not run in CI.
 // Usage: `npm run lighthouse -- https://devcaos.github.io/` (default: local preview).
 import { execFileSync } from "node:child_process";
-import { mkdtempSync, readFileSync } from "node:fs";
+import { mkdtempSync, readFileSync, rmSync } from "node:fs";
 import { tmpdir } from "node:os";
 import path from "node:path";
+import { createRequire } from "node:module";
 import { chromium } from "@playwright/test";
 
-const url = process.argv[2] ?? "http://localhost:4173/";
+// new URL() rejects anything that is not a URL before it reaches the command line.
+const url = new URL(process.argv[2] ?? "http://localhost:4173/").href;
+// Run the pinned Lighthouse CLI with this same Node, without a shell.
+const lighthouseCli = path.join(
+  path.dirname(
+    createRequire(import.meta.url).resolve("lighthouse/package.json"),
+  ),
+  "cli",
+  "index.js",
+);
 const runs = 3;
 const thresholds = {
   performance: 90,
@@ -23,10 +33,9 @@ const results = [];
 for (let run = 1; run <= runs; run++) {
   const file = path.join(dir, `run-${run}.json`);
   execFileSync(
-    "npx",
+    process.execPath,
     [
-      "-y",
-      "lighthouse@13.6.0",
+      lighthouseCli,
       url,
       "--quiet",
       "--chrome-flags=--headless=new",
@@ -36,7 +45,6 @@ for (let run = 1; run <= runs; run++) {
     {
       env: { ...process.env, CHROME_PATH: chromium.executablePath() },
       stdio: "inherit",
-      shell: true,
     },
   );
   const report = JSON.parse(readFileSync(file, "utf8"));
@@ -70,4 +78,5 @@ console.log(
 console.log(
   `${cls <= maxCls ? "ok  " : "FAIL"}  CLS: ${cls.toFixed(3)} (max ${maxCls})`,
 );
+rmSync(dir, { recursive: true, force: true });
 process.exitCode = failed ? 1 : 0;
