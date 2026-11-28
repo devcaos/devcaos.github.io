@@ -107,7 +107,7 @@ test("E8 the visible text of /en/ has no Spanish words", async ({ page }) => {
   const text = await page.locator("body").innerText();
   for (const word of spanishWords) {
     expect(text, `Spanish word "${word}" found on /en/`).not.toMatch(
-      new RegExp(`\\b${word}\\b`),
+      new RegExp(`\\b${word}\\b`, "i"),
     );
   }
 });
@@ -118,7 +118,7 @@ test("E8 the English CV source has no Spanish words", async ({ page }) => {
   // Words of the list that also appear in the Spanish CV (the CV has no "Descargar").
   for (const word of [...spanishWords, "Experiencia", "Formación", "Idiomas"]) {
     expect(text, `Spanish word "${word}" found in the English CV`).not.toMatch(
-      new RegExp(`\b${word}\b`),
+      new RegExp(`\\b${word}\\b`, "i"),
     );
   }
 });

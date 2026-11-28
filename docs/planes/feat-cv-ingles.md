@@ -31,7 +31,7 @@ En `/en/` los dos botones de CV descargan un CV en inglés (`/cv-en.pdf`), sin l
 Otros idiomas, CV distinto por puesto, cambiar el diseño del CV.
 
 ## Tamaño estimado con tests
-~300 líneas (el CV inglés ~190, scripts y tests ~80, docs ~30). No hace falta partir la PR.
+~300 líneas (el CV inglés ~190, scripts y tests ~80, docs ~30). Salió de ~590 (el CV inglés repite el marcado del español y los tests de E6 se reescribieron en bucle); sigue lejos del corte de ~900, no hace falta partir la PR.
 
 ## Docs que cambian
 `docs/idea.md` (E6: se cumple para los dos PDF), `docs/decisiones.md`, `PLAN.md`, `README.md` (`npm run cv` y `npm run og` generan las dos versiones), `docs/frictions.md` si hay.

@@ -29,7 +29,7 @@ E1 es el núcleo: la primera tarea de `PLAN.md` es que funcione en el enlace pú
 ## Piezas
 - `index.html` (español) y `en/index.html` (inglés): una sola página cada una, con secciones Inicio, Proyectos, Tecnologías y Contacto. Entrada: nada. Salida: HTML estático.
 - `src/styles.css`: estilo tipográfico limpio, objetivo Baseline Widely available.
-- `public/cv.pdf`: CV descargable (opción A de Luis, sin teléfono, email de la web).
+- `public/cv.pdf` y `public/cv-en.pdf`: CV descargable en español y en inglés (opción A de Luis, sin teléfono, email de la web), generados desde `cv/cv.html` y `cv/cv-en.html` con el CSS común `cv/cv.css`.
 - Tests (Playwright): comprueban los escenarios en el navegador sobre la versión construida.
 - Despliegue: GitHub Actions publica `dist/` en GitHub Pages en cada push a `main`.
 

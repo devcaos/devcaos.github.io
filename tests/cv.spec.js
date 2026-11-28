@@ -75,13 +75,13 @@ for (const p of pages) {
     await page.setViewportSize({ width: 794, height: 1123 });
     await page.goto(pathToFileURL(path.resolve(cv.source)).href);
     await page.evaluate(() => document.fonts.ready);
-    const overflow = await page.evaluate(() =>
-      [".main", ".side"].map((selector) => {
-        const element = document.querySelector(selector);
-        return element.scrollHeight - element.clientHeight;
-      }),
-    );
-    expect(overflow).toEqual([0, 0]);
+    // `.page` is the A4 box that clips (overflow: hidden): if the content grows, the grid
+    // row grows and only `.page` shows it. 297 mm is 1122.5 px, so allow 1 px of rounding.
+    const overflow = await page.evaluate(() => {
+      const box = document.querySelector(".page");
+      return box.scrollHeight - box.clientHeight;
+    });
+    expect(overflow).toBeLessThanOrEqual(1);
   });
 
   test(`E6 [${p.lang}] the published PDF has no phone number and only the site email`, async ({
