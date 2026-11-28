@@ -1,0 +1,40 @@
+# Fricciones
+
+Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, rondas perdidas y rodeos.
+
+- **Cuándo:** cada vez que pase, en la misma PR del cambio. Al cerrar la tarea, el resumen dice "Fricciones anotadas: N" (0 si no hubo).
+- **Quién lo lee:** el agente antes de planificar la siguiente tarea (para no repetir), la retro (agrupa por tipo y cuenta las repetidas) y los textos de entrega (declaración de uso de IA).
+- **Si se repite** dos veces, es candidata a regla (`docs/como-trabajamos.md` §10). Un fallo aislado se queda aquí.
+
+## 2026-11-28 — Mensaje cortado en la entrevista
+
+- **Tipo:** proceso
+- **Qué intentaba:** recoger las 5 frases de reclutador (bloque C).
+- **Qué pasó:** la respuesta llegó como "1. Ya lo sabes"; el agente no supo si faltaba texto y tuvo que preguntar.
+- **Coste:** 1 ronda
+- **Cómo lo rodeé:** ofrecer A (adoptar las frases propuestas) o B (escribir las suyas). Luis eligió que el agente investigara y decidiera.
+- **Prueba:** hilo del día 0 en T3 Code
+- **¿Se repite?:** no
+- **Estado:** resuelto
+
+## 2026-11-28 — Modo completo pedido para ver subagentes
+
+- **Tipo:** proceso
+- **Qué intentaba:** decidir modo y estilo (bloque D).
+- **Qué pasó:** Luis eligió modo completo con imágenes generadas para ver al agente dirigir subagentes; tras el aviso, volvió a ligero. El modo no era la forma de conseguir lo que quería.
+- **Coste:** 1 ronda
+- **Cómo lo rodeé:** separar "modo" de "nivel de trabajo con subagentes" (nivel 2 + una revisión cruzada con otro proveedor).
+- **Prueba:** hilo del día 0; `docs/decisiones.md`, Rechazado
+- **¿Se repite?:** no
+- **Estado:** resuelto
+
+## 2026-11-28 — Cambio de modelo del hilo a mitad del día 0
+
+- **Tipo:** herramienta (T3 Code)
+- **Qué intentaba:** seguir la entrevista con Sonnet 5.5.
+- **Qué pasó:** el hilo pasó a Opus 5.5 (más caro) sin que el agente lo pidiera; Luis había dicho que el principal no tenía que ser Opus.
+- **Coste:** ninguna ronda; más gasto por mensaje
+- **Cómo lo rodeé:** avisar a Luis y apuntarlo; él decide en el selector del hilo.
+- **Prueba:** hilo del día 0, mensaje de las cuatro decisiones
+- **¿Se repite?:** no
+- **Estado:** abierto

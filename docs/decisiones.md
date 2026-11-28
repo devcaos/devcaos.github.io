@@ -1,0 +1,29 @@
+# Decisiones
+
+Una línea por decisión importante: qué se eligió y por qué.
+
+| Fecha | Decisión | Por qué | Alternativas descartadas |
+|---|---|---|---|
+| 2026-11-28 | Audiencia: reclutadores y empresas, para prácticas y FCT | Elección de Luis | Profesores y compañeros; clientes freelance |
+| 2026-11-28 | Escenarios E1-E7 (ver `docs/idea.md`) | Investigación (fuentes abajo): portfolio como punto de entrada a GitHub, CV y contacto; pocos proyectos bien contados; tecnologías sin barras; móvil | — |
+| 2026-11-28 | Modo **ligero** | No hay ilustración ni animación; un solo agente que dirige subagentes | Modo completo (ver Rechazado) |
+| 2026-11-28 | Estilo: interfaz tipográfica limpia, sin foto ni imágenes generadas | Las guías priorizan claridad y proyectos sobre adorno; es lo que la IA hace bien | Ilustraciones; foto en la primera pantalla |
+| 2026-11-28 | Stack: HTML + CSS + JS sin framework, Vite como herramienta; despliegue en GitHub Pages con GitHub Actions | Gratis y sin caducidad; código legible para un principiante; nada que se quede anticuado | Astro (ver umbral abajo); React + Vite |
+| 2026-11-28 | Pendiente con umbral: migrar a Astro si hay más de 8 proyectos o se quiere una página por proyecto | Astro escala mejor en páginas; migrar desde HTML/CSS es barato | — |
+| 2026-11-28 | Objetivo de compatibilidad: Baseline Widely available; consultar Modern Web Guidance de Google cuando haya dudas | Petición de Luis; es el objetivo por defecto de la herramienta (codelab "Modern Web Guidance 101") | Instalar la herramienta sin probarla: se prueba antes en una carpeta aparte |
+| 2026-11-28 | Proyectos en la web: Duly, Haunted Repo, mcp-bedrock-bridge | Son los repos públicos de Luis; 3 proyectos reales | Repos privados (java-ejercicios, CajaBar) |
+| 2026-11-28 | CV: opción A, publicado sin teléfono y con `lmcastel.devcaos@gmail.com` | Los datos de contacto de una web pública se recogen para spam; el email de la web lo dio Luis para eso | Publicar los PDF tal cual |
+| 2026-11-28 | Agente: Claude Code (hilo con Sonnet 5.5, luego Opus 5.5). Nivel de trabajo **2**: `critico-de-planes` y `revisor` en cada tarea, `explicador` tras cada PR; una revisión cruzada con Gemini 4 Hydrogen (alto) vía `delegate_task` en la tarea 1 | Luis quiere ver cómo el agente dirige subagentes; nivel 2 es el uso con sentido en un proyecto de una sola línea de trabajo | Nivel 0 (el que recomienda la plantilla para empezar); nivel 3 con Director (no hay trabajo en paralelo) |
+| 2026-11-28 | **Merge autorizado al agente** cuando el `revisor` no deja Critical ni High y `npm run check` pasa en local y en CI | Decisión de Luis ("me fío de tu criterio"): quiere ver el proyecto terminado por el agente solo | Merge siempre por Luis (lo que dice la plantilla) |
+| 2026-11-28 | Aprender: sin parte escrita por Luis en este proyecto; tras cada PR, explicación del `explicador` con 3 preguntas | Luis pidió que el agente lo termine solo; se aparta de `docs/como-trabajamos.md` §8 | Una función con tests escrita por Luis en cada tarea |
+| 2026-11-28 | Repo `devcaos/devcaos.github.io`, público, licencia MIT | Sitio de usuario en https://devcaos.github.io; GitHub Pages gratis exige repo público | Otro nombre (la web quedaría en una subruta) |
+
+Fuentes de la investigación de escenarios (consultadas el 2026-11-28): encuesta de Profy.dev a 60 responsables de contratación (dev.to/profydev, 2021); guías de freeCodeCamp, Codecademy, Scrimba, Coderhouse y Jobrise (opinión, no estudios); auditoría de 50 portfolios (dev.to/robobobboy). La cifra de "30 segundos" no tiene estudio detrás.
+
+## Rechazado (no volver a proponer sin evidencia nueva)
+
+| Fecha | Propuesta | Quién la hizo | Por qué no |
+|---|---|---|---|
+| 2026-11-28 | Modo completo con imágenes generadas por Gemini o ChatGPT | Luis | Luis lo retiró: lo propuso para ver subagentes, y las guías priorizan lo tipográfico. Los subagentes se usan igualmente (nivel 2) |
+| 2026-11-28 | Formulario de contacto (Formspree u otro) | Agente (como opción) | Pieza externa que puede romperse; a un reclutador le basta `mailto:` |
+| 2026-11-28 | React como base de la web | Agente (como opción) | Demasiado pesado para una web casi sin interacción |
