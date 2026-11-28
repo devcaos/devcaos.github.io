@@ -10,7 +10,7 @@ Modo: ligero. Reglas completas: `docs/como-trabajamos.md`. Este archivo es su re
 - Antes de cada paso, dime en 1-2 frases qué vas a hacer. Cada término técnico nuevo, definido en una frase.
 - No me pidas que lea comandos, logs ni código: compruébalo tú. A mí pídeme decisiones.
 - Si digo "espera", no hagas nada hasta mi ok.
-- Idioma del código, comentarios, commits, PR y README: inglés. Textos de la web: español.
+- Idioma del código, comentarios, commits, PR y README: inglés. Textos de la web: español e inglés (decisión de Luis, 2026-11-28).
 
 ## Cómo trabajamos en T3 Code
 - Agente y modelo por defecto: Claude Code, Sonnet 5.5, esfuerzo medio. Nivel de trabajo: 2 (ver `docs/decisiones.md`). Se cambia solo con mi sí y se apunta allí.
