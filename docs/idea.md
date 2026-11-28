@@ -44,7 +44,7 @@ La demo pública es el producto: https://devcaos.github.io es el portfolio enter
 ## Checklist de terminado (del proyecto)
 - [ ] Todos los escenarios pasan en el enlace público.
 - [ ] `npm run check` pasa en `main` y en CI.
-- [ ] La web declara que se construyó con ayuda de IA.
+- [x] La web declara que se construyó con ayuda de IA.
 - [ ] Cada afirmación sobre un proyecto está contrastada con su repo.
 
 ## Requisitos (concurso o enunciado)

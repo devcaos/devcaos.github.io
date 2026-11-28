@@ -16,7 +16,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - Plan del agente: Claude (suscripción de Luis), sin fecha de fin conocida (supuesto). Uso semanal: sin medir (página Usage de T3 Code). Cada subagente gasta aparte.
 
 ## En curso
-- [ ] Tarea 6, textos finales (frases del CV ya corregidas)
+- [ ] Tarea 6, textos finales — rama `feat/textos-finales`, plan en `docs/planes/feat-textos-finales.md`
 
 ## Siguientes (en orden)
 1. [x] Núcleo (E1, E7): `npm run check`, CI, despliegue en GitHub Pages y primera pantalla con nombre, estudios y enlace a GitHub en https://devcaos.github.io — terminado: el enlace público responde 200; tests de E1 y E7 pasan a 390x844 y 1366x768; sin scroll horizontal a 390 px — tamaño estimado con tests: ~250 líneas
@@ -29,7 +29,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 
 — Congelado: a partir de aquí, solo textos —
 
-6. [ ] Textos finales: cada afirmación contrastada con su repo y declaración de uso de IA en la web
+6. [x] Textos finales: cada afirmación contrastada con su repo y declaración de uso de IA en la web — terminado: criterios de `docs/planes/feat-textos-finales.md` — ~40 líneas con tests
 
 ## Pendientes (Low, ideas, después de entregar)
 - Low (revisor PR #1): `docs/como-trabajamos.md` cita rutas de la plantilla (`3-repo/`, `6-opcional/`, `CHANGELOG.md`) que no existen en este repo.
@@ -50,10 +50,10 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 
 ## Para retomar
 - Fecha y hora: sáb 28 nov 2026 (día 0, tarea 6)
-- `main` en `8954a13` (merge de la PR #7, tarea 5b). PR abiertas: la #8 (cierre de 5b y frases del CV), que se fusiona con esta misma rama.
-- Última verificación: CI de `main` en verde y https://devcaos.github.io responde 200 (comprobado por Luis). `npm run lighthouse -- https://devcaos.github.io/`: Rendimiento 99, Accesibilidad 100, Buenas prácticas 100, SEO 100; LCP 1072 ms, CLS 0.
-- En curso: tarea 6 sin empezar.
-- No hecho o roto: nada. El despliegue fallido de la PR #6 quedó resuelto con el de la PR #7.
+- `main` en `6573f65` (merge de la PR #8: cierre de 5b y frases del CV). PR abierta: la de `feat/textos-finales` (tarea 6).
+- Última verificación: `npm run check` en `feat/textos-finales` → 51 tests pasan. Lighthouse en https://devcaos.github.io/ (antes de la tarea 6): 99/100/100/100.
+- En curso: tarea 6, rama `feat/textos-finales`, fase PR abierta y en revisión. Textos contrastados con los README (sin cambios de texto) y pie de página con la declaración de uso de IA.
+- No hecho o roto: nada.
 - Cambios temporales que hay que deshacer: ninguno.
-- Esperando a Luis: nada. Las dos frases del CV se corrigieron (Duly: "avisa cuando una factura sale más alta de lo habitual"; flujo de trabajo: "comprobar el resultado con tests y revisiones de otros agentes") y `public/cv.pdf` se regeneró. Recomendado además: abrir `C:\proyectos\devcaos.github.io` como proyecto en T3 Code.
-- Primer paso (una línea): empezar la tarea 6 (textos finales); la PR #8 (cierre de 5b y frases del CV) ya está fusionada.
+- Esperando a Luis: nada. Opcional: decidir si Duly y mcp-bedrock-bridge dicen en su README que se hicieron con agentes de IA (Low de la PR #4).
+- Primer paso (una línea): tras fusionar la PR de la tarea 6, pasar `npm run lighthouse -- https://devcaos.github.io/` y `npm run links`; con eso el portfolio queda terminado.
