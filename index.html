@@ -31,6 +31,115 @@
           >
         </p>
       </section>
+
+      <section class="projects" id="proyectos" aria-labelledby="projects-title">
+        <h2 id="projects-title">Proyectos</h2>
+        <p class="section-intro">
+          Proyectos reales, publicados y con el código abierto. Los he
+          construido dirigiendo agentes de IA: decido qué se hace, reviso y
+          apruebo cada cambio.
+        </p>
+        <div class="projects__grid">
+          <article class="project">
+            <h3>Haunted Repo</h3>
+            <p class="project__context">
+              Kiroween 2026 · Herramienta para entender código
+            </p>
+            <p>
+              Encuentra los archivos clave de un repositorio que todavía no
+              entiendes y te ayuda a dominarlos con tu propio Kiro como tutor.
+            </p>
+            <p>
+              <strong>Reto técnico:</strong> una web no puede corregir
+              respuestas libres, así que el tutor es un Kiro Power con servidor
+              MCP. Todo funciona sin APIs de IA de pago y sin pedir ningún
+              token.
+            </p>
+            <ul class="tags" aria-label="Tecnologías de Haunted Repo">
+              <li>TypeScript</li>
+              <li>MCP</li>
+              <li>Vite</li>
+              <li>Playwright</li>
+              <li>GitHub Pages</li>
+            </ul>
+            <p class="project__links">
+              <a href="https://github.com/devcaos/haunted-repo"
+                >Código<span class="visually-hidden"> de Haunted Repo</span></a
+              >
+              <a href="https://devcaos.github.io/haunted-repo/"
+                >Demo<span class="visually-hidden"> de Haunted Repo</span></a
+              >
+              <a href="https://youtu.be/frjs4b9tGpM"
+                >Vídeo<span class="visually-hidden"> de Haunted Repo</span></a
+              >
+            </p>
+          </article>
+
+          <article class="project">
+            <h3>Duly</h3>
+            <p class="project__context">
+              Hackathon <i lang="en">Build, Ship, Shape</i> de Amazon · Octubre
+              2026
+            </p>
+            <p>
+              Asistente de Alexa+ para los papeles de casa: gestiona plazos,
+              facturas y garantías, y compara facturas para detectar cobros de
+              más.
+            </p>
+            <p>
+              <strong>Reto técnico:</strong> el servidor MCP habla dos versiones
+              del protocolo (2025-11-25 y 2026-07-28) y responde a cada cliente
+              en la suya.
+            </p>
+            <ul class="tags" aria-label="Tecnologías de Duly">
+              <li>TypeScript</li>
+              <li>Next.js</li>
+              <li>MCP</li>
+              <li>Amazon Bedrock</li>
+              <li>DynamoDB</li>
+              <li>Vercel</li>
+            </ul>
+            <p class="project__links">
+              <a href="https://github.com/devcaos/duly"
+                >Código<span class="visually-hidden"> de Duly</span></a
+              >
+              <a href="https://duly-home.vercel.app"
+                >Demo<span class="visually-hidden"> de Duly</span></a
+              >
+              <a href="https://youtu.be/9Xjkxit_8rY"
+                >Vídeo<span class="visually-hidden"> de Duly</span></a
+              >
+            </p>
+          </article>
+
+          <article class="project">
+            <h3>mcp-bedrock-bridge</h3>
+            <p class="project__context">Biblioteca de código abierto</p>
+            <p>
+              Biblioteca TypeScript sin dependencias para usar las herramientas
+              de un servidor MCP con la API Converse de Amazon Bedrock.
+            </p>
+            <p>
+              <strong>Reto técnico:</strong> si el resultado de una herramienta
+              mezcla texto y JSON, Bedrock deja de ofrecer las herramientas al
+              modelo sin dar ningún error. La biblioteca genera esquemas,
+              nombres y resultados que Bedrock acepta.
+            </p>
+            <ul class="tags" aria-label="Tecnologías de mcp-bedrock-bridge">
+              <li>TypeScript</li>
+              <li>MCP</li>
+              <li>Amazon Bedrock</li>
+            </ul>
+            <p class="project__links">
+              <a href="https://github.com/devcaos/mcp-bedrock-bridge"
+                >Código<span class="visually-hidden">
+                  de mcp-bedrock-bridge</span
+                ></a
+              >
+            </p>
+          </article>
+        </div>
+      </section>
     </main>
   </body>
 </html>
