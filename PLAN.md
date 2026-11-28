@@ -49,11 +49,11 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - [x] Tarea 5b, mejoras de la revisión de diseño (inglés C1, rejilla de 3 tarjetas, cabecera móvil, títulos de tecnologías) — PR #7
 
 ## Para retomar
-- Fecha y hora: sáb 28 nov 2026 (día 0, tarea 6)
-- `main` en `6573f65` (merge de la PR #8: cierre de 5b y frases del CV). PR abierta: la de `feat/textos-finales` (tarea 6).
-- Última verificación: `npm run check` en `feat/textos-finales` → 51 tests pasan. Lighthouse en https://devcaos.github.io/ (antes de la tarea 6): 99/100/100/100.
-- En curso: tarea 6, rama `feat/textos-finales`, fase PR abierta y en revisión. Textos contrastados con los README (sin cambios de texto) y pie de página con la declaración de uso de IA.
+- Fecha y hora: sáb 28 nov 2026 (día 0, tarea 6 cerrada)
+- `main` en `8edbb91` (merge de la PR #9, tarea 6). Las seis tareas están hechas. PR abiertas: la de cierre de esta nota.
+- Última verificación: CI y despliegue de `main` en verde; https://devcaos.github.io responde 200 y muestra la declaración de IA. `npm run lighthouse -- https://devcaos.github.io/`: 99/100/100/100, LCP 1078 ms, CLS 0. `npm run links`: 11 enlaces, 0 rotos (LinkedIn solo se lista).
+- En curso: nada.
 - No hecho o roto: nada.
 - Cambios temporales que hay que deshacer: ninguno.
-- Esperando a Luis: nada. Opcional: decidir si Duly y mcp-bedrock-bridge dicen en su README que se hicieron con agentes de IA (Low de la PR #4).
-- Primer paso (una línea): tras fusionar la PR de la tarea 6, pasar `npm run lighthouse -- https://devcaos.github.io/` y `npm run links`; con eso el portfolio queda terminado.
+- Esperando a Luis: nada. Opcional: decir en el README de Duly y de mcp-bedrock-bridge que se hicieron con agentes de IA (Low de la PR #4).
+- Primer paso (una línea): proyecto entregado; solo queda lo de "Pendientes" si Luis quiere seguir.
