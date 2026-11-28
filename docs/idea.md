@@ -45,7 +45,7 @@ La demo pública es el producto: https://devcaos.github.io es el portfolio enter
 
 ## Checklist de terminado (del proyecto)
 - [x] E1-E7 pasan en el enlace público. (Lighthouse 99/100/100/100 en el enlace público; E1-E7 en `npm run check`; enlaces: `npm run links`, 0 rotos. 2026-11-28)
-- [x] `npm run check` pasa en `main` y en CI. (51 tests; CI en verde en `main`, 2026-11-28)
+- [x] `npm run check` pasa en `main` y en CI. (115 tests; CI en verde en `main`, 2026-11-28)
 - [x] La web declara que se construyó con ayuda de IA.
 - [x] Cada afirmación sobre un proyecto está contrastada con su repo. (tarea 6, PR #9)
 - [x] E8 pasa en el enlace público (`/en/`). (PR #15; `/en/` 200, 115 tests, Lighthouse 100/100/100/100, 2026-11-28)

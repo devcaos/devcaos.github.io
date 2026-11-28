@@ -35,6 +35,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 8. [ ] CV en inglés: `cv-en.pdf`, imagen `og` en inglés — requiere su propio sí de Luis
 
 ## Pendientes (Low, ideas, después de entregar)
+- Revisor PR #15: sin Low abiertos (los 6 se corrigieron en `d5077ad`); su informe está como comentario en la PR.
 - Low (revisor PR #1): `docs/como-trabajamos.md` cita rutas de la plantilla (`3-repo/`, `6-opcional/`, `CHANGELOG.md`) que no existen en este repo.
 - Low (revisor PR #2): `deploy` vuelve a construir en vez de reutilizar el `dist/` de `check` (mismo commit y lockfile; opcional).
 - Low (revisor PR #4): los README de duly y mcp-bedrock-bridge no dicen que se hicieran con agentes de IA; añadirlo o tenerlo en cuenta en la tarea 6.
@@ -61,7 +62,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 ## Para retomar
 - Fecha y hora: sáb 28 nov 2026 (web bilingüe publicada)
 - `main` = merge de la PR #16 (su padre es `a2b6e54`, merge de la PR #15). Hechas las tareas 1-7. Sin otras PR abiertas.
-- Última verificación (2026-11-28, tras el despliegue de la PR #15): CI y despliegue en verde; `/en/` 200 con `lang="en"`; sitemap con 2 URL; `npm run links`: 12 enlaces, 0 rotos; 115 tests en verde; Lighthouse en el enlace público, `/` y `/en/`: 100/100/100/100, LCP 811 y 808 ms, CLS 0.
+- Última verificación (2026-11-28, tras el despliegue de la PR #15): CI y despliegue en verde; `/en/` 200 con `lang="en"`; sitemap con 2 URL; `npm run links`: 12 enlaces, 0 rotos; 115 tests en verde; Lighthouse (mediana de 3) en el enlace público, `/` y `/en/`: 100/100/100/100, LCP 811 y 808 ms, CLS 0.
 - En curso: nada. La tarea 8 (CV en inglés: `cv/cv-en.html`, `public/cv-en.pdf`, imagen `og` en inglés, tests) pide el sí de Luis; hasta entonces `/en/` enlaza el CV en español y lo dice.
 - No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini) y no afectan al producto.
 - Cambios temporales que hay que deshacer: ninguno.
