@@ -1,5 +1,5 @@
 # One workflow: `check` runs on every PR and push; `deploy` publishes to GitHub Pages
-# only on push to main and only if `check` passed.
+# on push to main (or when run by hand from main) and only if `check` passed.
 name: CI
 
 on:
