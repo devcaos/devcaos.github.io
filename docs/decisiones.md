@@ -48,4 +48,5 @@ Revisión de diseño del 2026-11-28 (hilo "Crítico artístico del portfolio", G
 | 2026-11-28 | Mostrar LinkedIn como `linkedin.com/in/luismiguelcastel` | Crítico (Gemini) | Esa URL no es el perfil de Luis (la inventó); se mantiene su nombre como texto del enlace |
 | 2026-11-28 | Tecnologías en la imagen al compartir | Crítico (Gemini) | Recarga la tarjeta; solo se añade "Inglés C1" |
 | 2026-11-28 | Que `deploy` reutilice el `dist/` de `check` en vez de volver a construir | Revisor (PR #2) | El despliegue sale en verde y lo que falló dos veces fue `deploy-pages`, no la construcción; sin evidencia de que ayude. Reabrir si `deploy-pages` falla una tercera vez |
+| 2026-11-28 | Frase en el README de Duly diciendo que se hizo con agentes de IA | Revisor (PR #4) | Luis no quiere hacerlo; la web ya lo declara y no contradice el README. Reserva añadida por el agente (no dicha por Luis): Duly fue el proyecto del hackathon y quizá convenga no tocarlo tras entregarlo |
 | 2026-11-28 | Instalar la skill de Modern Web Guidance en el repo | Agente (como opción) | Se usa con `npx` cuando hace falta; no pide instalar nada |

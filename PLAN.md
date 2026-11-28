@@ -35,7 +35,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 8. [x] CV en inglés: `cv-en.pdf`, imagen `og` en inglés — sí de Luis el 2026-11-28; plan en `docs/planes/feat-cv-ingles.md`; PR #17; Luis confirmó el texto inglés del CV
 
 ## Pendientes (Low, ideas, después de entregar)
-- Low (revisor PR #4): los README de `duly` y `mcp-bedrock-bridge` no dicen que se hicieran con agentes de IA. La web solo lo afirma de Haunted Repo y Duly, así que falta solo en Duly (una frase en su README; es otro repo de Luis, necesita su sí).
+- Nada abierto. Lo descartado está en `docs/decisiones.md` ("Rechazado").
 
 ## Hecho
 - [x] Arranque: plantilla copiada y rellenada — PR #1
@@ -56,13 +56,14 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - [x] Cierre de la tarea 8 — PR #18
 - [x] Pendientes: nota en `como-trabajamos.md`, test del PDF en los dos sentidos, `npm run cv -- es|en` y `apple-touch-icon` + `favicon.ico` — PR #19
 - [x] Cierre de la limpieza de pendientes — PR #20
+- [x] Descartada la frase en el README de Duly — PR #21
 
 ## Para retomar
 - Fecha y hora: sáb 28 nov 2026 (web bilingüe con CV en inglés publicada)
-- `main` = merge de la PR #20 (su padre es `a3fb050`, merge de la PR #19). Hechas las tareas 1-8 y la limpieza de pendientes. Sin otras PR abiertas.
+- `main` = merge de la PR #21 (su padre es `c2667da`, merge de la PR #20). Hechas las tareas 1-8 y la limpieza de pendientes. Sin otras PR abiertas.
 - Última verificación (2026-11-28, tras el despliegue de la PR #19): CI y despliegue en verde; 126 tests; `/apple-touch-icon.png` (`image/png`), `/favicon.ico` y `/en/` responden 200 y la página declara el `apple-touch-icon`. Antes (tras el despliegue de la PR #17): CI y despliegue en verde; 123 tests; en el enlace público `/en/`, `/cv-en.pdf` (`application/pdf`), `/cv.pdf`, `/og-en.png` y `/og.png` responden 200; `/en/` enlaza `/cv-en.pdf` y `og-en.png`; `npm run links`: 12 enlaces, 0 rotos; Lighthouse (mediana de 3) en `/en/`: 100/100/100/100, LCP 905 ms, CLS 0.
 - En curso: nada.
 - No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini) y no afectan al producto.
 - Cambios temporales que hay que deshacer: ninguno.
-- Esperando a Luis: nada (confirmó el texto inglés de su CV el 2026-11-28). Opcional: una frase en el README de Duly diciendo que se hizo con agentes de IA (Low de la PR #4; mcp-bedrock-bridge no hace falta).
-- Primer paso (una línea): proyecto entregado; solo queda lo de "Pendientes" (frase en el README de Duly) si Luis quiere seguir.
+- Esperando a Luis: nada (confirmó el texto inglés de su CV el 2026-11-28).
+- Primer paso (una línea): proyecto entregado y sin pendientes abiertos; solo seguir si Luis propone algo nuevo.
