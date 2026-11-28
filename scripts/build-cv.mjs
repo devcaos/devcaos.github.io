@@ -1,0 +1,25 @@
+// Renders the CV source (cv/cv.html) to public/cv.pdf with Playwright's Chromium.
+// Run it after editing the CV: `npm run cv`. Vite then serves the PDF at /cv.pdf.
+import { chromium } from "@playwright/test";
+import { fileURLToPath, pathToFileURL } from "node:url";
+import path from "node:path";
+
+const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
+const source = path.join(root, "cv", "cv.html");
+const output = path.join(root, "public", "cv.pdf");
+
+const browser = await chromium.launch();
+try {
+  const page = await browser.newPage();
+  await page.goto(pathToFileURL(source).href);
+  await page.evaluate(() => document.fonts.ready);
+  await page.pdf({
+    path: output,
+    format: "A4",
+    printBackground: true,
+    preferCSSPageSize: true,
+  });
+  console.log(`CV written to ${path.relative(root, output)}`);
+} finally {
+  await browser.close();
+}
