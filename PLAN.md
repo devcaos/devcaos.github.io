@@ -16,7 +16,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - Plan del agente: Claude (suscripción de Luis), sin fecha de fin conocida (supuesto). Uso semanal: sin medir (página Usage de T3 Code). Cada subagente gasta aparte.
 
 ## En curso
-- [ ] Tarea 5b, mejoras de la revisión de diseño — rama `feat/mejoras-critica`, plan en `docs/planes/feat-mejoras-critica.md`
+- [ ] Tarea 6, textos finales (frases del CV ya corregidas)
 
 ## Siguientes (en orden)
 1. [x] Núcleo (E1, E7): `npm run check`, CI, despliegue en GitHub Pages y primera pantalla con nombre, estudios y enlace a GitHub en https://devcaos.github.io — terminado: el enlace público responde 200; tests de E1 y E7 pasan a 390x844 y 1366x768; sin scroll horizontal a 390 px — tamaño estimado con tests: ~250 líneas
@@ -25,7 +25,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 4. [x] CV descargable (E6) — terminado: `/cv.pdf` responde 200 con `application/pdf`, sin teléfono y con el email de la web — tamaño estimado con tests: ~60 líneas
 5. [x] Revisión final (E5): móvil, rendimiento, SEO básico y vista previa al compartir; añadir `public/robots.txt` y favicon (Lighthouse del 2026-11-28: SEO 91 por `robots.txt`, Buenas prácticas 96 por un error 404 en consola) — terminado: umbrales de E5 en el enlace público; enlaces externos responden — tamaño estimado con tests: ~100 líneas
 
-5b. [ ] Mejoras de la revisión de diseño (crítico Gemini, aprobado por Luis el 2026-11-28) — terminado: criterios de `docs/planes/feat-mejoras-critica.md` — tamaño estimado con tests: ~200 líneas
+5b. [x] Mejoras de la revisión de diseño (crítico Gemini, aprobado por Luis el 2026-11-28) — terminado: criterios de `docs/planes/feat-mejoras-critica.md` cumplidos; despliegue en verde y Lighthouse en el enlace público 99/100/100/100 — tamaño estimado con tests: ~200 líneas
 
 — Congelado: a partir de aquí, solo textos —
 
@@ -46,13 +46,14 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - [x] Tarea 3, navegación, tecnologías y contacto — PR #4
 - [x] Tarea 4, CV rehecho en HTML y descargable, sin teléfono — PR #5
 - [x] Tarea 5, robots, sitemap, favicon, vista previa, proyecto móvil y scripts de medición — PR #6
+- [x] Tarea 5b, mejoras de la revisión de diseño (inglés C1, rejilla de 3 tarjetas, cabecera móvil, títulos de tecnologías) — PR #7
 
 ## Para retomar
-- Fecha y hora: sáb 28 nov 2026 (día 0, tarea 5b)
-- `main` en `02d3a4a` (merge de la PR #6). PR abiertas: la de `feat/mejoras-critica` (tarea 5b).
-- Última verificación: `npm run check` en `feat/mejoras-critica` → 46 tests pasan (esperado: 46). Lighthouse en https://devcaos.github.io/ (versión de la PR #5): 100/100/96/100.
-- En curso: tarea 5b, rama `feat/mejoras-critica`, agente principal (Claude Code, Opus 5.5), fase PR abierta y en revisión.
-- No hecho o roto: el despliegue de la PR #6 falló dos veces en `deploy-pages` (error de GitHub al leer el artefacto); la web pública sigue con la versión de la PR #5. El merge de la tarea 5b vuelve a desplegar todo.
+- Fecha y hora: sáb 28 nov 2026 (día 0, tarea 6)
+- `main` en `8954a13` (merge de la PR #7, tarea 5b). PR abiertas: ninguna.
+- Última verificación: CI de `main` en verde y https://devcaos.github.io responde 200 (comprobado por Luis). `npm run lighthouse -- https://devcaos.github.io/`: Rendimiento 99, Accesibilidad 100, Buenas prácticas 100, SEO 100; LCP 1072 ms, CLS 0.
+- En curso: tarea 6 sin empezar; PR de cierre de 5b y frases del CV abierta.
+- No hecho o roto: nada. El despliegue fallido de la PR #6 quedó resuelto con el de la PR #7.
 - Cambios temporales que hay que deshacer: ninguno.
-- Esperando a Luis: decidir si el CV mantiene dos frases que el README de Duly no respalda del todo ("compara facturas para detectar cobros de más" y "revisar el código"). Recomendado: abrir `C:\proyectos\devcaos.github.io` como proyecto en T3 Code.
-- Primer paso (una línea): comprobar que el despliegue tras la tarea 5b terminó en verde y pasar `npm run lighthouse -- https://devcaos.github.io/`; luego tarea 6.
+- Esperando a Luis: nada. Las dos frases del CV se corrigieron (Duly: "avisa cuando una factura sale más alta de lo habitual"; flujo de trabajo: "comprobar el resultado con tests y revisiones de otros agentes") y `public/cv.pdf` se regeneró. Recomendado además: abrir `C:\proyectos\devcaos.github.io` como proyecto en T3 Code.
+- Primer paso (una línea): fusionar la PR de cierre de 5b y del CV (lo hace el hilo principal de Claude Code) y seguir con la tarea 6.

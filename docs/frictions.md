@@ -114,7 +114,7 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Cómo lo rodeé:** dejar que el siguiente merge despliegue; añadir `workflow_dispatch` para poder relanzar con una ejecución nueva.
 - **Prueba:** ejecución 46154439536 (intentos 1 y 2)
 - **¿Se repite?:** no
-- **Estado:** abierto hasta comprobar el despliegue de la tarea 5b
+- **Estado:** resuelto (el despliegue de la PR #7 salió en verde y la web responde 200, comprobado por Luis)
 
 ## 2026-11-28 — El crítico de diseño inventó una URL
 
@@ -147,4 +147,4 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Cómo lo rodeé:** reproducir el caso peor en local con Verdana (medidas casi iguales a DejaVu), quitar el enlace del nombre en móvil y reducir la letra por debajo de 360 px; el test fuerza ahora esa fuente ancha, así que falla igual en cualquier máquina.
 - **Prueba:** PR #7, ejecuciones 46155085351 y 46155532525
 - **¿Se repite?:** no (candidata a lección: medir el diseño también con una fuente ancha)
-- **Estado:** resuelto si la CI pasa
+- **Estado:** resuelto (CI de `main` en verde tras la PR #7)
