@@ -1,9 +1,12 @@
-// Checks every external link in index.html against the real sites (not run in CI,
+// Checks every external link in index.html and cv/cv.html against the real sites (not run in CI,
 // so the build does not depend on other people's websites). Usage: `npm run links`.
 // LinkedIn blocks automated requests (status 999), so its links are only listed.
 import { readFileSync } from "node:fs";
 
-const html = readFileSync(new URL("../index.html", import.meta.url), "utf8");
+// The page and the CV source (the published PDF is generated from it).
+const html = ["../index.html", "../cv/cv.html"]
+  .map((file) => readFileSync(new URL(file, import.meta.url), "utf8"))
+  .join("\n");
 const urls = [
   ...new Set([...html.matchAll(/href="(https?:\/\/[^"]+)"/g)].map((m) => m[1])),
 ];
@@ -24,7 +27,7 @@ for (const url of urls) {
     console.log(`${ok ? "ok  " : "FAIL"}  ${response.status}  ${url}`);
   } catch (error) {
     failures++;
-    console.log(`FAIL  ${error.name}  ${url}`);
+    console.log(`FAIL  ${error.cause?.code ?? error.message}  ${url}`);
   }
 }
 

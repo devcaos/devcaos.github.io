@@ -3,7 +3,7 @@
 import { chromium } from "@playwright/test";
 import { fileURLToPath, pathToFileURL } from "node:url";
 import path from "node:path";
-import { mkdtempSync, writeFileSync } from "node:fs";
+import { mkdtempSync, rmSync, writeFileSync } from "node:fs";
 import { tmpdir } from "node:os";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
@@ -40,13 +40,14 @@ const html = `<!doctype html>
   </body>
 </html>`;
 
+const tempDir = mkdtempSync(path.join(tmpdir(), "og-"));
 const browser = await chromium.launch();
 try {
   const page = await browser.newPage({
     viewport: { width: 1200, height: 630 },
   });
   // A file:// page can load the local font files; an in-memory page (about:blank) cannot.
-  const file = path.join(mkdtempSync(path.join(tmpdir(), "og-")), "og.html");
+  const file = path.join(tempDir, "og.html");
   writeFileSync(file, html);
   await page.goto(pathToFileURL(file).href);
   await page.evaluate(() => document.fonts.ready);
@@ -65,4 +66,5 @@ try {
   console.log(`Share image written to ${path.relative(root, output)}`);
 } finally {
   await browser.close();
+  rmSync(tempDir, { recursive: true, force: true });
 }
