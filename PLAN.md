@@ -16,7 +16,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - Plan del agente: Claude (suscripción de Luis), sin fecha de fin conocida (supuesto). Uso semanal: sin medir (página Usage de T3 Code). Cada subagente gasta aparte.
 
 ## En curso
-- [ ] Arranque: plantilla copiada y rellenada — rama `chore/arranque`
+- [ ] Tarea 1, núcleo (E1, E7) — rama `feat/nucleo`, plan en `docs/planes/feat-nucleo.md`
 
 ## Siguientes (en orden)
 1. [ ] Núcleo (E1, E7): `npm run check`, CI, despliegue en GitHub Pages y primera pantalla con nombre, estudios y enlace a GitHub en https://devcaos.github.io — terminado: el enlace público responde 200; tests de E1 y E7 pasan a 390x844 y 1366x768; sin scroll horizontal a 390 px — tamaño estimado con tests: ~250 líneas
@@ -34,14 +34,14 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - Modern Web Guidance: probado el 2026-11-28 en una carpeta aparte. Es el paquete oficial de GoogleChrome y se usa con `npx -y modern-web-guidance@latest search|retrieve|legacy-scan`, sin instalar nada en el repo. Instalar su skill (`install`) solo si hace falta.
 
 ## Hecho
-- (nada todavía)
+- [x] Arranque: plantilla copiada y rellenada — PR #1
 
 ## Para retomar
-- Fecha y hora: sáb 28 nov 2026 (día 0)
-- `main` en `4bddf8f` (commit inicial con README y LICENSE). PR abiertas: la de `chore/arranque`.
-- Última verificación: ninguna todavía (no hay código).
-- En curso: arranque, rama `chore/arranque`, agente principal (Claude Code), fase PR abierta. Terminado: no queda ningún `<...>` sin rellenar en `CLAUDE.md`, `AGENTS.md`, `PLAN.md`, `docs/idea.md` ni `docs/decisiones.md` (los parámetros como `<rama>` son a propósito; `docs/formatos/` son plantillas).
-- No hecho o roto: no hay `package.json` ni CI; entran en la tarea 1.
-- Cambios temporales que hay que deshacer: ninguno.
-- Esperando a Luis: nada (merge autorizado al agente, ver `docs/decisiones.md`).
-- Primer paso (una línea): `$siguiente-tarea` → tarea 1 (núcleo).
+- Fecha y hora: sáb 28 nov 2026 (día 0, tarea 1)
+- `main` en `11ebb5f` (merge de la PR #1, arranque). PR abiertas: la de `feat/nucleo` (tarea 1).
+- Última verificación: `npm run check` en `feat/nucleo` → 9 tests pasan (esperado: 9).
+- En curso: tarea 1 (núcleo), rama `feat/nucleo`, agente principal (Claude Code, Opus 5.5), fase PR abierta y en revisión. Terminado: criterios de `docs/planes/feat-nucleo.md`, incluido https://devcaos.github.io/ con el `h1` tras el merge.
+- No hecho o roto: nada conocido.
+- Cambios temporales que hay que deshacer: ninguno. GitHub Pages pasó de "rama main" a "GitHub Actions" (definitivo).
+- Esperando a Luis: nada (merge autorizado al agente).
+- Primer paso (una línea): si la PR de la tarea 1 está fusionada y la web responde, `$siguiente-tarea` → tarea 2 (proyectos).

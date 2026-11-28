@@ -1,0 +1,29 @@
+{
+  "name": "devcaos-portfolio",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Personal portfolio of Luis Miguel Castel Osuna, published on GitHub Pages.",
+  "type": "module",
+  "license": "MIT",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "format": "prettier --write .",
+    "lint": "eslint . && html-validate index.html",
+    "test": "playwright test",
+    "check": "prettier --check . && npm run lint && npm run build && npm run test"
+  },
+  "devDependencies": {
+    "@eslint/js": "^10.0.1",
+    "@playwright/test": "^1.65.1",
+    "eslint": "^10.16.0",
+    "globals": "^17.14.0",
+    "html-validate": "^11.23.0",
+    "prettier": "^3.10.1",
+    "vite": "^8.4.0"
+  },
+  "engines": {
+    "node": ">=22.13"
+  }
+}

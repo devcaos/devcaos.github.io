@@ -49,3 +49,25 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** PR #1
 - **¿Se repite?:** no
 - **Estado:** resuelto
+
+## 2026-11-28 — `git add -A` metió un archivo que debía esperar
+
+- **Tipo:** IA
+- **Qué intentaba:** subir los arreglos de la revisión de la PR #1.
+- **Qué pasó:** `git add -A` incluyó `.github/workflows/ci.yml`, que debía entrar en la tarea 1; la CI habría fallado sin `package.json`.
+- **Coste:** ninguna ronda (se vio en el log del commit y se sacó en el siguiente)
+- **Cómo lo rodeé:** `git rm --cached` y commit aparte; desde entonces, `git add` con rutas explícitas.
+- **Prueba:** PR #1, commit abf841e
+- **¿Se repite?:** no
+- **Estado:** resuelto
+
+## 2026-11-28 — html-validate y Prettier no coinciden en el estilo del HTML
+
+- **Tipo:** herramienta
+- **Qué intentaba:** pasar `npm run check` por primera vez.
+- **Qué pasó:** Prettier escribe `<!doctype html>` y `<meta ... />`; la configuración recomendada de html-validate exige lo contrario (6 errores).
+- **Coste:** ninguna ronda
+- **Cómo lo rodeé:** configurar `doctype-style: lowercase` y `void-style: selfclose` en `.htmlvalidate.json`.
+- **Prueba:** PR de la tarea 1
+- **¿Se repite?:** no
+- **Estado:** resuelto
