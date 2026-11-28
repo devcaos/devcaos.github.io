@@ -46,7 +46,7 @@ Redirección automática por idioma, librería de traducción, más idiomas, tra
 
 ## Cómo se parte (tamaño estimado con tests)
 - **PR 0, solo docs (~40 líneas):** `idea.md`, `decisiones.md`, `PLAN.md`, `CLAUDE.md`, este plan. Se aprueba primero.
-- **PR A, página en inglés (~550-650 líneas, por encima del aviso de 500 y bajo el corte de 900):** `en/index.html`, enlace de idioma, `vite.config.js`, `hreflang`, sitemap, `lint` y `check-links`, adaptar 7 specs. Si pasa de 700, partir en A1 (estructura y herramientas) y A2 (tests en inglés).
+- **PR A, página en inglés (estimada en ~550-650 líneas; salió de ~950, por encima del corte de 900), partida en dos el 2026-11-28:** **A1** (PR #14, ~430 líneas, casi todo reindentado): los 7 specs iteran sobre `tests/pages.js`, hoy solo con la página española, y la web no cambia. **A2:** `en/index.html`, enlace de idioma, `vite.config.js`, `hreflang`, sitemap, `lint` y `check-links`, `tests/idiomas.spec.js` y la entrada `en` en `pages.js`. En A2, E1 solo se comprueba en `es` y el equivalente en inglés se llama E8 (CLAUDE.md pide el número del escenario en el nombre).
 - **Tarea 8, CV en inglés (~250 líneas), con su propio sí:** `cv/cv-en.html`, `build-cv.mjs` por idioma, `public/cv-en.pdf`, `build-og.mjs` en inglés, tests (sin teléfono, solo el email de la web, PDF al día por idioma). Duplica el mantenimiento del CV; por eso se decide aparte.
 
 ## Docs que cambian

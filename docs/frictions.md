@@ -159,3 +159,14 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** ejecuciones 46159095192 (intentos 1 y 2) y 46160107659 (verde)
 - **¿Se repite?:** sí (2 veces; si hay una tercera, proponer cambiar el workflow)
 - **Estado:** resuelto
+
+## 2026-11-28 - La PR A de la versión en inglés se pasó del corte de tamaño
+
+- **Tipo:** IA (estimación)
+- **Qué intentaba:** web bilingüe en una PR (tarea 7).
+- **Qué pasó:** el plan estimó 550-650 líneas con tests; salieron unas 950 (la mitad, reindentado mecánico de los tests al envolverlos en bucles por idioma). Pasa del corte de ~900 de `CLAUDE.md`.
+- **Coste:** 1 replanificación: partir en A1 (tests) y A2 (página) y rehacer las ramas.
+- **Cómo lo rodeé:** guardé el trabajo completo en `feat/version-ingles-wip`, saqué A1 desde `main` y A2 se restaurará desde esa rama.
+- **Prueba:** PR #14 y la rama `feat/version-ingles-wip`
+- **¿Se repite?:** no (candidata a lección: estimar aparte el reindentado cuando un cambio envuelve código existente)
+- **Estado:** resuelto

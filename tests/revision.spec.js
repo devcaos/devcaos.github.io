@@ -48,10 +48,7 @@ for (const p of pages) {
       p.t.ogDescription,
     );
     await expect(meta("og:url")).toHaveAttribute("content", p.canonical);
-    await expect(meta("og:locale")).toHaveAttribute(
-      "content",
-      p.lang === "es" ? "es_ES" : "en_US",
-    );
+    await expect(meta("og:locale")).toHaveAttribute("content", p.t.ogLocale);
     await expect(meta("og:image")).toHaveAttribute(
       "content",
       "https://devcaos.github.io/og.png",

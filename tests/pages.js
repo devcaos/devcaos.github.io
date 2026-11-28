@@ -21,6 +21,7 @@ export const pages = [
       university: "CEALM, Universidad de Jaén",
       ai: "agentes de IA",
       ogDescription: /prácticas/,
+      ogLocale: "es_ES",
     },
   },
 ];

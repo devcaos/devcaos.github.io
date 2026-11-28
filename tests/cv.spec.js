@@ -2,13 +2,12 @@ import { test, expect } from "@playwright/test";
 import { pathToFileURL } from "node:url";
 import { readFileSync } from "node:fs";
 import path from "node:path";
-import { pages } from "./pages.js";
+import { pages, downloadName } from "./pages.js";
 import { getDocument } from "pdfjs-dist/legacy/build/pdf.mjs";
 
 const phonePattern = /(\+34)?\s?[6-9](\s?\d){8}/;
 const emailPattern = /[\w.+-]+@[\w-]+\.[\w.]+/g;
 const siteEmail = "lmcastel.devcaos@gmail.com";
-const downloadName = "CV-Luis-Miguel-Castel-Osuna.pdf";
 
 // Extracts the text of every page of a PDF, as the published file really contains it.
 async function pdfText(bytes) {
