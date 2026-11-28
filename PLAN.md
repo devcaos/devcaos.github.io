@@ -34,6 +34,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - Low (revisor PR #2): `deploy` vuelve a construir en vez de reutilizar el `dist/` de `check` (mismo commit y lockfile; opcional).
 - Low (revisor PR #4): los README de duly y mcp-bedrock-bridge no dicen que se hicieran con agentes de IA; añadirlo o tenerlo en cuenta en la tarea 6.
 - Low (revisor PR #5): el test "PDF al día" solo mira en un sentido; si se borra una frase de `cv/cv.html` sin regenerar, no lo detecta (el teléfono sí lo detecta el test de privacidad).
+- Low (revisor PR #6): solo hay favicon SVG; Safari antiguo puede pedir `/favicon.ico` y recibir 404. Añadir un `apple-touch-icon` PNG si se quiere.
 - Modern Web Guidance: probado el 2026-11-28 en una carpeta aparte. Es el paquete oficial de GoogleChrome y se usa con `npx -y modern-web-guidance@latest search|retrieve|legacy-scan`, sin instalar nada en el repo. Instalar su skill (`install`) solo si hace falta.
 
 ## Hecho
@@ -46,7 +47,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 ## Para retomar
 - Fecha y hora: sáb 28 nov 2026 (día 0, tarea 5)
 - `main` en `85606f9` (merge de la PR #5). PR abiertas: la de `feat/revision-final` (tarea 5).
-- Última verificación: `npm run check` en `feat/revision-final` → 44 tests pasan (esperado: 44, con el proyecto móvil). `npm run lighthouse` en local: 100/100/100/100, LCP 758 ms, CLS 0. `npm run links`: 10 enlaces, 0 rotos (LinkedIn solo listado).
+- Última verificación: `npm run check` en `feat/revision-final` → 39 tests pasan (esperado: 39, con el proyecto móvil). `npm run lighthouse` en local: 100/100/100/100, LCP 758 ms, CLS 0. `npm run links`: 10 enlaces, 0 rotos (LinkedIn solo listado).
 - En curso: tarea 5 (revisión final), rama `feat/revision-final`, agente principal (Claude Code, Opus 5.5), fase PR abierta y en revisión. Terminado: criterios de `docs/planes/feat-revision-final.md`, incluido Lighthouse en el enlace público tras el merge.
 - No hecho o roto: nada conocido.
 - Cambios temporales que hay que deshacer: ninguno.
