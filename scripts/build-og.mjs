@@ -36,7 +36,7 @@ const html = `<!doctype html>
   <body>
     <p class="kicker">PORTFOLIO · DEVCAOS.GITHUB.IO</p>
     <h1>Luis Miguel<br />Castel Osuna</h1>
-    <p class="tagline">Estudiante de DAM · Busco prácticas (FCT)</p>
+    <p class="tagline">Estudiante de DAM · Busco prácticas (FCT) · Inglés C1</p>
   </body>
 </html>`;
 
