@@ -30,7 +30,8 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 6. [ ] Textos finales: cada afirmación contrastada con su repo y declaración de uso de IA en la web
 
 ## Pendientes (Low, ideas, después de entregar)
-- Probar Modern Web Guidance (`npx modern-web-guidance@latest install`) en una carpeta aparte antes de instalarlo en el repo.
+- Low (revisor PR #1): `docs/como-trabajamos.md` cita rutas de la plantilla (`3-repo/`, `6-opcional/`, `CHANGELOG.md`) que no existen en este repo.
+- Modern Web Guidance: probado el 2026-11-28 en una carpeta aparte. Es el paquete oficial de GoogleChrome y se usa con `npx -y modern-web-guidance@latest search|retrieve|legacy-scan`, sin instalar nada en el repo. Instalar su skill (`install`) solo si hace falta.
 
 ## Hecho
 - (nada todavía)
