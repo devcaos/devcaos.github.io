@@ -7,10 +7,12 @@
     <loc>https://devcaos.github.io/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://devcaos.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://devcaos.github.io/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devcaos.github.io/" />
   </url>
   <url>
     <loc>https://devcaos.github.io/en/</loc>
     <xhtml:link rel="alternate" hreflang="es" href="https://devcaos.github.io/" />
     <xhtml:link rel="alternate" hreflang="en" href="https://devcaos.github.io/en/" />
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://devcaos.github.io/" />
   </url>
 </urlset>

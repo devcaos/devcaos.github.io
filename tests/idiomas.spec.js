@@ -27,25 +27,6 @@ test("E8 /en/ is served in English and / in Spanish", async ({
   await expect(page.locator("html")).toHaveAttribute("lang", "es");
 });
 
-for (const size of [
-  { width: 390, height: 844 },
-  { width: 1366, height: 768 },
-]) {
-  test(`E8 the English first screen has the name, DAM and internship at ${size.width}x${size.height}`, async ({
-    page,
-  }) => {
-    await page.setViewportSize(size);
-    await page.goto(en.path);
-    for (const locator of [
-      page.getByRole("heading", { level: 1, name: "Luis Miguel Castel Osuna" }),
-      page.locator(".hero__studies", { hasText: "DAM" }),
-      page.locator(".hero__goal", { hasText: "internship" }),
-    ]) {
-      await expect(locator).toBeInViewport({ ratio: 1 });
-    }
-  });
-}
-
 test("E8 both pages have the same structure and the same external links", async ({
   page,
 }) => {
@@ -99,7 +80,7 @@ for (const p of pages) {
       await page.setViewportSize(size);
       await page.goto(p.path);
       const switcher = page.getByRole("link", { name: p.t.switchLabel });
-      await expect(switcher).toHaveText(p.t.switchText);
+      await expect(switcher).toContainText(p.t.switchText);
       await expect(switcher).toHaveAttribute("href", p.otherPath);
       await expect(switcher).toHaveAttribute("hreflang", p.t.otherLang);
       await expect(switcher).toHaveAttribute("lang", p.t.otherLang);

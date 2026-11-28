@@ -22,16 +22,21 @@ test("E5 robots.txt and sitemap.xml are served and valid", async ({
   }
 });
 
-test("E5 favicon is declared and served", async ({ page, request }) => {
-  await page.goto("/en/");
-  await expect(page.locator('link[rel="icon"]')).toHaveAttribute(
-    "href",
-    "/favicon.svg",
-  );
-  const icon = await request.get("/favicon.svg");
-  expect(icon.status()).toBe(200);
-  expect(icon.headers()["content-type"]).toContain("image/svg+xml");
-});
+for (const p of pages) {
+  test(`E5 [${p.lang}] favicon is declared and served`, async ({
+    page,
+    request,
+  }) => {
+    await page.goto(p.path);
+    await expect(page.locator('link[rel="icon"]')).toHaveAttribute(
+      "href",
+      "/favicon.svg",
+    );
+    const icon = await request.get("/favicon.svg");
+    expect(icon.status()).toBe(200);
+    expect(icon.headers()["content-type"]).toContain("image/svg+xml");
+  });
+}
 
 for (const p of pages) {
   test(`E5 [${p.lang}] share preview (Open Graph) is complete and its image exists`, async ({

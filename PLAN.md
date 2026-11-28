@@ -57,9 +57,9 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - [x] Decisión del enlace al perfil de GitHub apuntada en `docs/decisiones.md` — PR #12
 
 ## Para retomar
-- Fecha y hora: sáb 28 nov 2026 (web en español terminada; empieza la versión en inglés)
+- Fecha y hora: sáb 28 nov 2026 (versión en inglés en la PR #15)
 - `main` = merge de la PR #14 (hash `d3424e9`). Las tareas 1-6 y A1 están hechas. Abierta: la PR #15 (A2).
-- Última verificación: rama de A2 con 117 tests en verde en local; Lighthouse local de `/` y `/en/` 100/100/100/100, LCP 763 y 755 ms. Web publicada antes de A2: 200, `/cv.pdf` 200, 11 enlaces con 0 rotos. Falta comprobar tras el despliegue: `/en/` 200, enlaces (`npm run links` ya incluye `/en/`) y Lighthouse en el enlace público.
+- Última verificación: rama de A2 con 115 tests en verde en local; Lighthouse local de `/` y `/en/` 100/100/100/100, LCP 763 y 755 ms. Web publicada antes de A2: 200, `/cv.pdf` 200, 11 enlaces con 0 rotos. Falta comprobar tras el despliegue: `/en/` 200, enlaces (`npm run links` ya incluye `/en/`) y Lighthouse en el enlace público.
 - En curso: tarea 7 (web bilingüe). Luis aprobó el plan completo y cambiar el enlace del README del perfil a `/en/` cuando esté publicada (2026-11-28). El CV en inglés (tarea 8) pide otro sí.
 - No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini) y no afectan al producto.
 - Cambios temporales que hay que deshacer: ninguno.
