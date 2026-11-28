@@ -16,7 +16,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - Plan del agente: Claude (suscripción de Luis), sin fecha de fin conocida (supuesto). Uso semanal: sin medir (página Usage de T3 Code). Cada subagente gasta aparte.
 
 ## En curso
-- Tarea 7, página en inglés. PR 0 (docs) en curso; después PR A. Plan: `docs/planes/feat-version-ingles.md`.
+- Tarea 7, página en inglés, partida en A1 (tests por idioma, PR #14) y A2 (página `/en/`). Plan: `docs/planes/feat-version-ingles.md`.
 
 ## Siguientes (en orden)
 1. [x] Núcleo (E1, E7): `npm run check`, CI, despliegue en GitHub Pages y primera pantalla con nombre, estudios y enlace a GitHub en https://devcaos.github.io — terminado: el enlace público responde 200; tests de E1 y E7 pasan a 390x844 y 1366x768; sin scroll horizontal a 390 px — tamaño estimado con tests: ~250 líneas
@@ -58,10 +58,10 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 
 ## Para retomar
 - Fecha y hora: sáb 28 nov 2026 (web en español terminada; empieza la versión en inglés)
-- `main` = merge de la PR #12 (hash `1e5472a`). Las tareas 1-6 están hechas. Abierta: la PR 0 de esta rama (`docs/version-ingles`).
+- `main` = merge de la PR #13 (hash `05c6898`). Las tareas 1-6 están hechas. Abierta: la PR #14 (A1).
 - Última verificación (revisión final): `npm run check` local con 51 tests en verde; CI de `main` en verde; https://devcaos.github.io responde 200 y `/cv.pdf` 200 `application/pdf`. `npm run links`: 11 enlaces, 0 rotos (LinkedIn solo se lista). Lighthouse del cierre de la tarea 6: 99/100/100/100, LCP 1078 ms, CLS 0.
 - En curso: tarea 7 (web bilingüe). Luis aprobó el plan completo y cambiar el enlace del README del perfil a `/en/` cuando esté publicada (2026-11-28). El CV en inglés (tarea 8) pide otro sí.
 - No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini) y no afectan al producto.
 - Cambios temporales que hay que deshacer: ninguno.
-- Esperando a Luis: fijar las frases en inglés de la primera pantalla (propuesta en el plan: "Multiplatform App Development (DAM) student", "looking for an internship"). Opcional: decir en el README de Duly y de mcp-bedrock-bridge que se hicieron con agentes de IA (Low de la PR #4).
-- Primer paso (una línea): tras fusionar la PR 0, crear `feat/version-ingles`, fijar con Luis las frases en inglés de la primera pantalla y empezar la PR A.
+- Esperando a Luis: nada (frases en inglés fijadas el 2026-11-28: "1st-year Multiplatform App Development (DAM) student" y "Looking for an internship"). Opcional: decir en el README de Duly y de mcp-bedrock-bridge que se hicieron con agentes de IA (Low de la PR #4).
+- Primer paso (una línea): tras fusionar A1, crear la rama de A2 desde `main` y restaurar el trabajo ya hecho de la rama `feat/version-ingles-wip` (página `/en/`, enlace de idioma, `vite.config.js`, sitemap, `idiomas.spec.js`).
