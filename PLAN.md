@@ -34,6 +34,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - Low (revisor PR #2): los tests de 390 px usan Chrome de escritorio con ventana estrecha; en la tarea 5, añadir un proyecto de Playwright con dispositivo móvil.
 - Low (revisor PR #2): `deploy` vuelve a construir en vez de reutilizar el `dist/` de `check` (mismo commit y lockfile; opcional).
 - Low (revisor PR #4): los README de duly y mcp-bedrock-bridge no dicen que se hicieran con agentes de IA; añadirlo o tenerlo en cuenta en la tarea 6.
+- Low (revisor PR #5): el test "PDF al día" solo mira en un sentido; si se borra una frase de `cv/cv.html` sin regenerar, no lo detecta (el teléfono sí lo detecta el test de privacidad).
 - Modern Web Guidance: probado el 2026-11-28 en una carpeta aparte. Es el paquete oficial de GoogleChrome y se usa con `npx -y modern-web-guidance@latest search|retrieve|legacy-scan`, sin instalar nada en el repo. Instalar su skill (`install`) solo si hace falta.
 
 ## Hecho
