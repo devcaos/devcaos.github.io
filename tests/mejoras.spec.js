@@ -58,6 +58,11 @@ for (const width of [320, 390]) {
   }) => {
     await page.setViewportSize({ width, height: 844 });
     await page.goto("/");
+    // Worst case: a wide system font (Verdana locally, DejaVu Sans on Linux CI).
+    await page.addStyleTag({
+      content:
+        "body { font-family: Verdana, 'DejaVu Sans', sans-serif !important; }",
+    });
     const height = await page
       .locator(".site-header")
       .evaluate((header) => header.getBoundingClientRect().height);

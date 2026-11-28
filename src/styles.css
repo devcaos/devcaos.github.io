@@ -363,6 +363,17 @@ html {
   }
 }
 
+/* Very narrow phones (320px) with wide system fonts such as DejaVu Sans. */
+@media (max-width: 22.5rem) {
+  .site-nav {
+    font-size: 0.875rem;
+  }
+
+  .site-nav ul {
+    gap: 0.25rem 0.75rem;
+  }
+}
+
 .external {
   font-weight: 400;
 }
