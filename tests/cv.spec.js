@@ -47,6 +47,11 @@ for (const p of pages) {
       .getByRole("link", { name: /CV/ });
     await expect(contactLink).toHaveAttribute("href", "/cv.pdf");
     await expect(contactLink).toHaveAttribute("download", downloadName);
+    // The only CV is in Spanish until task 8: both pages say so in the markup.
+    if (p.lang === "en") {
+      await expect(heroLink).toHaveAttribute("hreflang", "es");
+      await expect(contactLink).toHaveAttribute("hreflang", "es");
+    }
   });
 }
 

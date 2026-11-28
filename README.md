@@ -1,6 +1,6 @@
 # devcaos.github.io
 
-Personal portfolio of Luis Miguel Castel Osuna, a first-year student of Multiplatform Application Development (DAM) looking for an internship. The site is in Spanish.
+Personal portfolio of Luis Miguel Castel Osuna, a first-year student of Multiplatform Application Development (DAM) looking for an internship. The site is in Spanish (`/`) and English (`/en/`).
 
 **Live:** https://devcaos.github.io
 
