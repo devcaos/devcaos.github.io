@@ -34,7 +34,9 @@ test("E4 contact links are exact", async ({ page }) => {
     "href",
     "https://www.linkedin.com/in/luis-miguel-castel-osuna-259518452/",
   );
-  await expect(contact.getByRole("link")).toHaveCount(3);
+  await expect(contact.locator(".contact__list").getByRole("link")).toHaveCount(
+    3,
+  );
 });
 
 for (const size of [
