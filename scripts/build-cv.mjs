@@ -13,11 +13,17 @@ try {
   const page = await browser.newPage();
   await page.goto(pathToFileURL(source).href);
   await page.evaluate(() => document.fonts.ready);
-  const interLoaded = await page.evaluate(() =>
-    ["400", "600", "800"].every((weight) =>
-      document.fonts.check(`${weight} 12px Inter`),
-    ),
-  );
+  // document.fonts.check() returns true when no @font-face exists at all, so look for
+  // loaded Inter faces explicitly.
+  const interLoaded = await page.evaluate(() => {
+    const loaded = [...document.fonts].filter(
+      (face) =>
+        face.family.replaceAll('"', "") === "Inter" && face.status === "loaded",
+    );
+    return ["400", "600", "800"].every((weight) =>
+      loaded.some((face) => face.weight === weight),
+    );
+  });
   if (!interLoaded) {
     throw new Error(
       "Inter font not loaded: run `npm install` before `npm run cv`.",
