@@ -48,7 +48,7 @@ La demo pública es el producto: https://devcaos.github.io es el portfolio enter
 - [x] `npm run check` pasa en `main` y en CI. (115 tests; CI en verde en `main`, 2026-11-28)
 - [x] La web declara que se construyó con ayuda de IA.
 - [x] Cada afirmación sobre un proyecto está contrastada con su repo. (tarea 6, PR #9)
-- [x] E8 pasa en el enlace público (`/en/`). (PR #15; `/en/` 200, 115 tests, Lighthouse 100/100/100/100, 2026-11-28)
+- [x] E8 pasa en el enlace público (`/en/`, con CV e imagen al compartir en inglés). (PR #15 y #17; `/en/` 200, 115 tests, Lighthouse 100/100/100/100, 2026-11-28)
 
 ## Requisitos (concurso o enunciado)
 No aplica: proyecto personal, sin bases ni enunciado. No hay herramienta obligatoria.
