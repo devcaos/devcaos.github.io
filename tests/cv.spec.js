@@ -2,6 +2,7 @@ import { test, expect } from "@playwright/test";
 import { pathToFileURL } from "node:url";
 import { readFileSync } from "node:fs";
 import path from "node:path";
+import { pages } from "./pages.js";
 import { getDocument } from "pdfjs-dist/legacy/build/pdf.mjs";
 
 const phonePattern = /(\+34)?\s?[6-9](\s?\d){8}/;
@@ -32,21 +33,23 @@ test("E6 the CV is served as a PDF", async ({ request }) => {
   expect(body.length).toBeGreaterThan(10_000);
 });
 
-test("E6 the CV download links are in the first screen and in Contacto", async ({
-  page,
-}) => {
-  await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("/");
-  const heroLink = page.locator(".hero").getByRole("link", { name: /CV/ });
-  await expect(heroLink).toHaveAttribute("href", "/cv.pdf");
-  await expect(heroLink).toHaveAttribute("download", downloadName);
-  await expect(heroLink).toBeInViewport({ ratio: 1 });
-  const contactLink = page
-    .locator("#contacto")
-    .getByRole("link", { name: /CV/ });
-  await expect(contactLink).toHaveAttribute("href", "/cv.pdf");
-  await expect(contactLink).toHaveAttribute("download", downloadName);
-});
+for (const p of pages) {
+  test(`E6 [${p.lang}] the CV download links are in the first screen and in Contact`, async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto(p.path);
+    const heroLink = page.locator(".hero").getByRole("link", { name: /CV/ });
+    await expect(heroLink).toHaveAttribute("href", "/cv.pdf");
+    await expect(heroLink).toHaveAttribute("download", downloadName);
+    await expect(heroLink).toBeInViewport({ ratio: 1 });
+    const contactLink = page
+      .locator("#contacto")
+      .getByRole("link", { name: /CV/ });
+    await expect(contactLink).toHaveAttribute("href", "/cv.pdf");
+    await expect(contactLink).toHaveAttribute("download", downloadName);
+  });
+}
 
 test("E6 the CV source has no phone number and only the site email", async ({
   page,
