@@ -126,3 +126,14 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** hilo "Crítico artístico del portfolio"
 - **¿Se repite?:** no
 - **Estado:** resuelto
+
+## 2026-11-28 — Subagente revisor sin herramientas
+
+- **Tipo:** herramienta (Claude Code)
+- **Qué intentaba:** revisar la PR #7 con el subagente `revisor`.
+- **Qué pasó:** en el primer intento todas sus herramientas fallaron ("Claude V2 adapter has no active turn for this tool request"); en el segundo pudo leer archivos pero no ejecutar `npm run check`. No inventó hallazgos.
+- **Coste:** 1 relanzamiento
+- **Cómo lo rodeé:** relanzarlo una vez; lo que no pudo comprobar (tests y el Medium de la rejilla a 864-1000 px) lo comprobó el agente principal: 50 tests en verde y sin scroll horizontal.
+- **Prueba:** PR #7
+- **¿Se repite?:** no
+- **Estado:** resuelto
