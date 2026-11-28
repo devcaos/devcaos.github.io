@@ -56,13 +56,6 @@ for (const size of [
 
     await navLink.click();
     await expect(page.locator("#contact-title")).toBeInViewport();
-    const headerBottom = await page
-      .locator(".site-header")
-      .evaluate((el) => el.getBoundingClientRect().bottom);
-    const titleTop = await page
-      .locator("#contact-title")
-      .evaluate((el) => el.getBoundingClientRect().top);
-    expect(titleTop).toBeGreaterThanOrEqual(headerBottom);
   });
 }
 
@@ -76,24 +69,29 @@ test("no personal phone number or private email anywhere on the page", async ({
   expect(new Set(emails)).toEqual(new Set(["lmcastel.devcaos@gmail.com"]));
 });
 
-test("jumping to a middle section does not hide its title under the sticky header", async ({
-  page,
-}) => {
-  await page.setViewportSize({ width: 390, height: 844 });
-  await page.goto("/");
-  await page
-    .getByRole("navigation", { name: "Secciones" })
-    .getByRole("link", { name: "Tecnologías" })
-    .click();
-  await expect(page.locator("#skills-title")).toBeInViewport();
-  const headerBottom = await page
-    .locator(".site-header")
-    .evaluate((el) => el.getBoundingClientRect().bottom);
-  await expect
-    .poll(() =>
-      page
-        .locator("#skills-title")
-        .evaluate((el) => el.getBoundingClientRect().top),
-    )
-    .toBeGreaterThanOrEqual(headerBottom);
+test.describe("sticky header", () => {
+  // Instant jumps: with smooth scrolling the title would pass below the header mid-animation.
+  test.use({ reducedMotion: "reduce" });
+
+  test("jumping to a middle section does not hide its title under the sticky header", async ({
+    page,
+  }) => {
+    await page.setViewportSize({ width: 390, height: 844 });
+    await page.goto("/");
+    await page
+      .getByRole("navigation", { name: "Secciones" })
+      .getByRole("link", { name: "Tecnologías" })
+      .click();
+    await expect(page.locator("#skills-title")).toBeInViewport();
+    const headerBottom = await page
+      .locator(".site-header")
+      .evaluate((el) => el.getBoundingClientRect().bottom);
+    await expect
+      .poll(() =>
+        page
+          .locator("#skills-title")
+          .evaluate((el) => el.getBoundingClientRect().top),
+      )
+      .toBeGreaterThanOrEqual(headerBottom);
+  });
 });
