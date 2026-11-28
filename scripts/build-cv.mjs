@@ -12,7 +12,7 @@ const all = {
   en: { source: "cv-en.html", output: "cv-en.pdf" },
 };
 const only = process.argv[2];
-if (only !== undefined && !(only in all)) {
+if (only !== undefined && !Object.hasOwn(all, only)) {
   throw new Error(
     `Unknown language "${only}": use es or en, or no argument for both.`,
   );

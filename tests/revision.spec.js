@@ -54,6 +54,8 @@ for (const p of pages) {
     const body = await icon.body();
     expect(body.readUInt32BE(16)).toBe(180);
     expect(body.readUInt32BE(20)).toBe(180);
+    // Colour type 2 is RGB without an alpha channel: iOS needs an opaque square.
+    expect(body[25]).toBe(2);
   });
 }
 

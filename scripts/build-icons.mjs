@@ -4,19 +4,24 @@
 import { chromium } from "@playwright/test";
 import { fileURLToPath } from "node:url";
 import path from "node:path";
-import { writeFileSync } from "node:fs";
+import { readFileSync, writeFileSync } from "node:fs";
 
 const root = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const publicDir = path.join(root, "public");
 
-// The same mark as favicon.svg. iOS applies its own rounded mask, so the Apple icon is a
-// full square (no rounded corners, no transparency); the .ico keeps the rounded corners.
-const mark = (
-  rx,
-) => `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 32 32" width="100%" height="100%">
-  <rect width="32" height="32" rx="${rx}" fill="#0f6b63"/>
-  <path d="M7 8v16h7M17 24V8l4.5 9L26 8v16" fill="none" stroke="#fff" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
-</svg>`;
+// The design comes from favicon.svg, so changing it and running `npm run icons` updates
+// both files. iOS applies its own rounded mask, so the Apple icon is a full square (no
+// rounded corners, no transparency); the .ico keeps the rounded corners of the SVG.
+const svg = readFileSync(path.join(publicDir, "favicon.svg"), "utf8");
+const mark = (rx) => {
+  const drawn = svg
+    .replace(/<svg /, '<svg width="100%" height="100%" ')
+    .replace(/ rx="[^"]*"/, ` rx="${rx}"`);
+  if (!drawn.includes(`rx="${rx}"`)) {
+    throw new Error("favicon.svg needs a <rect> with an rx attribute.");
+  }
+  return drawn;
+};
 
 const render = async (browser, size, rx, transparent) => {
   const page = await browser.newPage({

@@ -63,5 +63,5 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - En curso: PR #19 (limpieza de pendientes).
 - No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini) y no afectan al producto.
 - Cambios temporales que hay que deshacer: ninguno.
-- Esperando a Luis: nada (confirmó el texto inglés de su CV el 2026-11-28). Opcional: decir en el README de Duly y de mcp-bedrock-bridge que se hicieron con agentes de IA (Low de la PR #4).
+- Esperando a Luis: nada (confirmó el texto inglés de su CV el 2026-11-28). Opcional: una frase en el README de Duly diciendo que se hizo con agentes de IA (Low de la PR #4; mcp-bedrock-bridge no hace falta).
 - Primer paso (una línea): tras fusionar la PR #19, comprobar `/apple-touch-icon.png` y `/favicon.ico` en el enlace público; el proyecto está entregado y solo queda lo de "Pendientes" si Luis quiere seguir.
