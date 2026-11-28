@@ -137,3 +137,14 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** PR #7
 - **¿Se repite?:** no
 - **Estado:** resuelto
+
+## 2026-11-28 — Cabecera móvil: tests verdes en Windows, rojos en la CI
+
+- **Tipo:** IA
+- **Qué intentaba:** cabecera de una fila en móvil (tarea 5b).
+- **Qué pasó:** el agente ajustó tamaños midiendo solo con la fuente de Windows; en la CI (Linux, DejaVu Sans, más ancha) la cabecera volvía a dos filas (69 px). Falló dos veces seguidas en la CI (390 px y luego 320 px).
+- **Coste:** 2 rondas de CI
+- **Cómo lo rodeé:** reproducir el caso peor en local con Verdana (medidas casi iguales a DejaVu), quitar el enlace del nombre en móvil y reducir la letra por debajo de 360 px; el test fuerza ahora esa fuente ancha, así que falla igual en cualquier máquina.
+- **Prueba:** PR #7, ejecuciones 46155085351 y 46155532525
+- **¿Se repite?:** no (candidata a lección: medir el diseño también con una fuente ancha)
+- **Estado:** resuelto si la CI pasa
