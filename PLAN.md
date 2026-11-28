@@ -63,5 +63,5 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - En curso: tarea 7 (web bilingüe). Luis aprobó el plan completo y cambiar el enlace del README del perfil a `/en/` cuando esté publicada (2026-11-28). El CV en inglés (tarea 8) pide otro sí.
 - No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini) y no afectan al producto.
 - Cambios temporales que hay que deshacer: ninguno.
-- Esperando a Luis: nada. Opcional: decir en el README de Duly y de mcp-bedrock-bridge que se hicieron con agentes de IA (Low de la PR #4).
+- Esperando a Luis: fijar las frases en inglés de la primera pantalla (propuesta en el plan: "Multiplatform App Development (DAM) student", "looking for an internship"). Opcional: decir en el README de Duly y de mcp-bedrock-bridge que se hicieron con agentes de IA (Low de la PR #4).
 - Primer paso (una línea): tras fusionar la PR 0, crear `feat/version-ingles`, fijar con Luis las frases en inglés de la primera pantalla y empezar la PR A.

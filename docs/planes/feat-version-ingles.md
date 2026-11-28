@@ -1,6 +1,6 @@
 # Plan: versión en inglés (tarea 7, rama `feat/version-ingles`)
 
-Estado: **borrador revisado por `critico-de-planes`, pendiente del sí de Luis.** Cambia el alcance congelado.
+Estado: **aprobado por Luis el 2026-11-28** (plan completo y cambio del enlace del perfil), tras la revisión de `critico-de-planes`. El CV en inglés (tarea 8) pide otro sí.
 
 ## Por qué
 El perfil de GitHub está en inglés y busca "internships and junior opportunities, remote included". La web está solo en español. Luis quiere llegar a empresas de España y remotas (2026-11-28).
@@ -29,8 +29,8 @@ Propuesta: "Multiplatform App Development (DAM) student", "looking for an intern
 4. El enlace de idioma está en la primera pantalla a 390x844. Plan B si a 320 px la cabecera no cabe en una fila: mover el enlace al bloque de inicio por debajo de 40rem. Sin scroll horizontal a 320, 390, 1366 y 1920 px. Prueba con fuente ancha desde el primer commit.
 5. `hreflang` (es, en, x-default) y `canonical` propio en cada página; `sitemap.xml` lista `/` y `/en/` (el test de `revision.spec.js` se amplía).
 6. Lighthouse móvil, mediana de 3, en `/` y en `/en/`: Rendimiento ≥ 90, Accesibilidad ≥ 95, Buenas prácticas ≥ 95, SEO ≥ 95, LCP ≤ 2,5 s, CLS ≤ 0,1 (umbrales de E5; se apuntan las cifras reales).
-7. Sin palabras españolas en `/en/`: test con lista corta y límites de palabra ("prácticas", "Estudiante", "Proyectos", "Reto técnico", "Descargar"). Nada de regex de tildes: "Río", "Córdoba", "Jaén" son legítimos.
-8. Metadatos al compartir en `/en/`: `og:locale=en`, `og:locale:alternate=es` (y al revés), título, descripción y `og:image:alt` en inglés. La imagen sigue con texto español hasta la tarea 8.
+7. Sin palabras españolas en `/en/`: test con lista corta y límites de palabra ("prácticas", "Estudiante", "Proyectos", "Reto técnico", "Descargar"). El test mira solo el texto visible (`innerText`), distinguiendo mayúsculas (así no falla con `#proyectos` en los `href`). Nada de regex de tildes: "Río", "Córdoba", "Jaén" son legítimos.
+8. Metadatos al compartir en `/en/`: `og:locale=en_US`, `og:locale:alternate=es_ES` (y al revés, como en `index.html`), título, descripción y `og:image:alt` en inglés. La imagen sigue con texto español hasta la tarea 8.
 9. `npm run check` y `npm run links` pasan, y `lint` y `check-links` incluyen `en/index.html`. `/en/` responde 200 en el enlace público tras el despliegue.
 
 ## Texto de E8 (para `docs/idea.md`)
@@ -50,7 +50,7 @@ Redirección automática por idioma, librería de traducción, más idiomas, tra
 - **Tarea 8, CV en inglés (~250 líneas), con su propio sí:** `cv/cv-en.html`, `build-cv.mjs` por idioma, `public/cv-en.pdf`, `build-og.mjs` en inglés, tests (sin teléfono, solo el email de la web, PDF al día por idioma). Duplica el mantenimiento del CV; por eso se decide aparte.
 
 ## Docs que cambian
-`idea.md` (frase, "Escenarios (8)", "Piezas" con `en/index.html`, E8, checklist de terminado), `decisiones.md` (decisión nueva; actualizar la fila del 2026-11-28 sobre el enlace del perfil si cambia), `PLAN.md` ("Para retomar" y tareas), `CLAUDE.md`, `README.md` si menciona el idioma, `docs/frictions.md` si hay fricciones.
+`idea.md` (frase, "Escenarios (8)", "Piezas" con `en/index.html`, E8, checklist de terminado), `decisiones.md` (decisión nueva; actualizar la fila del 2026-11-28 sobre el enlace del perfil si cambia), `PLAN.md` ("Para retomar" y tareas), `CLAUDE.md`, `README.md` (hoy dice "The site is in Spanish."; entra siempre en la PR A), `docs/frictions.md` si hay fricciones.
 
-## Fuera del repo (sí aparte)
+## Fuera del repo (aprobado; se hace cuando `/en/` esté publicada)
 Cambiar el enlace del README del perfil (`devcaos/devcaos`) a `https://devcaos.github.io/en/`, porque ese perfil está en inglés.

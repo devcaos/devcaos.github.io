@@ -20,7 +20,9 @@ Frases que diría un reclutador real. Aprobadas por Luis el 2026-11-28.
 | E5 | "¿Puedo verlo en el móvil?" | Diseño adaptable, rápido y accesible | Sin scroll horizontal a 390, 1366 y 1920 px; Lighthouse móvil (mediana de 3): Rendimiento ≥ 90, Accesibilidad ≥ 95, Buenas prácticas ≥ 95, SEO ≥ 95; LCP ≤ 2,5 s, CLS ≤ 0,1 |
 | E6 | "¿Tiene un CV que pueda descargar?" | Botón que descarga el CV en PDF | El enlace responde 200 con `application/pdf`; el texto del PDF no tiene ningún número de teléfono (expresión regular `(\+34)?\s?[6-9](\s?\d){8}`, sin escribir el número real en el repo) y su único email es el de la web |
 | E7 | "¿Dónde está su código?" | Enlace a GitHub visible desde la primera pantalla | Con 390x844 el enlace a `github.com/devcaos` está en la primera pantalla sin scroll |
-| E8 | "Prefiero leerlo en inglés (o en español)" | Misma web en `/en/`; enlace de cambio de idioma en las dos páginas | `/en/` responde 200 con `lang="en"`; la primera pantalla a 390x844 y 1366x768 tiene el nombre, "DAM" e "internship"; mismos `href` de E4; el enlace de idioma está en la primera pantalla; sin palabras españolas de la lista del plan; `hreflang` y `canonical` correctos |
+| E8 | "Prefiero leerlo en inglés (o en español)" | Misma web en `/en/`; enlace de cambio de idioma en las dos páginas | `/en/` responde 200 con `lang="en"`; la primera pantalla a 390x844 y 1366x768 tiene el nombre, "DAM" e "internship"; mismos `href` de E4; en `/` y en `/en/` el enlace de idioma está en la primera pantalla a 390x844; el texto visible de `/en/` no contiene "prácticas", "Estudiante", "Proyectos", "Reto técnico" ni "Descargar" (distingue mayúsculas); `hreflang` es→`/`, en→`/en/`, x-default→`/` y `canonical` de cada página apuntando a sí misma |
+
+E2-E7 se cumplen en `/` y en `/en/` (E1 en `/`; su equivalente en inglés es E8).
 
 E1 es el núcleo: la primera tarea de `PLAN.md` es que funcione en el enlace público.
 
@@ -42,7 +44,7 @@ La demo pública es el producto: https://devcaos.github.io es el portfolio enter
 - Ilustraciones, imágenes generadas y foto (decisión del 2026-11-28).
 
 ## Checklist de terminado (del proyecto)
-- [x] Todos los escenarios pasan en el enlace público. (Lighthouse 99/100/100/100 en el enlace público; E1-E7 en `npm run check`; enlaces: `npm run links`, 0 rotos. 2026-11-28)
+- [x] E1-E7 pasan en el enlace público. (Lighthouse 99/100/100/100 en el enlace público; E1-E7 en `npm run check`; enlaces: `npm run links`, 0 rotos. 2026-11-28)
 - [x] `npm run check` pasa en `main` y en CI. (51 tests; CI en verde en `main`, 2026-11-28)
 - [x] La web declara que se construyó con ayuda de IA.
 - [x] Cada afirmación sobre un proyecto está contrastada con su repo. (tarea 6, PR #9)
