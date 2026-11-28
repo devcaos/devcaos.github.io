@@ -51,10 +51,11 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - [x] Tarea 6, textos finales y declaración de uso de IA en la web — PR #9
 - [x] Perfil de GitHub: campo web, descripción y topics del repo, enlace en el README del perfil (`devcaos/devcaos`, PR #1)
 - [x] Revisión final y cierre del desarrollo — PR #11
+- [x] Decisión del enlace al perfil de GitHub apuntada en `docs/decisiones.md` — PR #12
 
 ## Para retomar
 - Fecha y hora: sáb 28 nov 2026 (desarrollo terminado)
-- `main` = merge de la PR #11 (su padre es `15e402f`, merge de la PR #10). Las seis tareas están hechas. Sin otras PR abiertas.
+- `main` = merge de la PR #12 (su padre es `aabace9`, merge de la PR #11). Las seis tareas están hechas. Sin otras PR abiertas.
 - Última verificación (revisión final): `npm run check` local con 51 tests en verde; CI de `main` en verde; https://devcaos.github.io responde 200 y `/cv.pdf` 200 `application/pdf`. `npm run links`: 11 enlaces, 0 rotos (LinkedIn solo se lista). Lighthouse del cierre de la tarea 6: 99/100/100/100, LCP 1078 ms, CLS 0.
 - En curso: nada.
 - No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini) y no afectan al producto.
