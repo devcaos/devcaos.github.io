@@ -3,12 +3,12 @@
 Una página. Es lo que se congela: cambiar un escenario o el mecanismo central es una decisión con fecha en `docs/decisiones.md` y el "sí" de Luis, no un ajuste. Modelo: el `SPEC.md` de Duly, cuyos escenarios no cambiaron en todo el proyecto.
 
 ## En una frase
-Portfolio personal estático, en español, de Luis Miguel Castel Osuna (1.º de DAM), para que reclutadores y empresas vean en pocos segundos quién es, qué ha construido y cómo contactarle para prácticas y FCT.
+Portfolio personal estático, en español e inglés, de Luis Miguel Castel Osuna (1.º de DAM), para que reclutadores y empresas vean en pocos segundos quién es, qué ha construido y cómo contactarle para prácticas y FCT.
 
 ## Problema
 Un reclutador dedica poco tiempo a cada candidato (las guías hablan de unos 30 segundos; cifra orientativa, sin estudio detrás) y suele mirar antes GitHub, LinkedIn y el CV que una web. La web tiene que ser un punto de entrada rápido a esas tres cosas y a los proyectos, no un fin en sí misma. Fuentes: `docs/decisiones.md`, bajo la tabla.
 
-## Escenarios (7)
+## Escenarios (8)
 Frases que diría un reclutador real. Aprobadas por Luis el 2026-11-28.
 
 | # | El usuario dice o hace | El producto hace | Terminado cuando (medible) |
@@ -20,11 +20,12 @@ Frases que diría un reclutador real. Aprobadas por Luis el 2026-11-28.
 | E5 | "¿Puedo verlo en el móvil?" | Diseño adaptable, rápido y accesible | Sin scroll horizontal a 390, 1366 y 1920 px; Lighthouse móvil (mediana de 3): Rendimiento ≥ 90, Accesibilidad ≥ 95, Buenas prácticas ≥ 95, SEO ≥ 95; LCP ≤ 2,5 s, CLS ≤ 0,1 |
 | E6 | "¿Tiene un CV que pueda descargar?" | Botón que descarga el CV en PDF | El enlace responde 200 con `application/pdf`; el texto del PDF no tiene ningún número de teléfono (expresión regular `(\+34)?\s?[6-9](\s?\d){8}`, sin escribir el número real en el repo) y su único email es el de la web |
 | E7 | "¿Dónde está su código?" | Enlace a GitHub visible desde la primera pantalla | Con 390x844 el enlace a `github.com/devcaos` está en la primera pantalla sin scroll |
+| E8 | "Prefiero leerlo en inglés (o en español)" | Misma web en `/en/`; enlace de cambio de idioma en las dos páginas | `/en/` responde 200 con `lang="en"`; la primera pantalla a 390x844 y 1366x768 tiene el nombre, "DAM" e "internship"; mismos `href` de E4; el enlace de idioma está en la primera pantalla; sin palabras españolas de la lista del plan; `hreflang` y `canonical` correctos |
 
 E1 es el núcleo: la primera tarea de `PLAN.md` es que funcione en el enlace público.
 
 ## Piezas
-- `index.html`: una sola página con secciones Inicio, Proyectos, Tecnologías y Contacto. Entrada: nada. Salida: HTML estático.
+- `index.html` (español) y `en/index.html` (inglés): una sola página cada una, con secciones Inicio, Proyectos, Tecnologías y Contacto. Entrada: nada. Salida: HTML estático.
 - `src/styles.css`: estilo tipográfico limpio, objetivo Baseline Widely available.
 - `public/cv.pdf`: CV descargable (opción A de Luis, sin teléfono, email de la web).
 - Tests (Playwright): comprueban los escenarios en el navegador sobre la versión construida.
@@ -37,7 +38,6 @@ La demo pública es el producto: https://devcaos.github.io es el portfolio enter
 - Blog.
 - Backend o base de datos (GitHub Pages solo sirve archivos estáticos).
 - Formulario de contacto propio (contacto por enlaces).
-- Versión en inglés.
 - Panel de edición o CMS.
 - Ilustraciones, imágenes generadas y foto (decisión del 2026-11-28).
 
@@ -46,6 +46,7 @@ La demo pública es el producto: https://devcaos.github.io es el portfolio enter
 - [x] `npm run check` pasa en `main` y en CI. (51 tests; CI en verde en `main`, 2026-11-28)
 - [x] La web declara que se construyó con ayuda de IA.
 - [x] Cada afirmación sobre un proyecto está contrastada con su repo. (tarea 6, PR #9)
+- [ ] E8 pasa en el enlace público (`/en/`), añadido el 2026-11-28.
 
 ## Requisitos (concurso o enunciado)
 No aplica: proyecto personal, sin bases ni enunciado. No hay herramienta obligatoria.

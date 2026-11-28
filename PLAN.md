@@ -16,7 +16,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - Plan del agente: Claude (suscripción de Luis), sin fecha de fin conocida (supuesto). Uso semanal: sin medir (página Usage de T3 Code). Cada subagente gasta aparte.
 
 ## En curso
-- Nada. Desarrollo terminado el 2026-11-28.
+- Tarea 7, página en inglés. PR 0 (docs) en curso; después PR A. Plan: `docs/planes/feat-version-ingles.md`.
 
 ## Siguientes (en orden)
 1. [x] Núcleo (E1, E7): `npm run check`, CI, despliegue en GitHub Pages y primera pantalla con nombre, estudios y enlace a GitHub en https://devcaos.github.io — terminado: el enlace público responde 200; tests de E1 y E7 pasan a 390x844 y 1366x768; sin scroll horizontal a 390 px — tamaño estimado con tests: ~250 líneas
@@ -27,9 +27,12 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 
 5b. [x] Mejoras de la revisión de diseño (crítico Gemini, aprobado por Luis el 2026-11-28) — terminado: criterios de `docs/planes/feat-mejoras-critica.md` cumplidos; despliegue en verde y Lighthouse en el enlace público 99/100/100/100 — tamaño estimado con tests: ~200 líneas
 
-— Congelado: a partir de aquí, solo textos —
-
 6. [x] Textos finales: cada afirmación contrastada con su repo y declaración de uso de IA en la web — terminado: criterios de `docs/planes/feat-textos-finales.md` — ~40 líneas con tests
+
+— Descongelado el 2026-11-28 por decisión de Luis (web bilingüe, ver `docs/decisiones.md`) —
+
+7. [ ] Página en inglés `/en/` (E8): criterios en `docs/planes/feat-version-ingles.md`; PR 0 de docs, luego PR A (~550-650 líneas con tests; partir en A1 y A2 si pasa de 700)
+8. [ ] CV en inglés: `cv-en.pdf`, imagen `og` en inglés — requiere su propio sí de Luis
 
 ## Pendientes (Low, ideas, después de entregar)
 - Low (revisor PR #1): `docs/como-trabajamos.md` cita rutas de la plantilla (`3-repo/`, `6-opcional/`, `CHANGELOG.md`) que no existen en este repo.
@@ -54,11 +57,11 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - [x] Decisión del enlace al perfil de GitHub apuntada en `docs/decisiones.md` — PR #12
 
 ## Para retomar
-- Fecha y hora: sáb 28 nov 2026 (desarrollo terminado)
-- `main` = merge de la PR #12 (su padre es `aabace9`, merge de la PR #11). Las seis tareas están hechas. Sin otras PR abiertas.
+- Fecha y hora: sáb 28 nov 2026 (web en español terminada; empieza la versión en inglés)
+- `main` = merge de la PR #12 (hash `1e5472a`). Las tareas 1-6 están hechas. Abierta: la PR 0 de esta rama (`docs/version-ingles`).
 - Última verificación (revisión final): `npm run check` local con 51 tests en verde; CI de `main` en verde; https://devcaos.github.io responde 200 y `/cv.pdf` 200 `application/pdf`. `npm run links`: 11 enlaces, 0 rotos (LinkedIn solo se lista). Lighthouse del cierre de la tarea 6: 99/100/100/100, LCP 1078 ms, CLS 0.
-- En curso: nada.
+- En curso: tarea 7 (web bilingüe). Luis aprobó el plan completo y cambiar el enlace del README del perfil a `/en/` cuando esté publicada (2026-11-28). El CV en inglés (tarea 8) pide otro sí.
 - No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini) y no afectan al producto.
 - Cambios temporales que hay que deshacer: ninguno.
 - Esperando a Luis: nada. Opcional: decir en el README de Duly y de mcp-bedrock-bridge que se hicieron con agentes de IA (Low de la PR #4).
-- Primer paso (una línea): proyecto entregado; solo queda lo de "Pendientes" si Luis quiere seguir.
+- Primer paso (una línea): tras fusionar la PR 0, crear `feat/version-ingles`, fijar con Luis las frases en inglés de la primera pantalla y empezar la PR A.
