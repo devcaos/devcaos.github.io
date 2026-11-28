@@ -93,3 +93,14 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** PR de la tarea 2
 - **¿Se repite?:** no
 - **Estado:** resuelto
+
+## 2026-11-28 — Afirmación no respaldada en la web ("reviso cada cambio")
+
+- **Tipo:** IA
+- **Qué intentaba:** escribir la introducción de la sección Proyectos.
+- **Qué pasó:** el agente escribió que Luis revisa cada cambio y que Duly detecta "cobros de más"; el README de haunted-repo dice que Luis aún no puede revisar TypeScript y el de duly solo habla de facturas más altas de lo habitual. Lo encontró el `revisor` (1 High, 1 Medium).
+- **Coste:** 1 ronda de revisión
+- **Cómo lo rodeé:** reescribir las frases con lo que dicen los README; no afirmar cómo se hizo mcp-bedrock-bridge porque su README no lo dice.
+- **Prueba:** PR #3
+- **¿Se repite?:** no
+- **Estado:** resuelto
