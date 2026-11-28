@@ -50,10 +50,10 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 
 ## Para retomar
 - Fecha y hora: sáb 28 nov 2026 (día 0, tarea 6)
-- `main` en `8954a13` (merge de la PR #7, tarea 5b). PR abiertas: ninguna.
+- `main` en `8954a13` (merge de la PR #7, tarea 5b). PR abiertas: la #8 (cierre de 5b y frases del CV), que se fusiona con esta misma rama.
 - Última verificación: CI de `main` en verde y https://devcaos.github.io responde 200 (comprobado por Luis). `npm run lighthouse -- https://devcaos.github.io/`: Rendimiento 99, Accesibilidad 100, Buenas prácticas 100, SEO 100; LCP 1072 ms, CLS 0.
-- En curso: tarea 6 sin empezar; PR de cierre de 5b y frases del CV abierta.
+- En curso: tarea 6 sin empezar.
 - No hecho o roto: nada. El despliegue fallido de la PR #6 quedó resuelto con el de la PR #7.
 - Cambios temporales que hay que deshacer: ninguno.
 - Esperando a Luis: nada. Las dos frases del CV se corrigieron (Duly: "avisa cuando una factura sale más alta de lo habitual"; flujo de trabajo: "comprobar el resultado con tests y revisiones de otros agentes") y `public/cv.pdf` se regeneró. Recomendado además: abrir `C:\proyectos\devcaos.github.io` como proyecto en T3 Code.
-- Primer paso (una línea): fusionar la PR de cierre de 5b y del CV (lo hace el hilo principal de Claude Code) y seguir con la tarea 6.
+- Primer paso (una línea): empezar la tarea 6 (textos finales); la PR #8 (cierre de 5b y frases del CV) ya está fusionada.
