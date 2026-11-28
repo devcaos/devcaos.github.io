@@ -16,7 +16,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - Plan del agente: Claude (suscripción de Luis), sin fecha de fin conocida (supuesto). Uso semanal: sin medir (página Usage de T3 Code). Cada subagente gasta aparte.
 
 ## En curso
-- Tarea 8, CV en inglés (rama `feat/cv-ingles`, PR #17).
+- Nada. Tareas 1-8 hechas.
 
 ## Siguientes (en orden)
 1. [x] Núcleo (E1, E7): `npm run check`, CI, despliegue en GitHub Pages y primera pantalla con nombre, estudios y enlace a GitHub en https://devcaos.github.io — terminado: el enlace público responde 200; tests de E1 y E7 pasan a 390x844 y 1366x768; sin scroll horizontal a 390 px — tamaño estimado con tests: ~250 líneas
@@ -32,10 +32,11 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 — Descongelado el 2026-11-28 por decisión de Luis (web bilingüe, ver `docs/decisiones.md`) —
 
 7. [x] Página en inglés `/en/` (E8): criterios en `docs/planes/feat-version-ingles.md`; PR 0 de docs (#13), luego PR A partida en A1 (tests por idioma, #14) y A2 (página `/en/`) porque salió de ~950 líneas con tests
-8. [ ] CV en inglés: `cv-en.pdf`, imagen `og` en inglés — sí de Luis el 2026-11-28; plan en `docs/planes/feat-cv-ingles.md`; PR #17; Luis confirmó el texto inglés del CV
+8. [x] CV en inglés: `cv-en.pdf`, imagen `og` en inglés — sí de Luis el 2026-11-28; plan en `docs/planes/feat-cv-ingles.md`; PR #17; Luis confirmó el texto inglés del CV
 
 ## Pendientes (Low, ideas, después de entregar)
 - Revisor PR #15: sin Low abiertos (los 6 se corrigieron en `d5077ad`); su informe está como comentario en la PR.
+- Low (revisor PR #17): `npm run cv` regenera siempre los dos PDF y git ve cambiado el que no se tocó (se descarta con `git checkout public/<pdf>`); aceptar un argumento `es`/`en` si molesta.
 - Low (revisor PR #1): `docs/como-trabajamos.md` cita rutas de la plantilla (`3-repo/`, `6-opcional/`, `CHANGELOG.md`) que no existen en este repo.
 - Low (revisor PR #2): `deploy` vuelve a construir en vez de reutilizar el `dist/` de `check` (mismo commit y lockfile; opcional).
 - Low (revisor PR #4): los README de duly y mcp-bedrock-bridge no dicen que se hicieran con agentes de IA; añadirlo o tenerlo en cuenta en la tarea 6.
@@ -58,13 +59,15 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - [x] Decisión del enlace al perfil de GitHub apuntada en `docs/decisiones.md` — PR #12
 - [x] Tarea 7, web bilingüe: decisión y plan (PR #13), tests por idioma (PR #14), página `/en/` (PR #15) y enlace del perfil a `/en/` (`devcaos/devcaos` PR #2)
 - [x] Cierre de la tarea 7 — PR #16
+- [x] Tarea 8, CV en inglés (`/cv-en.pdf`) e imagen al compartir en inglés (`/og-en.png`) — PR #17
+- [x] Cierre de la tarea 8 — PR #18
 
 ## Para retomar
-- Fecha y hora: sáb 28 nov 2026 (web bilingüe publicada; CV en inglés en revisión)
-- `main` = `a98d99a` (merge de la PR #16). Hechas las tareas 1-7. Abierta: la PR #17 (tarea 8, rama `feat/cv-ingles`).
-- Última verificación: rama de la tarea 8 con 123 tests en verde en local. Antes (2026-11-28, tras el despliegue de la PR #15): CI y despliegue en verde; `/en/` 200 con `lang="en"`; sitemap con 2 URL; `npm run links`: 12 enlaces, 0 rotos; 115 tests en verde; Lighthouse (mediana de 3) en el enlace público, `/` y `/en/`: 100/100/100/100, LCP 811 y 808 ms, CLS 0.
-- En curso: tarea 8 (CV en inglés: `cv/cv-en.html`, `public/cv-en.pdf`, `og-en.png`, tests). Hasta que se fusione, `/en/` enlaza el CV en español y lo dice.
+- Fecha y hora: sáb 28 nov 2026 (web bilingüe con CV en inglés publicada)
+- `main` = merge de la PR #18 (su padre es `6f4f6e8`, merge de la PR #17). Hechas las tareas 1-8. Sin otras PR abiertas.
+- Última verificación (2026-11-28, tras el despliegue de la PR #17): CI y despliegue en verde; 123 tests; en el enlace público `/en/`, `/cv-en.pdf` (`application/pdf`), `/cv.pdf`, `/og-en.png` y `/og.png` responden 200; `/en/` enlaza `/cv-en.pdf` y `og-en.png`; `npm run links`: 12 enlaces, 0 rotos; Lighthouse (mediana de 3) en `/en/`: 100/100/100/100, LCP 905 ms, CLS 0.
+- En curso: nada.
 - No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini) y no afectan al producto.
 - Cambios temporales que hay que deshacer: ninguno.
 - Esperando a Luis: nada (confirmó el texto inglés de su CV el 2026-11-28). Opcional: decir en el README de Duly y de mcp-bedrock-bridge que se hicieron con agentes de IA (Low de la PR #4).
-- Primer paso (una línea): fusionar la PR #17, comprobar `/cv-en.pdf` y `/og-en.png` en el enlace público y cerrar la tarea 8.
+- Primer paso (una línea): proyecto bilingüe entregado; solo queda lo de "Pendientes" si Luis quiere seguir.
