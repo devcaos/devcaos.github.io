@@ -10,7 +10,15 @@ export default defineConfig({
   use: {
     baseURL: "http://localhost:4173",
   },
-  projects: [{ name: "chromium", use: { ...devices["Desktop Chrome"] } }],
+  projects: [
+    { name: "chromium", use: { ...devices["Desktop Chrome"] } },
+    // Layout tests again on an emulated phone (touch, device pixel ratio, mobile viewport rules).
+    {
+      name: "mobile",
+      use: { ...devices["Pixel 7"] },
+      testMatch: /(nucleo|contacto)\.spec\.js/,
+    },
+  ],
   webServer: {
     command: "npm run preview",
     url: "http://localhost:4173",
