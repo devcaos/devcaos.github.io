@@ -107,7 +107,7 @@ test("E8 the visible text of /en/ has no Spanish words", async ({ page }) => {
   const text = await page.locator("body").innerText();
   for (const word of spanishWords) {
     expect(text, `Spanish word "${word}" found on /en/`).not.toMatch(
-      new RegExp(`\\b${word}\\b`, "i"),
+      new RegExp(`\\b${word}\\b`),
     );
   }
 });

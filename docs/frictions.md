@@ -192,3 +192,14 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** PR #17
 - **¿Se repite?:** sí (2 veces; norma práctica: scripts largos a un archivo, nunca dentro de un heredoc del shell)
 - **Estado:** resuelto
+
+## 2026-11-28 - Dos tests nuevos que no podían fallar
+
+- **Tipo:** IA
+- **Qué intentaba:** tests de la tarea 8: "el CV inglés no tiene palabras españolas" y "el CV cabe en una página A4".
+- **Qué pasó:** el primero usaba `\b` dentro de un template literal (se convierte en un carácter de retroceso, no en un límite de palabra) y no tenía en cuenta que los títulos salen en mayúsculas; el segundo medía `.main` en vez de `.page`, que es la caja que recorta. Los dos pasaban siempre. Los encontró el `revisor` (2 High); yo no los había probado con un defecto a propósito.
+- **Coste:** 1 ronda de revisión
+- **Cómo lo rodeé:** arreglar los dos y comprobarlos metiendo a propósito una palabra española y mucho texto en el CV inglés (fallan) y quitándolos (pasan).
+- **Prueba:** PR #17, commits `cb74190` y `ff477c2`
+- **¿Se repite?:** no (lección: probar cada test nuevo contra un defecto inyectado antes de darlo por bueno)
+- **Estado:** resuelto

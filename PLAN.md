@@ -32,7 +32,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 — Descongelado el 2026-11-28 por decisión de Luis (web bilingüe, ver `docs/decisiones.md`) —
 
 7. [x] Página en inglés `/en/` (E8): criterios en `docs/planes/feat-version-ingles.md`; PR 0 de docs (#13), luego PR A partida en A1 (tests por idioma, #14) y A2 (página `/en/`) porque salió de ~950 líneas con tests
-8. [ ] CV en inglés: `cv-en.pdf`, imagen `og` en inglés — sí de Luis el 2026-11-28; plan en `docs/planes/feat-cv-ingles.md`; PR #17, falta que Luis confirme el texto inglés del CV antes del merge
+8. [ ] CV en inglés: `cv-en.pdf`, imagen `og` en inglés — sí de Luis el 2026-11-28; plan en `docs/planes/feat-cv-ingles.md`; PR #17; Luis confirmó el texto inglés del CV
 
 ## Pendientes (Low, ideas, después de entregar)
 - Revisor PR #15: sin Low abiertos (los 6 se corrigieron en `d5077ad`); su informe está como comentario en la PR.
@@ -66,5 +66,5 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - En curso: tarea 8 (CV en inglés: `cv/cv-en.html`, `public/cv-en.pdf`, `og-en.png`, tests). Hasta que se fusione, `/en/` enlaza el CV en español y lo dice.
 - No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini) y no afectan al producto.
 - Cambios temporales que hay que deshacer: ninguno.
-- Esperando a Luis: confirmar el texto inglés de su CV (`cv/cv-en.html`) antes del merge de la PR #17. Opcional: decir en el README de Duly y de mcp-bedrock-bridge que se hicieron con agentes de IA (Low de la PR #4).
-- Primer paso (una línea): con el visto bueno de Luis al texto, fusionar la PR #17, comprobar `/cv-en.pdf` y `/og-en.png` en el enlace público y cerrar la tarea 8.
+- Esperando a Luis: nada (confirmó el texto inglés de su CV el 2026-11-28). Opcional: decir en el README de Duly y de mcp-bedrock-bridge que se hicieron con agentes de IA (Low de la PR #4).
+- Primer paso (una línea): fusionar la PR #17, comprobar `/cv-en.pdf` y `/og-en.png` en el enlace público y cerrar la tarea 8.
