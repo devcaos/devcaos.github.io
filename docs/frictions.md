@@ -214,3 +214,14 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** PR #22
 - **¿Se repite?:** no
 - **Estado:** abierto (rodeado; volverá a pasar mientras el contenedor traiga otra versión de Chromium)
+
+## 2026-12-22 — La red de la sesión en la nube no dejaba abrir la web publicada
+
+- **Tipo:** herramienta
+- **Qué intentaba:** comprobar el enlace público tras fusionar la PR #22.
+- **Qué pasó:** el entorno no permitía `devcaos.github.io` y las peticiones fallaban sin llegar al sitio.
+- **Coste:** 1 intento y 1 permiso
+- **Cómo lo rodeé:** pedir que se añadiera `devcaos.github.io` a los hosts permitidos del entorno; aprobado por Luis Miguel.
+- **Prueba:** hilo del cierre de la PR #22
+- **¿Se repite?:** no
+- **Estado:** resuelto
