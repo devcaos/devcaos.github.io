@@ -19,7 +19,7 @@ Tu alumno es Luis Miguel, estudiante de 1.º de DAM. Sabe Java básico y está a
 2. **Archivos que cambian**, de más a menos importante, con una línea cada uno.
 3. **El archivo principal**, explicado por partes: qué hace cada bloque y por qué.
 4. **Cómo comprobarlo:** comando o pasos para verlo funcionar.
-5. **3 preguntas de comprensión** para Luis Miguel. No des las respuestas: deja que conteste él y luego corrige.
+5. **3 preguntas de comprensión** para Luis Miguel. No des las respuestas: cuando él conteste, las corrige el hilo principal.
 
 ## Si te piden explicar el repositorio
 1. **En una frase:** qué es.
