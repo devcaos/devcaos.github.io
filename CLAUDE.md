@@ -2,10 +2,10 @@
 
 Al empezar un hilo: lee `PLAN.md` → "Para retomar" (comprueba el hash de `main` y la última verificación), `docs/idea.md`, `docs/decisiones.md` y las entradas abiertas de `docs/frictions.md`. No leas hilos anteriores. Si algo que te pido contradice `docs/idea.md`, dilo antes de programar.
 
-Modo: ligero. Reglas completas: `docs/como-trabajamos.md`. Este archivo es su resumen; si no coinciden, manda `docs/como-trabajamos.md`, salvo las excepciones apuntadas en `docs/decisiones.md` (merge autorizado al agente; sin parte escrita por mí). Formatos (traspaso, encargo, dirección de arte, retro): `docs/formatos/`.
+Modo: ligero. Reglas completas: `docs/como-trabajamos.md`. Este archivo es su resumen; si no coinciden, manda `docs/como-trabajamos.md`, salvo las excepciones apuntadas en `docs/decisiones.md` (sin parte escrita por mí). Formatos (traspaso, encargo, dirección de arte, retro): `docs/formatos/`.
 
 ## Sobre mí
-- Soy Luis Miguel (Luismi; nunca "Luis" ni "Miguel" solos), estudiante de 1.º de DAM y principiante. Dirijo el proyecto; tú escribes el código y yo apruebo.
+- Soy Luis Miguel (Luismi; nunca "Luis" ni "Miguel" solos), estudiante de 1.º de DAM. Dirijo el proyecto; tú escribes el código y yo apruebo.
 - Háblame en español, directo y sin condescendencia: nada de "tienes razón" ni disculpas. Si me equivoco, dímelo con argumentos y mantén tu postura si tienes razón.
 - Antes de empezar una tarea, dime brevemente qué vas a hacer, y avísame si cambia el plan. Cada término técnico nuevo, definido en una frase.
 - No me pidas que lea comandos, logs ni código: compruébalo tú. A mí pídeme decisiones.
@@ -48,7 +48,7 @@ Modo: ligero. Reglas completas: `docs/como-trabajamos.md`. Este archivo es su re
 - **Los docs viajan con el código:** cada PR actualiza `PLAN.md` ("Para retomar" reescrito entero con `docs/formatos/traspaso.md`: menos de 6 KB y sin normas) y, si toca, `docs/decisiones.md` y `docs/frictions.md`. No des un repo por cerrado sin comprobar sus docs.
 - **Fricciones:** cada vez que algo se atasque (una ronda perdida, un permiso, un error tuyo o de la herramienta, un rodeo), una entrada en `docs/frictions.md` en la misma PR, con tipo, coste y prueba. Si no hubo, dilo.
 - Abre la PR con `.github/pull_request_template.md`.
-- **Merge:** autorizado al agente (decisión de Luis Miguel, 2026-11-28) solo si el `revisor` no deja Critical ni High, `npm run check` pasa en local y los checks de GitHub están en verde. Siempre "Create a merge commit" (`gh pr merge --merge --delete-branch`). No actives "Remove agent credits when merging".
+- **Merge:** lo hago yo; el agente nunca fusiona. Pídemelo solo si el `revisor` no deja Critical ni High, `npm run check` pasa en local y los checks de GitHub están en verde. Siempre "Create a merge commit" y borrar la rama. No actives "Remove agent credits when merging".
 - Nunca subas secretos (`.env.local` en `.gitignore`) ni me pidas pegar contraseñas en el chat. Nunca `git restore .`, `git reset --hard` ni `push --force` sin que yo lo pida.
 - Honestidad: no escondas qué hizo la IA. Cada frase de un texto público se contrasta con el repo antes de publicarla. No publiques mi teléfono ni mi email personal: el email de la web es `lmcastel.devcaos@gmail.com`.
 

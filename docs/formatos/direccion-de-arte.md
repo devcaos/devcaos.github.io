@@ -17,7 +17,7 @@ Solo si la categoría o el cliente la exige. Activa el modo completo (`docs/como
    - Claude: código, CSS, SVG geométrico, vectorizar dibujos ajenos. No genera imágenes realistas; flojo en figuras con carácter.
    - ChatGPT: dibuja piezas sueltas sobre fondo plano (magenta) para recortar y calcar.
    - Gemini: imágenes realistas, pero no mantiene la coherencia entre imágenes (misma casa por fuera y por dentro); solo opina de estética al final.
-   - Riesgo de cada estilo para un principiante con las tareas que quedan hasta la fecha oficial.
+   - Riesgo de cada estilo con las tareas que quedan hasta la fecha oficial.
 3. **Prueba corta:** una sola pantalla, en la página real, máximo 2 rondas.
 4. **Criterio de "sigue o se abandona"**, escrito y aprobado antes de la prueba. Ejemplo: "el menú se ve como parte de la imagen, nota de Luis 8/10 o más, a la primera o a la segunda".
 5. **Contador de rondas visible:** "ronda 1 de 3". A la 3.ª sin avance, Claude para y propone volver a la opción por defecto o el siguiente estilo de la lista.
