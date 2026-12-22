@@ -16,7 +16,7 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - Plan del agente: Claude (suscripción de Luis), sin fecha de fin conocida (supuesto). Uso semanal: sin medir (página Usage de T3 Code). Cada subagente gasta aparte.
 
 ## En curso
-- PR #22 (instrucciones de agentes y docs, sin cambios en la web): pendiente de que la fusione Luis Miguel. Tareas 1-8 hechas.
+- Nada. Tareas 1-8 hechas.
 
 ## Siguientes (en orden)
 1. [x] Núcleo (E1, E7): `npm run check`, CI, despliegue en GitHub Pages y primera pantalla con nombre, estudios y enlace a GitHub en https://devcaos.github.io — terminado: el enlace público responde 200; tests de E1 y E7 pasan a 390x844 y 1366x768; sin scroll horizontal a 390 px — tamaño estimado con tests: ~250 líneas
@@ -58,13 +58,14 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 - [x] Pendientes: nota en `como-trabajamos.md`, test del PDF en los dos sentidos, `npm run cv -- es|en` y `apple-touch-icon` + `favicon.ico` — PR #19
 - [x] Cierre de la limpieza de pendientes — PR #20
 - [x] Descartada la frase en el README de Duly — PR #21
+- [x] Instrucciones de agentes: no se programa sin el sí de Luis Miguel, el agente no fusiona y fuera notas personales — PR #22
 
 ## Para retomar
-- Fecha: mar 22 dic 2026 (instrucciones de agentes actualizadas, PR #22).
-- `main` en `efa6e9b` (merge de la PR #21) mientras la PR #22 siga abierta. PR abiertas: #22, rama `docs/aprobacion-de-planes`.
-- Última verificación (2026-12-22, PR #22): check de GitHub en verde; en la sesión en la nube, formato, lint y build pasan y 126 tests pasan con el Chromium del contenedor (ver `docs/frictions.md`). El enlace público no se ha vuelto a comprobar: la última comprobación es del 2026-11-28.
-- En curso: PR #22.
-- No hecho o roto: nada en la web. Tres fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini; versión de Chromium en la nube). Las skills y subagentes editados en la PR #22 no se han probado en un hilo real.
+- Fecha: mar 22 dic 2026 (PR #22 fusionada).
+- `main` en `3808e8f` (merge de la PR #22). Sin PR abiertas al escribir esto.
+- Última verificación (2026-12-22, `3808e8f`): check y despliegue de GitHub en verde; en el enlace público `/`, `/en/`, `/cv.pdf`, `/cv-en.pdf`, `/og.png`, `/og-en.png`, `/favicon.ico` y `/apple-touch-icon.png` responden 200.
+- En curso: nada.
+- No hecho o roto: nada en la web. Tres fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini; versión de Chromium en la nube). Las skills y subagentes editados en la PR #22 no se han probado todos en un hilo real.
 - Cambios temporales que hay que deshacer: ninguno.
-- Esperando a Luis Miguel: revisar y fusionar la PR #22.
-- Primer paso (una línea): comprobar si la PR #22 está fusionada; si lo está, seguir solo si Luis Miguel propone algo nuevo.
+- Esperando a Luis Miguel: nada del proyecto.
+- Primer paso (una línea): proyecto entregado; solo seguir si Luis Miguel propone algo nuevo.
