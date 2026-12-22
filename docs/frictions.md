@@ -10,7 +10,7 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 
 - **Tipo:** proceso
 - **Qué intentaba:** recoger las 5 frases de reclutador (bloque C).
-- **Qué pasó:** la respuesta llegó como "1. Ya lo sabes"; el agente no supo si faltaba texto y tuvo que preguntar.
+- **Qué pasó:** la respuesta llegó incompleta; el agente no supo si faltaba texto y tuvo que preguntar.
 - **Coste:** 1 ronda
 - **Cómo lo rodeé:** ofrecer A (adoptar las frases propuestas) o B (escribir las suyas). Luis eligió que el agente investigara y decidiera.
 - **Prueba:** hilo del día 0 en T3 Code
@@ -213,4 +213,4 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Cómo lo rodeé:** repetir los tests con una configuración temporal (sin commit) que apunta al Chromium instalado: 126 pasan.
 - **Prueba:** PR #22
 - **¿Se repite?:** no
-- **Estado:** resuelto
+- **Estado:** abierto (rodeado; volverá a pasar mientras el contenedor traiga otra versión de Chromium)

@@ -53,7 +53,7 @@ Modo: ligero. Reglas completas: `docs/como-trabajamos.md`. Este archivo es su re
 - Honestidad: no escondas qué hizo la IA. Cada frase de un texto público se contrasta con el repo antes de publicarla. No publiques mi teléfono ni mi email personal: el email de la web es `lmcastel.devcaos@gmail.com`.
 
 ## Revisión
-- Antes de fusionar cada tarea, pasa la rama al subagente `revisor`. Critical y High: los arreglas en la misma rama y vuelves a revisar, sin preguntarme. Medium: decides tú si se arregla ya o se apunta, y lo dices. Low: a "Pendientes" de `PLAN.md`.
+- Antes de fusionar cada tarea, pasa la rama al subagente `revisor`. Critical y High: los arreglas en la misma rama y vuelves a revisar, sin preguntarme, dentro del plan ya aprobado (si el arreglo cambia el alcance, pídeme el sí). Medium: decides tú si se arregla ya o se apunta, y lo dices. Low: a "Pendientes" de `PLAN.md`.
 - Tras cada PR, el subagente `explicador` me la explica con 3 preguntas de comprensión.
 - Lo descartado va a `docs/decisiones.md` como "Rechazado" con el motivo.
 

@@ -35,7 +35,8 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 8. [x] CV en inglés: `cv-en.pdf`, imagen `og` en inglés — sí de Luis el 2026-11-28; plan en `docs/planes/feat-cv-ingles.md`; PR #17; Luis confirmó el texto inglés del CV
 
 ## Pendientes (Low, ideas, después de entregar)
-- Nada abierto. Lo descartado está en `docs/decisiones.md` ("Rechazado").
+- Low de la revisión de la PR #22: `cerrar-tarea` y otros docs dicen "Luis" solo; `AGENTS.md` no dice que no se programe sin aprobación; `explicador` pide comparar con Java; la fila de `docs/decisiones.md` sobre modelos de subagentes no excluye el modelo caro; quedan notas sobre Luis Miguel en `docs/decisiones.md`, `docs/frictions.md` y `docs/como-trabajamos.md`.
+- Lo descartado está en `docs/decisiones.md` ("Rechazado").
 
 ## Hecho
 - [x] Arranque: plantilla copiada y rellenada — PR #1
@@ -61,9 +62,9 @@ Modo: ligero (motivo en `docs/decisiones.md`).
 ## Para retomar
 - Fecha: mar 22 dic 2026 (instrucciones de agentes actualizadas, PR #22).
 - `main` en `efa6e9b` (merge de la PR #21) mientras la PR #22 siga abierta. PR abiertas: #22, rama `docs/aprobacion-de-planes`.
-- Última verificación (2026-12-22, commit `e0e18ef` de la PR #22): check de GitHub en verde; en la sesión en la nube, formato, lint y build pasan y 126 tests pasan con el Chromium del contenedor (ver `docs/frictions.md`). El enlace público no se ha vuelto a comprobar: la última comprobación es del 2026-11-28.
+- Última verificación (2026-12-22, PR #22): check de GitHub en verde; en la sesión en la nube, formato, lint y build pasan y 126 tests pasan con el Chromium del contenedor (ver `docs/frictions.md`). El enlace público no se ha vuelto a comprobar: la última comprobación es del 2026-11-28.
 - En curso: PR #22.
-- No hecho o roto: nada en la web. Dos fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini). Las skills y subagentes editados en la PR #22 no se han probado en un hilo real.
+- No hecho o roto: nada en la web. Tres fricciones de proceso siguen abiertas en `docs/frictions.md` (cambio de modelo del hilo; worktree del hijo de Gemini; versión de Chromium en la nube). Las skills y subagentes editados en la PR #22 no se han probado en un hilo real.
 - Cambios temporales que hay que deshacer: ninguno.
 - Esperando a Luis Miguel: revisar y fusionar la PR #22.
 - Primer paso (una línea): comprobar si la PR #22 está fusionada; si lo está, seguir solo si Luis Miguel propone algo nuevo.

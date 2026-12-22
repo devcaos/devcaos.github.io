@@ -1,6 +1,6 @@
 # Plan: feat/mejoras-critica (tarea 5b, mejoras de la revisión de diseño)
 
-Parte de `main` en `02d3a4a`. Modelo: Claude Opus 5.5. Origen: informe del hilo "Crítico artístico del portfolio" (Gemini 3.8 Flash). Luis aprobó aplicar las propuestas "con sentido y base sólida" (2026-11-28). Qué se aplica y qué se rechaza: `docs/decisiones.md`.
+Parte de `main` en `02d3a4a`. Modelo: Claude Opus 5.5. Origen: informe del hilo "Crítico artístico del portfolio" (Gemini 3.8 Flash). Luis Miguel aprobó aplicar las propuestas con base comprobable (2026-11-28). Qué se aplica y qué se rechaza: `docs/decisiones.md`.
 
 ## Qué cambia (para el usuario)
 1. "Inglés C1 acreditado (CEALM, Universidad de Jaén)" en la primera pantalla (dato del CV).
