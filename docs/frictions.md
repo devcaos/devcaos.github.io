@@ -203,3 +203,14 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** PR #17, commits `cb74190` y `ff477c2`
 - **¿Se repite?:** no (lección: probar cada test nuevo contra un defecto inyectado antes de darlo por bueno)
 - **Estado:** resuelto
+
+## 2026-12-22 — Los tests no encontraban el navegador en la sesión en la nube
+
+- **Tipo:** herramienta
+- **Qué intentaba:** ejecutar `npm run check` en la PR #22.
+- **Qué pasó:** la versión de Playwright del proyecto pide el Chromium 1255 y el contenedor trae el 1243; fallaron 120 de 126 tests sin llegar a abrir el navegador.
+- **Coste:** 1 intento
+- **Cómo lo rodeé:** repetir los tests con una configuración temporal (sin commit) que apunta al Chromium instalado: 126 pasan.
+- **Prueba:** PR #22
+- **¿Se repite?:** no
+- **Estado:** resuelto
