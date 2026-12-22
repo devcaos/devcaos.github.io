@@ -4,7 +4,7 @@ Parte de `main` en `c952a64`. Modelo: Claude Opus 5.5. Sin `critico-de-planes` (
 
 ## Qué hace (para el usuario)
 - Cabecera fija con navegación (Proyectos, Tecnologías, Contacto): el contacto queda a 1 clic desde la primera pantalla.
-- Sección "Tecnologías" en tres grupos: lo que Luis estudia y usa, lo usado en sus proyectos con agentes de IA, y las herramientas de IA. Se separa porque el README de haunted-repo dice que Luis aún no revisa TypeScript (honestidad ante un reclutador).
+- Sección "Tecnologías" en tres grupos: lo que Luis estudia y usa, lo usado en sus proyectos con agentes de IA, y las herramientas de IA. Se separa para no presentar como dominado lo usado con agentes de IA (honestidad ante un reclutador).
 - Sección "Contacto": email de la web, GitHub y LinkedIn.
 
 ## Archivos

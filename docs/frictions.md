@@ -10,7 +10,7 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 
 - **Tipo:** proceso
 - **Qué intentaba:** recoger las 5 frases de reclutador (bloque C).
-- **Qué pasó:** la respuesta llegó como "1. Ya lo sabes"; el agente no supo si faltaba texto y tuvo que preguntar.
+- **Qué pasó:** la respuesta llegó incompleta; el agente no supo si faltaba texto y tuvo que preguntar.
 - **Coste:** 1 ronda
 - **Cómo lo rodeé:** ofrecer A (adoptar las frases propuestas) o B (escribir las suyas). Luis eligió que el agente investigara y decidiera.
 - **Prueba:** hilo del día 0 en T3 Code
@@ -98,7 +98,7 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 
 - **Tipo:** IA
 - **Qué intentaba:** escribir la introducción de la sección Proyectos.
-- **Qué pasó:** el agente escribió que Luis revisa cada cambio y que Duly detecta "cobros de más"; el README de haunted-repo dice que Luis aún no puede revisar TypeScript y el de duly solo habla de facturas más altas de lo habitual. Lo encontró el `revisor` (1 High, 1 Medium).
+- **Qué pasó:** el agente escribió que Luis revisa cada cambio y que Duly detecta "cobros de más", y los README de haunted-repo y duly no respaldaban esas frases. Lo encontró el `revisor` (1 High, 1 Medium).
 - **Coste:** 1 ronda de revisión
 - **Cómo lo rodeé:** reescribir las frases con lo que dicen los README; no afirmar cómo se hizo mcp-bedrock-bridge porque su README no lo dice.
 - **Prueba:** PR #3
@@ -203,3 +203,14 @@ Lo que se atasca con la IA, la herramienta o el proceso: fallos, límites, ronda
 - **Prueba:** PR #17, commits `cb74190` y `ff477c2`
 - **¿Se repite?:** no (lección: probar cada test nuevo contra un defecto inyectado antes de darlo por bueno)
 - **Estado:** resuelto
+
+## 2026-12-22 — Los tests no encontraban el navegador en la sesión en la nube
+
+- **Tipo:** herramienta
+- **Qué intentaba:** ejecutar `npm run check` en la PR #22.
+- **Qué pasó:** la versión de Playwright del proyecto pide el Chromium 1255 y el contenedor trae el 1243; fallaron 120 de 126 tests sin llegar a abrir el navegador.
+- **Coste:** 1 intento
+- **Cómo lo rodeé:** repetir los tests con una configuración temporal (sin commit) que apunta al Chromium instalado: 126 pasan.
+- **Prueba:** PR #22
+- **¿Se repite?:** no
+- **Estado:** abierto (rodeado; volverá a pasar mientras el contenedor traiga otra versión de Chromium)

@@ -1,6 +1,6 @@
 # Plan: feat/cv-ingles (tarea 8, escenario E6 en las dos versiones)
 
-Parte de `main` en `a98d99a`. Sí de Luis el 2026-11-28 ("sí lo hacemos"). Sin `critico-de-planes` (tarea pequeña, como la 4); sí `revisor`. El texto inglés del CV lo confirma Luis antes del merge (es su CV).
+Parte de `main` en `a98d99a`. Aprobada por Luis Miguel el 2026-11-28. Sin `critico-de-planes` (tarea pequeña, como la 4); sí `revisor`. El texto inglés del CV lo confirma Luis antes del merge (es su CV).
 
 ## Qué hace (para el usuario)
 En `/en/` los dos botones de CV descargan un CV en inglés (`/cv-en.pdf`), sin la nota "in Spanish". La imagen al compartir `/en/` está en inglés (`/og-en.png`). `/` no cambia.
